@@ -15,6 +15,17 @@ Start with one reproducible case: name the tool, package version, OS and GPU, an
 
 ### What ships
 
+| What ships | Installer 1.0.0 | Linux candidate 1.0.1-rc1 | Status |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Ported; more checks needed |
+| Familiar · Compatibility mapping | 31 → 29 | 29 | More validation needed |
+| Familiar · Not yet ported or blocked | 9 | 9 | Not in installer |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Available now |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Blocked / Documented failure |
+| Survival Toolkit | 159 | 159 | Awaiting validation |
+
+[Familiar tools · Status](#familiar-inventory) · [Gizmo catalog · Status](#toolkit-index)
+
 Five optional components: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
 Familiar / Studio / Original · installation, repair, rollback, return and removal.
@@ -41,7 +52,7 @@ Fresh host · no components selected
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Eight native shortcuts; 31 equivalences need broader validation and nine operator equivalents are open.
+A native identifier or a successful import is not proof of parity. This list tracks evidenced ports and named equivalents, not all engine identifiers.
 
 [Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Project progress](Guide-en.txt)
 
@@ -63,6 +74,17 @@ No hay paridad completa. Una herramienta puede venir incluida y tener casos abie
 Empieza por un caso reproducible: indica herramienta, versión, sistema y GPU, y adjunta una escena mínima sin datos privados con el resultado esperado y el real. Propón un parche acotado y prueba controles, render, guardado y reapertura. Respeta las licencias y avisos de terceros.
 
 ### Qué incluye
+
+| Qué incluye | Instalador 1.0.0 | Candidato Linux 1.0.1-rc1 | Estado |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Portado; faltan pruebas |
+| Familiar · Equivalencia importable | 31 → 29 | 29 | Faltan pruebas |
+| Familiar · Sin portar o bloqueado | 9 | 9 | No viene en el instalador |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Disponible ahora |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Bloqueado / Fallo documentado |
+| Survival Toolkit | 159 | 159 | Pendiente de validación |
+
+[Herramientas Familiar · Estado](#familiar-inventory) · [Catálogo de gizmos · Estado](#toolkit-index)
 
 Cinco componentes opcionales: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -90,7 +112,7 @@ Instalación limpia · sin componentes
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Ocho accesos nativos; quedan 31 equivalencias por verificar más a fondo y nueve operadores sin equivalente cerrado.
+Un identificador nativo o una importación correcta no demuestran paridad. Aquí se recogen ports con evidencia y equivalencias identificadas, no todos los identificadores del motor.
 
 [Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progreso del proyecto](Guide-es.txt)
 
@@ -112,6 +134,17 @@ La parité complète n’est pas acquise. Un outil livré peut avoir des cas ouv
 Partez d’un cas reproductible : indiquez outil, version, système et GPU, puis joignez une scène minimale sans données privées et les résultats attendu et réel. Proposez un correctif ciblé et testez réglages, rendu, enregistrement et réouverture. Respectez les licences et mentions tierces.
 
 ### Contenu livré
+
+| Contenu livré | Installateur 1.0.0 | Candidat Linux 1.0.1-rc1 | État |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Porté; tests à compléter |
+| Familiar · Correspondance à l’import | 31 → 29 | 29 | Validation à compléter |
+| Familiar · Non porté ou bloqué | 9 | 9 | Absent de l’installateur |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Disponible |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Bloqué / Échec documenté |
+| Survival Toolkit | 159 | 159 | À valider |
+
+[Outils Familiar · État](#familiar-inventory) · [Catalogue de gizmos · État](#toolkit-index)
 
 Cinq composants facultatifs: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -139,7 +172,7 @@ Installation vierge · aucun composant
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Huit raccourcis natifs ; 31 équivalences restent à approfondir et neuf opérateurs sont sans équivalent validé.
+Un identifiant natif ou un import réussi ne garantit pas la parité. La liste présente les portages documentés et les correspondances identifiées.
 
 [Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avancement du projet](Guide-fr.txt)
 
@@ -161,6 +194,17 @@ Vollständige Funktionsgleichheit ist nicht erreicht. Enthaltene Werkzeuge könn
 Beginne mit einem reproduzierbaren Fall: Werkzeug, Version, System und GPU sowie eine minimale Szene ohne private Daten mit Soll- und Ist-Ergebnis. Schlage einen kleinen Patch vor und prüfe Regler, Render, Speichern und erneutes Öffnen. Lizenzen und Hinweise Dritter bleiben erhalten.
 
 ### Lieferumfang
+
+| Lieferumfang | Installer 1.0.0 | Linux-Kandidat 1.0.1-rc1 | Status |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Portiert; weitere Tests nötig |
+| Familiar · Import-Entsprechung | 31 → 29 | 29 | Weitere Tests nötig |
+| Familiar · Nicht portiert oder blockiert | 9 | 9 | Nicht im Installer |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Verfügbar |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Blockiert / Fehler dokumentiert |
+| Survival Toolkit | 159 | 159 | Prüfung ausstehend |
+
+[Familiar-Werkzeuge · Status](#familiar-inventory) · [Gizmo-Katalog · Status](#toolkit-index)
 
 Fünf optionale Komponenten: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -188,7 +232,7 @@ Saubere Installation · keine Komponenten
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Acht native Kurzbefehle; 31 Entsprechungen brauchen weitere Tests, für neun Operatoren fehlt eine bestätigte Entsprechung.
+Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Erfasst sind belegte Portierungen und bekannte Entsprechungen.
 
 [Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Projektfortschritt](Guide-de.txt)
 
@@ -210,6 +254,17 @@ La parità completa non è garantita. Uno strumento incluso può avere casi aper
 Parti da un caso riproducibile: indica strumento, versione, sistema e GPU e allega una scena minima senza dati privati con risultato atteso e reale. Proponi una modifica mirata e verifica controlli, render, salvataggio e riapertura. Rispetta licenze e avvisi di terze parti.
 
 ### Cosa include
+
+| Cosa include | Installer 1.0.0 | Candidato Linux 1.0.1-rc1 | Stato |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Portato; servono altri test |
+| Familiar · Equivalenza di importazione | 31 → 29 | 29 | Da verificare ulteriormente |
+| Familiar · Non portato o bloccato | 9 | 9 | Non presente nell’installer |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Disponibile |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Bloccato / Errore documentato |
+| Survival Toolkit | 159 | 159 | Da verificare |
+
+[Strumenti Familiar · Stato](#familiar-inventory) · [Catalogo dei gizmo · Stato](#toolkit-index)
 
 Cinque componenti facoltativi: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -237,7 +292,7 @@ Installazione pulita · nessun componente
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Otto scorciatoie native; 31 equivalenze richiedono altre prove e nove operatori non hanno un equivalente verificato.
+Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco riguarda port documentati ed equivalenze identificate.
 
 [Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avanzamento del progetto](Guide-it.txt)
 
@@ -259,6 +314,17 @@ Não se afirma paridade total. Uma ferramenta incluída pode ter casos em aberto
 Começa por um caso reproduzível: indica ferramenta, versão, sistema e GPU, e anexa uma cena mínima sem dados privados com o resultado esperado e o real. Propõe uma correção focada e testa controlos, render, gravação e reabertura. Respeita as licenças e avisos de terceiros.
 
 ### O que inclui
+
+| O que inclui | Instalador 1.0.0 | Candidato Linux 1.0.1-rc1 | Estado |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Portado; faltam testes |
+| Familiar · Equivalência na importação | 31 → 29 | 29 | Faltam testes |
+| Familiar · Não portado ou bloqueado | 9 | 9 | Fora do instalador |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Disponível |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Bloqueado / Falha documentada |
+| Survival Toolkit | 159 | 159 | A aguardar validação |
+
+[Ferramentas Familiar · Estado](#familiar-inventory) · [Catálogo de gizmos · Estado](#toolkit-index)
 
 Cinco componentes opcionais: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -286,7 +352,7 @@ Instalação limpa · sem componentes
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Oito atalhos nativos; 31 equivalências pedem mais testes e nove operadores ainda não têm equivalente validado.
+Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abrange ports documentados e equivalências identificadas.
 
 [Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progresso do projeto](Guide-pt.txt)
 
@@ -308,6 +374,17 @@ Linux é a versão de referência. O macOS precisa de compilação nativa e vali
 Начните с воспроизводимого случая: укажите инструмент, версию, систему и GPU, приложите минимальную сцену без личных данных и опишите ожидаемый и фактический результат. Предложите узкое исправление и проверьте параметры, рендер, сохранение и повторное открытие. Соблюдайте лицензии и сторонние уведомления.
 
 ### Что входит
+
+| Что входит | Установщик 1.0.0 | Кандидат Linux 1.0.1-rc1 | Статус |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | Портировано; нужны тесты |
+| Familiar · Соответствие при импорте | 31 → 29 | 29 | Нужны дополнительные тесты |
+| Familiar · Не портировано или заблокировано | 9 | 9 | Нет в установщике |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | Доступно |
+| Survival Toolkit | 45 + 6 | 45 + 6 | Заблокировано / Ошибка задокументирована |
+| Survival Toolkit | 159 | 159 | Ожидает проверки |
+
+[Инструменты Familiar · Статус](#familiar-inventory) · [Каталог gizmo · Статус](#toolkit-index)
 
 Пять дополнительных компонентов: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -335,7 +412,7 @@ Familiar / Studio / Original · установка, исправление, от
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-Восемь нативных ярлыков; 31 соответствие требует расширенной проверки, у девяти операторов нет подтверждённого аналога.
+Имя класса или успешный импорт не доказывают полного соответствия. Список охватывает подтверждённые порты и найденные аналоги.
 
 [Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Ход проекта](Guide-ru.txt)
 
@@ -357,6 +434,17 @@ Linux — эталонная сборка. Для macOS нужны нативн�
 从可复现的问题入手：注明工具、版本、系统和 GPU，附上不含隐私信息的最小场景以及预期和实际结果。提交范围明确的补丁，并测试控件、渲染、保存和重新打开。请遵守相关许可证和第三方声明。
 
 ### 已包含内容
+
+| 已包含内容 | 安装器 1.0.0 | Linux 候选版 1.0.1-rc1 | 状态 |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | 已移植；仍需测试 |
+| Familiar · 导入对应功能 | 31 → 29 | 29 | 需进一步验证 |
+| Familiar · 未移植或受阻 | 9 | 9 | 安装器未包含 |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | 已提供 |
+| Survival Toolkit | 45 + 6 | 45 + 6 | 受阻 / 已记录失败 |
+| Survival Toolkit | 159 | 159 | 待验证 |
+
+[Familiar 工具 · 状态](#familiar-inventory) · [Gizmo 目录 · 状态](#toolkit-index)
 
 五项可选组件: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -384,7 +472,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-八个原生快捷方式；31 项对应功能仍需深入测试，九个算子尚无已验证的对应功能。
+原生标识或成功导入不代表功能完全一致。此处列出有证据的移植和已确认的对应项。
 
 [Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [项目进度](Guide-zh.txt)
 
@@ -406,6 +494,17 @@ Linux 为已验证的参考版本。macOS 需要原生构建并按架构验证�
 再現可能なケースから始めてください。ツール、バージョン、OS、GPU、期待結果と実際の結果を記し、個人情報のない最小シーンを添付します。修正は範囲を絞り、操作・レンダー・保存・再読み込みを確認してください。ライセンスと第三者の通知を維持してください。
 
 ### 収録内容
+
+| 収録内容 | インストーラー 1.0.0 | Linux 候補版 1.0.1-rc1 | 状態 |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | 移植済み・要追加テスト |
+| Familiar · 読み込み時の対応 | 31 → 29 | 29 | 要追加検証 |
+| Familiar · 未移植または保留 | 9 | 9 | インストーラー未収録 |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | 利用可能 |
+| Survival Toolkit | 45 + 6 | 45 + 6 | 対応が保留 / 不具合を記録済み |
+| Survival Toolkit | 159 | 159 | 検証待ち |
+
+[Familiar ツール · 状態](#familiar-inventory) · [Gizmo カタログ · 状態](#toolkit-index)
 
 5 つの追加コンポーネント: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -433,7 +532,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-ネイティブのショートカットは 8 個。31 項目は追加検証が必要で、9 演算子は対応未確認です。
+ネイティブ名やインポートの成功だけでは完全な一致は確認できません。ここでは実績のある移植と判明した対応項目を掲載します。
 
 [Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [進捗](Guide-ja.txt)
 
@@ -455,6 +554,17 @@ Linux が基準です。macOS はネイティブビルドとアーキテクチ�
 재현 가능한 사례 하나부터 시작하세요. 도구, 버전, OS, GPU와 예상 결과 및 실제 결과를 적고 개인정보가 없는 최소 장면을 첨부하세요. 범위가 작은 수정안을 제안하고 제어, 렌더, 저장 및 다시 열기를 검증하세요. 라이선스와 제3자 고지 사항을 지켜 주세요.
 
 ### 포함 항목
+
+| 포함 항목 | 설치 프로그램 1.0.0 | Linux 후보 1.0.1-rc1 | 상태 |
+| --- | --- | --- | --- |
+| Familiar Tools | 8 | 43 | 포팅됨 · 추가 테스트 필요 |
+| Familiar · 가져오기 대응 항목 | 31 → 29 | 29 | 추가 검증 필요 |
+| Familiar · 미포팅 또는 차단 | 9 | 9 | 설치 프로그램에 없음 |
+| Partial Survival Toolkit | 82 / 292 | 82 / 292 | 사용 가능 |
+| Survival Toolkit | 45 + 6 | 45 + 6 | 진행 차단 / 실패 기록됨 |
+| Survival Toolkit | 159 | 159 | 검증 대기 |
+
+[Familiar 도구 · 상태](#familiar-inventory) · [Gizmo 카탈로그 · 상태](#toolkit-index)
 
 선택 구성 요소 5개: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
 
@@ -482,7 +592,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
-네이티브 바로 가기는 8개입니다. 31개 대응 항목은 추가 검증이 필요하고, 연산자 9개는 검증된 대응 항목이 없습니다.
+네이티브 이름이나 가져오기 성공만으로 완전한 동등성이 입증되지는 않습니다. 근거가 있는 포트와 확인된 대응 항목을 정리했습니다.
 
 [Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [프로젝트 진행 상황](Guide-ko.txt)
 
@@ -500,6 +610,110 @@ Linux가 기준 빌드입니다. macOS는 네이티브 빌드와 아키텍처별
 | Clean · Linux | Installed · Linux | Compatibility · Linux |
 | --- | --- | --- |
 | ![Clean Linux installer](clean-en.png) | ![Detected components](installed-es.png) | ![Untested host](untested-en.png) |
+
+<a name="familiar-inventory"></a>
+## Familiar · native ports and compatibility mappings
+
+These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; 1.0.1-rc1 is a private Linux candidate with 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
+
+| Native class | 1.0.0 shortcut | 1.0.1-rc1 shortcut | Basis |
+| --- | --- | --- | --- |
+| `BlinkScript` | ✓ | ✓ | Original shortcut |
+| `PointCloudGenerator` | ✓ | ✓ | Original shortcut |
+| `RadialDistort` | ✓ | ✓ | Original shortcut |
+| `Reconcile3D` | ✓ | ✓ | Original shortcut |
+| `SmartVector` | ✓ | ✓ | Original shortcut |
+| `SplineWarp3` | ✓ | ✓ | Original shortcut |
+| `VectorCornerPin` | ✓ | ✓ | Original shortcut |
+| `VectorDistort` | ✓ | ✓ | Original shortcut |
+| `Keylight` | — | ✓ | Native work with evidence; tests scoped |
+| `IBKColour` | — | ✓ | Native work with evidence; tests scoped |
+| `IBKGimme` | — | ✓ | Native work with evidence; tests scoped |
+| `Primatte3` | — | ✓ | Native work with evidence; tests scoped |
+| `IDistort` | — | ✓ | Native work with evidence; tests scoped |
+| `Grade` | — | ✓ | Native work with evidence; tests scoped |
+| `Add32Pulldown` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `AdjustBBox` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Axis` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Bilateral` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Camera` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `CameraShake` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Card` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `CheckerBoard` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Convolve` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Defocus` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `DirBlur` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Dot` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Glow` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Grain` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `GridWarp` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Inpaint` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `KeyMix` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Light` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Merge` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Mirror` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Project3D` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `ReadGeo` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Remove32Pulldown` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Shuffle` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `SphericalTransform` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Text` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `Tracker` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `VectorBlur` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+| `ZDefocus` | — | ✓ | Registered implementation via a mapped class; broader tests pending |
+
+### Familiar · compatibility coverage
+
+| Requested class | Native destination | Status |
+| --- | --- | --- |
+| `AdjBBox` | `AdjustBBox` | Registered; tests pending |
+| `Axis3` | `Axis` | Registered; tests pending |
+| `Axis4` | `Axis` | Registered; tests pending |
+| `Bilateral2` | `Bilateral` | Registered; tests pending |
+| `Bokeh` | `Defocus` | Registered; tests pending |
+| `Camera3` | `Camera` | Registered; tests pending |
+| `Camera4` | `Camera` | Registered; tests pending |
+| `CameraShake3` | `CameraShake` | Registered; tests pending |
+| `Card2` | `Card` | Registered; tests pending |
+| `CheckerBoard2` | `CheckerBoard` | Registered; tests pending |
+| `Convolve2` | `Convolve` | Registered; tests pending |
+| `DirBlurWrapper` | `DirBlur` | Registered; tests pending |
+| `Glow2` | `Glow` | Registered; tests pending |
+| `Grain2` | `Grain` | Registered; tests pending |
+| `GridWarp3` | `GridWarp` | Registered; tests pending |
+| `Inpaint2` | `Inpaint` | Registered; tests pending |
+| `Keymix` | `KeyMix` | Registered; tests pending |
+| `Light3` | `Light` | Registered; tests pending |
+| `Merge2` | `Merge` | Registered; tests pending |
+| `Mirror2` | `Mirror` | Registered; tests pending |
+| `PostageStamp` | `Dot` | Registered; tests pending |
+| `Project3D2` | `Project3D` | Registered; tests pending |
+| `ReadGeo2` | `ReadGeo` | Registered; tests pending |
+| `Shuffle2` | `Shuffle` | Registered; tests pending |
+| `SphericalTransform2` | `SphericalTransform` | Registered; tests pending |
+| `Text2` | `Text` | Registered; tests pending |
+| `Tracker4` | `Tracker` | Registered; tests pending |
+| `VectorBlur2` | `VectorBlur` | Registered; tests pending |
+| `ZDefocus2` | `ZDefocus` | Registered; tests pending |
+| `add32p` | `Add32Pulldown` | Registered; tests pending |
+| `remove32p` | `Remove32Pulldown` | Registered; tests pending |
+| `Deblur` | — | No verified direct equivalent |
+| `GeoFieldSet` | — | No verified direct equivalent |
+| `GeoPointsToMesh` | — | No verified direct equivalent |
+| `GridWarpTracker` | — | No verified direct equivalent |
+| `LensDistortion2` | — | No verified direct equivalent |
+| `ModifyRIB` | — | No verified direct equivalent |
+| `Stabilize2D` | — | No verified direct equivalent |
+| `UnrealReader` | — | No verified direct equivalent |
+| `Upscale` | — | No verified direct equivalent |
+
+### Toolkit · why a current build may not ship a gizmo
+
+- **DeepSer:** installed in both builds. Advanced panel actions and exchange still have open tests.
+- **HexColor:** a prototype importer correction passed five rendered controls; it is not in the sealed build and does not qualify as a current port.
+- **ChromaSmear / Erode_Fine / MirrorBorder:** partial progress, but open functional defects. They are tracked, not passed off as complete ports.
+- **159 awaiting validation:** a historical import or diagnostic is not enough to mark the whole gizmo as ported. This group needs case-level evidence.
+- **Rule:** include genuinely working ports with remaining coverage marked as such. Known functional failures and unresolved redistributability stay out of an installer until resolved.
 
 <a name="toolkit-index"></a>
 ## Partial Survival Toolkit · 292 entries

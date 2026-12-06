@@ -1,0 +1,710 @@
+--- a/LEEME.txt
++++ b/LEEME.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extrae el ZIP completo y ejecuta install.sh. Elige la carpeta de Welder, revisa los componentes detectados y confirma la operación.
+@@ -11,7 +11,7 @@
+   Interfaz Familiar
+   Herramientas Familiar
+ 
+-El toolkit contiene 82 gizmos. Las herramientas Familiar añaden ocho accesos a nodos para el perfil Familiar. Sin la interfaz Familiar, Welder se abre en Studio.
++El Toolkit contiene 82 gizmos. Familiar Tools instala 43 accesos; las equivalencias necesitan más pruebas.
+ Esta opción descarga el modelo externo y el entorno CUDA si hacen falta. Requiere Internet y una GPU NVIDIA. Al desinstalar se conservan los modelos compartidos.
+ 
+ Operación
+--- a/README.txt
++++ b/README.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extract the complete ZIP and run install.sh. Choose the Welder folder, review the detected components and confirm the operation.
+@@ -11,7 +11,7 @@
+   Familiar skin
+   Familiar tools
+ 
+-The toolkit contains 82 gizmos. Familiar tools adds eight node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
++The Toolkit contains 82 gizmos. Familiar Tools installs 43 shortcuts; compatibility mappings need broader tests.
+ This option downloads the external model and CUDA runtime if needed. Internet and an NVIDIA GPU are required. Shared model files are kept on removal.
+ 
+ Action
+--- a/SHA256SUMS
++++ b/SHA256SUMS
+@@ -1,5 +1,5 @@
+-ba64384ce8451e81f356804003247326860265a4bb4cb527132005d7d6523c2a  LEEME.txt
+-cdffc5fd2d7f7abfbb30db68659e048e1bb6da361b606475a6f39124f0ff7afa  README.txt
++713f43c2934c046381aa78dc8512d95f426b84b9b7d8406406415e1c75bb6e10  LEEME.txt
++e5475185e92b7d2ccaa5d1351a66408ec606d3fa35fb1391705672a2631f5188  README.txt
+ 8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef  avisos/LICENSE
+ 00a7b288ee40635e15adf85703b0fb3be3ef2f3000beb74d21c1f19b19147906  avisos/Licencia-Alembic.txt
+ b30443fcc4cc984613897c09bd26d8ce48a2a718cd4a100cab1459f8fd79b5bc  avisos/Licencia-OpenVDB.txt
+@@ -121,26 +121,26 @@
+ ff4dae87960b8c119d6dd5f2ef4d007e4672736fde1a1c30b7456643afb0e9e5  extras/survival-toolkit/gizmos/NST_apeScreenClean.gizmo
+ 6c63097f5b82d8a220f0e829f6b4fbc726b07c4d124a83790e9d864737249a4e  extras/survival-toolkit/gizmos/NST_iErode.gizmo
+ 82b1bd20416cbc06bb6adf12ee0b45adec67baa4627549787618c5077e472146  extras/survival-toolkit/gizmos/NST_waveCustom.gizmo
+-e0ad2fd33054b57c5dcd51881b2288e4be653fbaf9771e21a7f10d264ba06b4f  features.py
++96e2b8ddab74f971fae2d28503687238ea829c28096e9a2b7c0897d6af918a3d  features.py
+ f6ecd7494de756edb8bda4c155f49acd6bcdde9c5db2b6b710328a10e52532d2  gestor/PRIVATE-USE.txt
+ f7b89fe9997ae152cac33586e9ba7448f03b03938914f77a50c8bdba881d79e0  gestor/ToolInstaller/CorridorKey.json
+ a6be8d21d57c744f4ed9b5b8f125ee6c8554ace43bddb19d0decd40963ebc6ff  gestor/ToolInstaller/welder-tool-installer.py
+ 24d8dcd7730e1671032294bb620d50cc3c3bdbbe46ad25d65d8b6b492ba35bc8  gestor/ToolInstaller/welder_tool_installer_gui.py
+ 8b2b9214e2c8d19960fdce52b4ee7c0aaace856fa962c735c2c5da2e9604566a  gestor/weldpack.md
+ 3bf7390c83088724cd2b8e330f790b80dc2b2528c89b81806578304bfc7e8f96  gestor/weldpack.schema.json
+-29b620463aa8a8a549b8159e0d37b34e96939f4afa17311c7bbc20619e675aa4  guides/de.txt
+-bcdbeaa14b0e7ebe2a81f60b8472058f2c91eb65eb6e1ecc7923bc7ce505b129  guides/en.txt
+-ba64384ce8451e81f356804003247326860265a4bb4cb527132005d7d6523c2a  guides/es.txt
+-9fee2fb5ae8cc05424c14eff2c26cf8219c2fbc106c7bd37b7a469738f0732ad  guides/fr.txt
+-fd8d9aa913d2ee94c21c37f6e46ca6db0e3af2da05d900c5f936c3bc7e40324f  guides/it.txt
+-49233325cf29f61e0513ab84d3b66901ca888f0e899103c4a26e5bb8481d1bc6  guides/ja.txt
+-2634b3712131cb6c12fb255dfc63e2f5537fd7afb665cf356453429e9c3a8300  guides/ko.txt
+-370b7e97082c76938bf4bab0120d052f311005d9d4a5674bfc21b9de838c43b6  guides/pt.txt
+-33da3b2e648defeff525c5c6e7fe07cbcc73377ff6d5891768af2d85f8263632  guides/ru.txt
+-2b528f0e9ea0cb9a323297693349c3ceee94a5490ff90a5254e2517368bdb5f5  guides/zh.txt
+-4eaecccd811c7c148420fc9d34cbed2b6b58c051dc99cde1be2dadfe43d18c72  instalador.py
++05bf880681d85d6b1ed8a65d72b79ed98ba77b5ea3f67ede003641db0be18e9c  guides/de.txt
++50297cf23245a9383f6538a286606c6c3b3ad3094892a92a2344b8e3d8b259f0  guides/en.txt
++bb45787c28e2cf4a138094e6c58003b88d2290982bc15a743b1391d191aac9f9  guides/es.txt
++fcde41911d9de449c73320f3bf91a82116ed21e076676020cb7cf585f05c4123  guides/fr.txt
++9124bcb2c23b0e04b18d6953a5d90fd130dfa9359f9715cadd5cba87e103103d  guides/it.txt
++bcd7305a382748bfbd4d661016bbf4c8143b7a17a5345e4a935a2557dedde5b6  guides/ja.txt
++51d107b4197976ed957ec2eb297d293dbd557b85ec474416ac493f183ab3cb81  guides/ko.txt
++9a574c8b0e695f6373e9d1cfbdb7af491e573c6480af66bb3c28982a55140489  guides/pt.txt
++491d6e6efe4f31d500d11dfe493b236d1bc1e15c667c083b04b65e2336fdeaca  guides/ru.txt
++d9a8d35cdc5fb065c49de5531888df1236a88cddf4fa1fae01bf9111f77b18ab  guides/zh.txt
++7c2df74156580ad149240e739e8fc7838d1b983fdcf76d6e23daabc02ecb3f3f  instalador.py
+ 08b9c73495d64fcb7ef1ff95ee90aa48ff837441513a81e9369802b1c040123a  install.sh
+-4a9d8e375fdcf954252129da87c45cc58748a50e40223bee3d1d48620f69c486  manifiesto-instalador.json
++0af0767efdd70ca9e35a44e6d8f3cc3edf74ebdae7678e7e6952f5f7276c8395  manifiesto-instalador.json
+ b88d0d9d2fe8f93f4875bbf5554c7d3dd6bdc5b05652b4af2cfcd82ecc7c3a71  payload/ml/install-corridorkey.py
+ 5558b5fa62e5ad507c9d38f6bf74da84f83ffdf8937eeca120ca9d70c1092046  payload/ml/requirements-corridorkey.txt
+ 4ea3d042aa9bb796c6a5358cbb3760aa097e6207a04c85d0f8245c52ce29c275  payload/ml/requirements.txt
+@@ -185,14 +185,14 @@
+ 66df266dbe14412305ae3398f0ec1bb21b303a93216b102d767e6c4ee5d4c3d7  payload/ml/strata_ml/vendor/sam2pkg/sam2/automatic_mask_generator.py
+ 9b7a3506b88842ec09031fb7cd0fc1d3fed82e137ce06dbca10495e6c180dda9  payload/ml/strata_ml/vendor/sam2pkg/sam2/benchmark.py
+ 856d64d71e44407401297b551884fb4cd1aba8082de0ff5fc60fac3dd42f094d  payload/ml/strata_ml/vendor/sam2pkg/sam2/build_sam.py
++644d1a9aaa7e14183802246dee4f43627e067d77dd89f1f40d83657db18d038b  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_b+.yaml
++0ee9f2037fd98489212bb0b78a56f33ac82eb177cf5e52c88be3714cb84eea26  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_l.yaml
++20e0ade957a4ab5e8138c93c346a8d8965c0b00d1a05fa0e79ce477985904188  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_s.yaml
++33399c73cd13bbc3d0c1cea843fa2fc255fdb20139fe07f042743e046ac46b6b  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_t.yaml
+ 37d6c56b07a7f8d08baaa314315c60dc3aabe2edc66cd92bac6d1ed50038e788  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2.1/sam2.1_hiera_b+.yaml
+ 1dbd6cb6dfebeaf588c7006ee222c6efbfa9049a7ad472a3cdfb2f5d919e8107  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2.1/sam2.1_hiera_l.yaml
+ 0f36b91e86e58d06c87e42997166212468b88b98b60e4d816d5e4d4d088b6f55  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2.1/sam2.1_hiera_s.yaml
+ f932eac1c6241e910031b2f000a81cd9f8a8d4896e2277ab5ffb721f378b188d  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2.1/sam2.1_hiera_t.yaml
+-644d1a9aaa7e14183802246dee4f43627e067d77dd89f1f40d83657db18d038b  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_b+.yaml
+-0ee9f2037fd98489212bb0b78a56f33ac82eb177cf5e52c88be3714cb84eea26  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_l.yaml
+-20e0ade957a4ab5e8138c93c346a8d8965c0b00d1a05fa0e79ce477985904188  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_s.yaml
+-33399c73cd13bbc3d0c1cea843fa2fc255fdb20139fe07f042743e046ac46b6b  payload/ml/strata_ml/vendor/sam2pkg/sam2/configs/sam2/sam2_hiera_t.yaml
+ 34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa  payload/ml/strata_ml/vendor/sam2pkg/sam2/modeling/__init__.py
+ 34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa  payload/ml/strata_ml/vendor/sam2pkg/sam2/modeling/backbones/__init__.py
+ 1f02d7d7b58f3d9b7d21635d958c87dad6baaf67345766d5569093e354750b5a  payload/ml/strata_ml/vendor/sam2pkg/sam2/modeling/backbones/hieradet.py
+@@ -239,7 +239,7 @@
+ f51b105ca1e35f1512d4f722f38286cab2ef571bc2b8946f3c07e6a218126dcb  payload/ml/strata_ml/winfix.py
+ c705863a33572893b37811684efec45986c1a2a14276a185b0b1e7501646ae5a  payload/ml/strata_ml/worker.py
+ 5053e4e2ada6401ef489e5b59a403499f446961f56fc11f6ca904fe2c4308c5d  payload/ml/strata_ml_worker.py
+-df5de0b040a152c9974cccd46096677fa5eef3e7ab32b32515bc191362109b55  payload/skin.json
++5c65a7e32ece0b37613897e3d4cfd9a62334559590dc8565b1d64698ec534f0c  payload/skin.json
+ 329a7a8f8aa264b1c83d4be7b00acbdb019cb98c3217e43003c5bb7d709397bf  payload/welder-tools/lib/liblog4cplus-2.0.so.3
+ 909b5bb5f236d82fa37d21e24996ac3f33c17a0c575e1ade4a591c50f88a84f3  payload/welder-tools/lib/libopenvdb.so.10.0
+ bc1172ff66d4a1aac359a9ae6ac0d49a01fc52504d424af3f34ce37d1ce332d0  payload/welder-tools/nk2strata.py
+@@ -253,10 +253,10 @@
+ 17497e7616c3c990cbfb5889b5ae7202523b3e961959f43a44f3876138a77974  payload/welder-tools/weldcome-manager/welder-skin-gui.py
+ 07ea80e8ee2021176a918f5c5f4941a01ab3a3b1b2be1490384a3b3301687e63  payload/welder-tools/weldcome-manager/welder-skin-manager.py
+ ae11431ca975a384848db84605af4f6df7f5d771e2e522ad063f64eef48202a3  payload/welder-tools/weldcome-manager/welder_extras.py
+-df0d0b23134284c1d765965419622beaf3d7194159dae0b140a3806e26a26ea9  payload/welder-tools/weldcome-manager/welder_familiar_nodes.py
++3e0ba2a8dbc4b103745b0194bca39acea2cdbb9a93744c422e78c708fcf69e7a  payload/welder-tools/weldcome-manager/welder_familiar_nodes.py
+ c5f699a03aed36ff37c8ba8735549d82438462b6a492dff2c932c1e28dd58596  payload/welder-tools/weldcome-manager/welder_survival_toolkit.py
+ adc4a64a43a8e9c76c347986b6397d6ca1ebfae9f7ae902023692505fd86d767  payload/welder_frame_server_nuke17
+ 162fa96c804b42b4f37a5b9d08c58e9867fccd6bde1674cf674e63ff2a4b81bb  payload/welder_ui
+-da95293fdf5fb69f3f8599565343fd21ea1919682e60c29e4897c7a6b30de565  translations.json
++7c4b970e282e20e23831b928ced81bbce5d58e6b1abd00b566eda6d7675d9b2f  translations.json
+ 18b5f62cc62a2d4220a31adf187d15cb75d3d4a5afb6780940651016da454f22  uninstall.sh
+-8db0044e6925f9f941f446395441d1f87475d93d1bb31419e1f7758d9d52c311  ventana.py
++2e3fab212c1def879aa1d1d4997d95f3e3501019484408104397847696375152  ventana.py
+--- a/features.py
++++ b/features.py
+@@ -1,4 +1,4 @@
+-"""Weldcome Manager 1.0.0 · OPUS BRAIN DEVELOPER."""
++"""Weldcome Manager 1.0.1-rc1 · OPUS BRAIN DEVELOPER."""
+ import hashlib
+ import json
+ import os
+@@ -19,9 +19,9 @@
+ KEYS = ("toolkit", "corridor", "models", "skin", "familiar")
+ DEFAULTS = ["toolkit", "skin", "familiar"]
+ TESTED = "0.2.9"
+-VERSION = "1.0.0"
+-RELEASE = "v770-6a418f044c6cedaf"
+-SETTINGS = "componentes-v770.json"
++VERSION = "1.0.1-rc1"
++RELEASE = "v771-c5947d8b4f73619e"
++SETTINGS = "componentes-v771.json"
+ 
+ 
+ def identify(root, core):
+@@ -102,7 +102,7 @@
+ 
+ 
+ def prepare_familiar(release):
+-    # Use the sealed catalog and test the eight required native node classes.
++    # Use the sealed catalog and test the inventoried native node classes.
+     env = dict(os.environ, LD_LIBRARY_PATH=str(release/"welder-tools/lib")+":"+os.environ.get("LD_LIBRARY_PATH",""))
+     result = subprocess.run([release/"welder_frame_server_nuke17","types"],env=env,capture_output=True,text=True,check=True,timeout=90)
+     if not set(familiar.NODES) <= set(result.stdout.splitlines()):
+--- a/guides/de.txt
++++ b/guides/de.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Entpacken Sie das vollständige ZIP und starten Sie install.sh. Wählen Sie den Welder-Ordner, prüfen Sie die erkannten Komponenten und bestätigen Sie.
+--- a/guides/en.txt
++++ b/guides/en.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extract the complete ZIP and run install.sh. Choose the Welder folder, review the detected components and confirm the operation.
+@@ -11,7 +11,7 @@
+   Familiar skin
+   Familiar tools
+ 
+-The toolkit contains 82 gizmos. Familiar tools adds eight node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
++The toolkit contains 82 gizmos. Familiar tools adds 43 node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
+ This option downloads the external model and CUDA runtime if needed. Internet and an NVIDIA GPU are required. Shared model files are kept on removal.
+ 
+ Action
+--- a/guides/es.txt
++++ b/guides/es.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extrae el ZIP completo y ejecuta install.sh. Elige la carpeta de Welder, revisa los componentes detectados y confirma la operación.
+--- a/guides/fr.txt
++++ b/guides/fr.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extrayez le ZIP complet et lancez install.sh. Choisissez le dossier Welder, vérifiez les composants détectés et confirmez.
+@@ -11,7 +11,7 @@
+   Interface Familiar
+   Outils Familiar
+ 
+-Le toolkit contient 82 gizmos. Les outils Familiar ajoutent huit raccourcis de nœuds au profil Familiar. Sans l’interface Familiar, Welder démarre en mode Studio.
++Le toolkit contient 82 gizmos. Les outils Familiar ajoutent 43 raccourcis de nœuds au profil Familiar. Sans l’interface Familiar, Welder démarre en mode Studio.
+ Cette option télécharge le modèle externe et l’environnement CUDA si nécessaire. Internet et un GPU NVIDIA sont requis. Les modèles partagés sont conservés à la désinstallation.
+ 
+ Action
+--- a/guides/it.txt
++++ b/guides/it.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Estrai l’intero ZIP ed esegui install.sh. Scegli la cartella di Welder, verifica i componenti rilevati e conferma.
+@@ -11,7 +11,7 @@
+   Interfaccia Familiar
+   Strumenti Familiar
+ 
+-Il toolkit contiene 82 gizmo. Gli strumenti Familiar aggiungono otto scorciatoie per i nodi del profilo Familiar. Senza l’interfaccia Familiar, Welder si apre in Studio.
++Il toolkit contiene 82 gizmo. Gli strumenti Familiar aggiungono 43 scorciatoie per i nodi del profilo Familiar. Senza l’interfaccia Familiar, Welder si apre in Studio.
+ Se necessario, questa opzione scarica il modello esterno e il runtime CUDA. Servono Internet e una GPU NVIDIA. I modelli condivisi vengono conservati alla disinstallazione.
+ 
+ Operazione
+--- a/guides/ja.txt
++++ b/guides/ja.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ ZIP 全体を展開し、install.sh を実行します。Welder フォルダーを選び、検出されたコンポーネントを確認して操作を確定してください。
+@@ -11,7 +11,7 @@
+   Familiar スキン
+   Familiar ツール
+ 
+-ツールキットには 82 個のギズモが含まれます。Familiar ツールは Familiar プロファイルに 8 個のノードショートカットを追加します。Familiar スキンを選ばない場合、Welder は Studio で起動します。
++ツールキットには 82 個のギズモが含まれます。Familiar ツールは Familiar プロファイルに 43 個のノードショートカットを追加します。Familiar スキンを選ばない場合、Welder は Studio で起動します。
+ 必要に応じて外部モデルと CUDA ランタイムをダウンロードします。インターネット接続と NVIDIA GPU が必要です。共有モデルはアンインストール後も保持されます。
+ 
+ 操作
+--- a/guides/ko.txt
++++ b/guides/ko.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ ZIP 전체를 압축 해제한 뒤 install.sh를 실행하세요. Welder 폴더를 선택하고 감지된 구성 요소를 검토한 뒤 확인하세요.
+--- a/guides/pt.txt
++++ b/guides/pt.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Extraia o ZIP completo e execute install.sh. Escolha a pasta do Welder, reveja os componentes detetados e confirme.
+@@ -11,7 +11,7 @@
+   Interface Familiar
+   Ferramentas Familiar
+ 
+-O toolkit inclui 82 gizmos. As ferramentas Familiar acrescentam oito atalhos de nós ao perfil Familiar. Sem a interface Familiar, o Welder abre no modo Studio.
++O toolkit inclui 82 gizmos. As ferramentas Familiar acrescentam 43 atalhos de nós ao perfil Familiar. Sem a interface Familiar, o Welder abre no modo Studio.
+ Esta opção descarrega o modelo externo e o ambiente CUDA, se necessário. Requer Internet e uma GPU NVIDIA. Os modelos partilhados são mantidos após a desinstalação.
+ 
+ Ação
+--- a/guides/ru.txt
++++ b/guides/ru.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ Распакуйте весь ZIP-архив и запустите install.sh. Выберите папку Welder, проверьте обнаруженные компоненты и подтвердите действие.
+@@ -11,7 +11,7 @@
+   Оформление Familiar
+   Инструменты Familiar
+ 
+-Набор содержит 82 гизмо. Инструменты Familiar добавляют восемь ярлыков узлов в профиль Familiar. Без оформления Familiar приложение Welder запускается в режиме Studio.
++Набор содержит 82 гизмо. Инструменты Familiar добавляют 43 ярлыков узлов в профиль Familiar. Без оформления Familiar приложение Welder запускается в режиме Studio.
+ При необходимости будут загружены внешняя модель и среда CUDA. Требуются интернет и видеокарта NVIDIA. Общие файлы моделей сохраняются при удалении.
+ 
+ Действие
+--- a/guides/zh.txt
++++ b/guides/zh.txt
+@@ -1,4 +1,4 @@
+-Weldcome Manager 1.0.0 · Linux x86-64
++Weldcome Manager 1.0.1-rc1 · Linux x86-64
+ OPUS BRAIN DEVELOPER
+ 
+ 完整解压 ZIP 文件并运行 install.sh。选择 Welder 文件夹，检查检测到的组件，然后确认操作。
+--- a/instalador.py
++++ b/instalador.py
+@@ -14,7 +14,7 @@
+ import subprocess
+ 
+ PACKAGE = Path(__file__).resolve().parent
+-RELEASE = "v770-6a418f044c6cedaf"
++RELEASE = "v771-c5947d8b4f73619e"
+ sys.path.insert(0, str(PACKAGE))
+ import features as feat
+ 
+@@ -96,7 +96,7 @@
+     staging = api["SkinStore"](work)
+     staging.directory.mkdir(parents=True)
+     identity = staging.publish(PACKAGE / "payload")
+-    require(identity == RELEASE, "El gestor rechazó la identidad de v770.")
++    require(identity == RELEASE, "El gestor rechazó la identidad de v771.")
+     release = staging.directory / identity
+     for item in manifest["archivos"]:
+         name = item["ruta"]
+@@ -214,7 +214,7 @@
+     restored = None
+     if target.exists():
+         # Conservar también los extras que el usuario haya añadido tras la instalación.
+-        recovery = Path(tempfile.mkdtemp(prefix="respaldo-v770-", dir=store.directory))
++        recovery = Path(tempfile.mkdtemp(prefix="respaldo-v771-", dir=store.directory))
+         target.rename(recovery / RELEASE)
+         restored = recovery.name
+     feat.official_settings(store.root, record)
+@@ -238,7 +238,7 @@
+         require(host["tested"], "This version has not been tested. Recommended: Welder 0.2.9 for Linux x86-64.")
+     api = runpy.run_path(str(MANAGER))
+     store = api["SkinStore"](root)
+-    record = store.directory / ".weldcome-v770"
++    record = store.directory / ".weldcome-v771"
+     for path in (store.directory, store.selection, record, store.directory / ".lock", root / "Welder",
+                  root / "Welder.before-skin-manager"):
+         require(not path.is_symlink(), "Se esperaba una ruta local: " + path.name)
+--- a/manifiesto-instalador.json
++++ b/manifiesto-instalador.json
+@@ -3,21 +3,21 @@
+   "producto": "Weldcome Manager",
+   "host": "Welder 0.2.9",
+   "plataforma": "linux-x86_64",
+-  "version": "1.0.0",
++  "version": "1.0.1-rc1",
+   "host_tar_sha256": "f85acbcef6304d393d835bebf03581aa9b67693ff2154fc3f30e668f82ee8248",
+   "toolkit_zip_sha256": "c5014cfd601cd4316073e74dbae5defad0ee1a0cdd7f71deaa77c9758bb3d238",
+   "archivos": [
+     {
+       "ruta": "LEEME.txt",
+-      "sha256": "ba64384ce8451e81f356804003247326860265a4bb4cb527132005d7d6523c2a",
+-      "modo": "0644",
+-      "bytes": 1532
++      "sha256": "713f43c2934c046381aa78dc8512d95f426b84b9b7d8406406415e1c75bb6e10",
++      "modo": "0644",
++      "bytes": 1481
+     },
+     {
+       "ruta": "README.txt",
+-      "sha256": "cdffc5fd2d7f7abfbb30db68659e048e1bb6da361b606475a6f39124f0ff7afa",
++      "sha256": "e5475185e92b7d2ccaa5d1351a66408ec606d3fa35fb1391705672a2631f5188",
+       "modo": "0664",
+-      "bytes": 1730
++      "bytes": 1697
+     },
+     {
+       "ruta": "avisos/LICENSE",
+@@ -747,9 +747,9 @@
+     },
+     {
+       "ruta": "features.py",
+-      "sha256": "e0ad2fd33054b57c5dcd51881b2288e4be653fbaf9771e21a7f10d264ba06b4f",
++      "sha256": "96e2b8ddab74f971fae2d28503687238ea829c28096e9a2b7c0897d6af918a3d",
+       "modo": "0664",
+-      "bytes": 6566
++      "bytes": 6571
+     },
+     {
+       "ruta": "gestor/PRIVATE-USE.txt",
+@@ -789,67 +789,67 @@
+     },
+     {
+       "ruta": "guides/de.txt",
+-      "sha256": "29b620463aa8a8a549b8159e0d37b34e96939f4afa17311c7bbc20619e675aa4",
++      "sha256": "05bf880681d85d6b1ed8a65d72b79ed98ba77b5ea3f67ede003641db0be18e9c",
+       "modo": "0664",
+-      "bytes": 1652
++      "bytes": 1656
+     },
+     {
+       "ruta": "guides/en.txt",
+-      "sha256": "bcdbeaa14b0e7ebe2a81f60b8472058f2c91eb65eb6e1ecc7923bc7ce505b129",
++      "sha256": "50297cf23245a9383f6538a286606c6c3b3ad3094892a92a2344b8e3d8b259f0",
+       "modo": "0664",
+-      "bytes": 1456
++      "bytes": 1457
+     },
+     {
+       "ruta": "guides/es.txt",
+-      "sha256": "ba64384ce8451e81f356804003247326860265a4bb4cb527132005d7d6523c2a",
++      "sha256": "bb45787c28e2cf4a138094e6c58003b88d2290982bc15a743b1391d191aac9f9",
+       "modo": "0664",
+-      "bytes": 1532
++      "bytes": 1536
+     },
+     {
+       "ruta": "guides/fr.txt",
+-      "sha256": "9fee2fb5ae8cc05424c14eff2c26cf8219c2fbc106c7bd37b7a469738f0732ad",
++      "sha256": "fcde41911d9de449c73320f3bf91a82116ed21e076676020cb7cf585f05c4123",
+       "modo": "0664",
+-      "bytes": 1609
++      "bytes": 1611
+     },
+     {
+       "ruta": "guides/it.txt",
+-      "sha256": "fd8d9aa913d2ee94c21c37f6e46ca6db0e3af2da05d900c5f936c3bc7e40324f",
++      "sha256": "9124bcb2c23b0e04b18d6953a5d90fd130dfa9359f9715cadd5cba87e103103d",
+       "modo": "0664",
+-      "bytes": 1569
++      "bytes": 1571
+     },
+     {
+       "ruta": "guides/ja.txt",
+-      "sha256": "49233325cf29f61e0513ab84d3b66901ca888f0e899103c4a26e5bb8481d1bc6",
++      "sha256": "bcd7305a382748bfbd4d661016bbf4c8143b7a17a5345e4a935a2557dedde5b6",
+       "modo": "0664",
+-      "bytes": 2016
++      "bytes": 2021
+     },
+     {
+       "ruta": "guides/ko.txt",
+-      "sha256": "2634b3712131cb6c12fb255dfc63e2f5537fd7afb665cf356453429e9c3a8300",
++      "sha256": "51d107b4197976ed957ec2eb297d293dbd557b85ec474416ac493f183ab3cb81",
+       "modo": "0664",
+-      "bytes": 1695
++      "bytes": 1699
+     },
+     {
+       "ruta": "guides/pt.txt",
+-      "sha256": "370b7e97082c76938bf4bab0120d052f311005d9d4a5674bfc21b9de838c43b6",
++      "sha256": "9a574c8b0e695f6373e9d1cfbdb7af491e573c6480af66bb3c28982a55140489",
+       "modo": "0664",
+-      "bytes": 1518
++      "bytes": 1520
+     },
+     {
+       "ruta": "guides/ru.txt",
+-      "sha256": "33da3b2e648defeff525c5c6e7fe07cbcc73377ff6d5891768af2d85f8263632",
++      "sha256": "491d6e6efe4f31d500d11dfe493b236d1bc1e15c667c083b04b65e2336fdeaca",
+       "modo": "0664",
+-      "bytes": 2353
++      "bytes": 2347
+     },
+     {
+       "ruta": "guides/zh.txt",
+-      "sha256": "2b528f0e9ea0cb9a323297693349c3ceee94a5490ff90a5254e2517368bdb5f5",
++      "sha256": "d9a8d35cdc5fb065c49de5531888df1236a88cddf4fa1fae01bf9111f77b18ab",
+       "modo": "0664",
+-      "bytes": 1384
++      "bytes": 1388
+     },
+     {
+       "ruta": "instalador.py",
+-      "sha256": "4eaecccd811c7c148420fc9d34cbed2b6b58c051dc99cde1be2dadfe43d18c72",
++      "sha256": "7c2df74156580ad149240e739e8fc7838d1b983fdcf76d6e23daabc02ecb3f3f",
+       "modo": "0644",
+       "bytes": 13836
+     },
+@@ -1449,7 +1449,7 @@
+     },
+     {
+       "ruta": "payload/skin.json",
+-      "sha256": "df5de0b040a152c9974cccd46096677fa5eef3e7ab32b32515bc191362109b55",
++      "sha256": "5c65a7e32ece0b37613897e3d4cfd9a62334559590dc8565b1d64698ec534f0c",
+       "modo": "0644",
+       "bytes": 14036
+     },
+@@ -1533,9 +1533,9 @@
+     },
+     {
+       "ruta": "payload/welder-tools/weldcome-manager/welder_familiar_nodes.py",
+-      "sha256": "df0d0b23134284c1d765965419622beaf3d7194159dae0b140a3806e26a26ea9",
+-      "modo": "0755",
+-      "bytes": 4626
++      "sha256": "3e0ba2a8dbc4b103745b0194bca39acea2cdbb9a93744c422e78c708fcf69e7a",
++      "modo": "0755",
++      "bytes": 5988
+     },
+     {
+       "ruta": "payload/welder-tools/weldcome-manager/welder_survival_toolkit.py",
+@@ -1557,9 +1557,9 @@
+     },
+     {
+       "ruta": "translations.json",
+-      "sha256": "da95293fdf5fb69f3f8599565343fd21ea1919682e60c29e4897c7a6b30de565",
++      "sha256": "7c4b970e282e20e23831b928ced81bbce5d58e6b1abd00b566eda6d7675d9b2f",
+       "modo": "0664",
+-      "bytes": 35489
++      "bytes": 34545
+     },
+     {
+       "ruta": "uninstall.sh",
+@@ -1569,11 +1569,11 @@
+     },
+     {
+       "ruta": "ventana.py",
+-      "sha256": "8db0044e6925f9f941f446395441d1f87475d93d1bb31419e1f7758d9d52c311",
++      "sha256": "2e3fab212c1def879aa1d1d4997d95f3e3501019484408104397847696375152",
+       "modo": "0664",
+-      "bytes": 17041
++      "bytes": 17049
+     }
+   ],
+-  "envoltura": "1.0.0",
+-  "payload_id": "v770-6a418f044c6cedaf"
++  "envoltura": "1.0.1-rc1",
++  "payload_id": "v771-c5947d8b4f73619e"
+ }
+--- a/payload/skin.json
++++ b/payload/skin.json
+@@ -1,6 +1,6 @@
+ {
+   "schema": 1,
+-  "version": "v770",
++  "version": "v771",
+   "sha256": {
+     "welder_ui": "162fa96c804b42b4f37a5b9d08c58e9867fccd6bde1674cf674e63ff2a4b81bb",
+     "welder-tools/nk2strata.py": "bc1172ff66d4a1aac359a9ae6ac0d49a01fc52504d424af3f34ce37d1ce332d0",
+@@ -109,7 +109,7 @@
+     "welder-tools/weldcome-manager/welder-skin-manager.py": "07ea80e8ee2021176a918f5c5f4941a01ab3a3b1b2be1490384a3b3301687e63",
+     "welder-tools/weldcome-manager/welder-skin-gui.py": "17497e7616c3c990cbfb5889b5ae7202523b3e961959f43a44f3876138a77974",
+     "welder-tools/weldcome-manager/welder_extras.py": "ae11431ca975a384848db84605af4f6df7f5d771e2e522ad063f64eef48202a3",
+-    "welder-tools/weldcome-manager/welder_familiar_nodes.py": "df0d0b23134284c1d765965419622beaf3d7194159dae0b140a3806e26a26ea9",
++    "welder-tools/weldcome-manager/welder_familiar_nodes.py": "3e0ba2a8dbc4b103745b0194bca39acea2cdbb9a93744c422e78c708fcf69e7a",
+     "welder-tools/weldcome-manager/welder_survival_toolkit.py": "c5f699a03aed36ff37c8ba8735549d82438462b6a492dff2c932c1e28dd58596",
+     "welder-tools/weldcome-manager/weldcome_official.py": "1ce5755a66a0a0ca2d7e7888b94a4c8aa985b6e44295732082cd2bd3e514aa3d",
+     "welder-tools/weldcome-manager/weldcome_packages.py": "827fe4c1181ffd41d232efd94eecb1d19551ac61c98d3ef0a4a09bd7abb92dba",
+--- a/payload/welder-tools/weldcome-manager/welder_familiar_nodes.py
++++ b/payload/welder-tools/weldcome-manager/welder_familiar_nodes.py
+@@ -1,4 +1,4 @@
+-"""Install searchable shortcuts for eight native Welder node classes."""
++"""Install searchable shortcuts for the inventoried native Welder node classes."""
+ import argparse
+ import fcntl
+ import json
+@@ -18,6 +18,41 @@
+     "SplineWarp3": "Warp with splines",
+     "VectorCornerPin": "Track a corner pin",
+     "VectorDistort": "Warp with motion vectors",
++    "Keylight": "Native port",
++    "IBKColour": "Native port",
++    "IBKGimme": "Native port",
++    "Primatte3": "Native port",
++    "IDistort": "Native port",
++    "Grade": "Native port",
++    "Add32Pulldown": "Compatibility mapping",
++    "AdjustBBox": "Compatibility mapping",
++    "Axis": "Compatibility mapping",
++    "Bilateral": "Compatibility mapping",
++    "Camera": "Compatibility mapping",
++    "CameraShake": "Compatibility mapping",
++    "Card": "Compatibility mapping",
++    "CheckerBoard": "Compatibility mapping",
++    "Convolve": "Compatibility mapping",
++    "Defocus": "Compatibility mapping",
++    "DirBlur": "Compatibility mapping",
++    "Dot": "Compatibility mapping",
++    "Glow": "Compatibility mapping",
++    "Grain": "Compatibility mapping",
++    "GridWarp": "Compatibility mapping",
++    "Inpaint": "Compatibility mapping",
++    "KeyMix": "Compatibility mapping",
++    "Light": "Compatibility mapping",
++    "Merge": "Compatibility mapping",
++    "Mirror": "Compatibility mapping",
++    "Project3D": "Compatibility mapping",
++    "ReadGeo": "Compatibility mapping",
++    "Remove32Pulldown": "Compatibility mapping",
++    "Shuffle": "Compatibility mapping",
++    "SphericalTransform": "Compatibility mapping",
++    "Text": "Compatibility mapping",
++    "Tracker": "Compatibility mapping",
++    "VectorBlur": "Compatibility mapping",
++    "ZDefocus": "Compatibility mapping"
+ }
+ 
+ 
+@@ -71,8 +106,8 @@
+         version = json.loads((Path(release) / "skin.json").read_text()).get("version")
+     except FileNotFoundError:
+         return "unsupported"
+-    # v650 is the first published registry containing all eight classes.
+-    if not isinstance(version, str) or not re.fullmatch(r"v[0-9]+", version) or int(version[1:]) < 650:
++    # The expanded catalog is sealed from v771.
++    if not isinstance(version, str) or not re.fullmatch(r"v[0-9]+", version) or int(version[1:]) < 771:
+         return "unsupported"
+     if not os.access(Path(release) / "welder_frame_server_nuke17", os.X_OK):
+         return "unsupported"
+@@ -83,7 +118,7 @@
+     folder = _location(root, release)
+     missing = _missing_classes(release)
+     if missing:
+-        raise ValueError("Select a skin with all eight native classes. Missing: " + ", ".join(missing))
++        raise ValueError("Select a skin with all the inventoried native classes. Missing: " + ", ".join(missing))
+     folder.parent.mkdir(parents=True, exist_ok=True)
+     # Lock the directory itself; the lock disappears when a failed installer exits.
+     directory_fd = os.open(folder.parent, os.O_RDONLY | os.O_DIRECTORY)
+--- a/translations.json
++++ b/translations.json
+@@ -37,7 +37,7 @@
+     "help_change": "Apply the component selection to this installation.",
+     "help_uninstall": "Restore the previous launcher and keep a local backup.",
+     "help_rollback": "Swap the active and previous releases.",
+-    "note": "The toolkit contains 82 gizmos. Familiar tools adds eight node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.",
++    "note": "82 Toolkit gizmos and 43 Familiar shortcuts. Compatibility mappings still need broader tests.",
+     "modelnote": "This option downloads the external model and CUDA runtime if needed. Internet and an NVIDIA GPU are required. Shared model files are kept on removal.",
+     "confirm": "Apply changes?",
+     "cancel": "Cancel",
+@@ -94,7 +94,7 @@
+     "help_change": "Aplica la selección de componentes a esta instalación.",
+     "help_uninstall": "Restaura el lanzador anterior y guarda una copia local.",
+     "help_rollback": "Intercambia las versiones activa y anterior.",
+-    "note": "El toolkit contiene 82 gizmos. Las herramientas Familiar añaden ocho accesos a nodos para el perfil Familiar. Sin la interfaz Familiar, Welder se abre en Studio.",
++    "note": "82 gizmos del Toolkit y 43 accesos Familiar. Las equivalencias necesitan más pruebas.",
+     "modelnote": "Esta opción descarga el modelo externo y el entorno CUDA si hacen falta. Requiere Internet y una GPU NVIDIA. Al desinstalar se conservan los modelos compartidos.",
+     "confirm": "¿Aplicar los cambios?",
+     "cancel": "Cancelar",
+@@ -151,7 +151,7 @@
+     "help_change": "Appliquer la sélection à cette installation.",
+     "help_uninstall": "Restaurer le lanceur précédent et conserver une sauvegarde locale.",
+     "help_rollback": "Échanger les versions active et précédente.",
+-    "note": "Le toolkit contient 82 gizmos. Les outils Familiar ajoutent huit raccourcis de nœuds au profil Familiar. Sans l’interface Familiar, Welder démarre en mode Studio.",
++    "note": "82 gizmos Toolkit et 43 raccourcis Familiar. Les équivalences exigent davantage de tests.",
+     "modelnote": "Cette option télécharge le modèle externe et l’environnement CUDA si nécessaire. Internet et un GPU NVIDIA sont requis. Les modèles partagés sont conservés à la désinstallation.",
+     "confirm": "Appliquer les modifications ?",
+     "cancel": "Annuler",
+@@ -208,7 +208,7 @@
+     "help_change": "Die Komponentenauswahl auf diese Installation anwenden.",
+     "help_uninstall": "Den vorherigen Starter wiederherstellen und eine lokale Sicherung behalten.",
+     "help_rollback": "Aktive und vorherige Version tauschen.",
+-    "note": "Das Toolkit enthält 82 Gizmos. Die Familiar-Werkzeuge ergänzen acht Knotenverknüpfungen im Familiar-Profil. Ohne die Familiar-Oberfläche startet Welder in Studio.",
++    "note": "82 Toolkit-Gizmos und 43 Familiar-Kurzbefehle. Entsprechungen brauchen weitere Tests.",
+     "modelnote": "Bei Bedarf werden das externe Modell und die CUDA-Laufzeitumgebung heruntergeladen. Internet und eine NVIDIA-GPU sind erforderlich. Gemeinsam genutzte Modelle bleiben bei der Deinstallation erhalten.",
+     "confirm": "Änderungen anwenden?",
+     "cancel": "Abbrechen",
+@@ -265,7 +265,7 @@
+     "help_change": "Applica la selezione dei componenti a questa installazione.",
+     "help_uninstall": "Ripristina il programma di avvio precedente e conserva una copia locale.",
+     "help_rollback": "Scambia la versione attiva con quella precedente.",
+-    "note": "Il toolkit contiene 82 gizmo. Gli strumenti Familiar aggiungono otto scorciatoie per i nodi del profilo Familiar. Senza l’interfaccia Familiar, Welder si apre in Studio.",
++    "note": "82 gizmo Toolkit e 43 scorciatoie Familiar. Le equivalenze richiedono altre prove.",
+     "modelnote": "Se necessario, questa opzione scarica il modello esterno e il runtime CUDA. Servono Internet e una GPU NVIDIA. I modelli condivisi vengono conservati alla disinstallazione.",
+     "confirm": "Applicare le modifiche?",
+     "cancel": "Annulla",
+@@ -322,7 +322,7 @@
+     "help_change": "Aplica a seleção de componentes a esta instalação.",
+     "help_uninstall": "Restaura o iniciador anterior e mantém uma cópia local.",
+     "help_rollback": "Troca a versão ativa pela anterior.",
+-    "note": "O toolkit inclui 82 gizmos. As ferramentas Familiar acrescentam oito atalhos de nós ao perfil Familiar. Sem a interface Familiar, o Welder abre no modo Studio.",
++    "note": "82 gizmos do Toolkit e 43 atalhos Familiar. As equivalências precisam de mais testes.",
+     "modelnote": "Esta opção descarrega o modelo externo e o ambiente CUDA, se necessário. Requer Internet e uma GPU NVIDIA. Os modelos partilhados são mantidos após a desinstalação.",
+     "confirm": "Aplicar alterações?",
+     "cancel": "Cancelar",
+@@ -379,7 +379,7 @@
+     "help_change": "Применить выбранный набор компонентов к этой установке.",
+     "help_uninstall": "Восстановить прежнюю программу запуска и сохранить локальную резервную копию.",
+     "help_rollback": "Поменять местами активную и предыдущую версии.",
+-    "note": "Набор содержит 82 гизмо. Инструменты Familiar добавляют восемь ярлыков узлов в профиль Familiar. Без оформления Familiar приложение Welder запускается в режиме Studio.",
++    "note": "82 gizmo Toolkit и 43 ярлыка Familiar. Соответствия требуют дополнительных тестов.",
+     "modelnote": "При необходимости будут загружены внешняя модель и среда CUDA. Требуются интернет и видеокарта NVIDIA. Общие файлы моделей сохраняются при удалении.",
+     "confirm": "Применить изменения?",
+     "cancel": "Отмена",
+@@ -436,7 +436,7 @@
+     "help_change": "将选定的组件应用到此安装位置。",
+     "help_uninstall": "恢复原来的启动程序并保留本地备份。",
+     "help_rollback": "交换当前版本和上一版本。",
+-    "note": "工具包包含 82 个 gizmo。Familiar 工具为 Familiar 配置添加八个节点快捷方式。如果不选 Familiar 界面，Welder 将以 Studio 模式启动。",
++    "note": "82 个 Toolkit gizmo 和 43 个 Familiar 快捷方式。对应功能仍需进一步测试。",
+     "modelnote": "此选项会在需要时下载外部模型和 CUDA 运行时。需要联网并配备 NVIDIA GPU。卸载时将保留共享模型文件。",
+     "confirm": "应用更改？",
+     "cancel": "取消",
+@@ -493,7 +493,7 @@
+     "help_change": "選択したコンポーネントをこのインストール先に適用します。",
+     "help_uninstall": "以前のランチャーを復元し、ローカルにバックアップを保存します。",
+     "help_rollback": "現在と以前のバージョンを入れ替えます。",
+-    "note": "ツールキットには 82 個のギズモが含まれます。Familiar ツールは Familiar プロファイルに 8 個のノードショートカットを追加します。Familiar スキンを選ばない場合、Welder は Studio で起動します。",
++    "note": "Toolkit gizmo 82 個、Familiar ショートカット 43 個。対応項目には追加検証が必要です。",
+     "modelnote": "必要に応じて外部モデルと CUDA ランタイムをダウンロードします。インターネット接続と NVIDIA GPU が必要です。共有モデルはアンインストール後も保持されます。",
+     "confirm": "変更を適用しますか？",
+     "cancel": "キャンセル",
+@@ -550,7 +550,7 @@
+     "help_change": "선택한 구성 요소를 이 설치 위치에 적용합니다.",
+     "help_uninstall": "이전 실행기를 복원하고 로컬 백업을 보관합니다.",
+     "help_rollback": "현재 버전과 이전 버전을 서로 바꿉니다.",
+-    "note": "툴킷에는 기즈모 82개가 포함되어 있습니다. Familiar 도구는 Familiar 프로필에 노드 바로가기 8개를 추가합니다. Familiar 스킨을 선택하지 않으면 Welder는 Studio 모드로 시작합니다.",
++    "note": "Toolkit gizmo 82개, Familiar 바로 가기 43개. 대응 항목은 추가 검증이 필요합니다.",
+     "modelnote": "필요한 경우 외부 모델과 CUDA 런타임을 다운로드합니다. 인터넷 연결과 NVIDIA GPU가 필요합니다. 제거해도 공유 모델 파일은 유지됩니다.",
+     "confirm": "변경 사항을 적용할까요?",
+     "cancel": "취소",
+--- a/ventana.py
++++ b/ventana.py
+@@ -134,7 +134,7 @@
+ 
+ class Window(Gtk.Window):
+     def __init__(self):
+-        super().__init__(title="Weldcome Manager 1.0.0")
++        super().__init__(title="Weldcome Manager 1.0.1-rc1")
+         self.set_icon_from_file(str(BRAND));self.set_default_size(650,-1)
+         self.set_position(Gtk.WindowPosition.CENTER)
+         self.labels={};self.parts={};self.paths=[];self.info=None
+@@ -159,7 +159,7 @@
+         hero.add(Gtk.Image.new_from_pixbuf(GdkPixbuf.Pixbuf.new_from_file_at_scale(str(BRAND),52,52,True)))
+         head=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=2);hero.pack_start(head,True,True,0)
+         title=text_label("title");title.set_text("Weldcome Manager");head.add(title)
+-        sub=text_label("subtitle");sub.set_text("1.0.0   ·   Linux x86-64");head.add(sub)
++        sub=text_label("subtitle");sub.set_text("1.0.1-rc1   ·   Linux x86-64");head.add(sub)
+         langs=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=2);hero.add(langs)
+         self.heading(langs,"language","subtitle")
+         self.lang=Gtk.ComboBoxText()

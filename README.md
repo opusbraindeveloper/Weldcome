@@ -13,8 +13,8 @@ Weldcome adds a Familiar workspace to Welder and puts skins, compositing tools, 
 | Linux x86-64 | Verified with the official Welder 0.2.9 distribution |
 | macOS / Windows | Not yet validated |
 | Familiar skin | Familiar, Studio and Original profiles checked |
-| Familiar tools | Eight native shortcuts; broader equivalence tests remain open |
-| Partial Survival Toolkit | 82 of 292 tracked originals installable; 210 outside the catalog |
+| Familiar tools | Eight shortcuts in 1.0.0; 43 in the Linux candidate; not an engine port count |
+| Partial Survival Toolkit | 82 of 292 installable, including entries needing follow-up; 210 not included, not 210 missing engine nodes |
 | Corridor Key | Local integration and model reuse verified; full first download and GPU inference outside installer acceptance |
 
 | Clean installation | Components detected |
@@ -26,3 +26,5 @@ Weldcome adds a Familiar workspace to Welder and puts skins, compositing tools, 
 **Contributions welcome.** Pick an open case from the portal, then share a minimal scene, a focused patch, or an installation report. This repo is private during testing. The repository and distributed components have their own applicable terms and third-party notices. [Repository license](LICENSE) · [Component notices and source](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0)
 
 **OPUS BRAIN DEVELOPER**
+
+[Linux candidate source changes and packaging metadata](Weldcome-1.0.1-rc1-source.patch) · apply to the unpacked **1.0.0 installer source** with `patch -p1`, then verify `SHA256SUMS`. The current release remains unchanged.
