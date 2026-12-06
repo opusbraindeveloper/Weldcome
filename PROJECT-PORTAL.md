@@ -1,0 +1,618 @@
+# Weldcome project portal
+
+[English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
+
+[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Release 1.0.0](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0)
+
+<a name="en"></a>
+## English · Project overview
+
+Full feature parity is not claimed. A tool can ship with open cases; a good render is not proof of every control or save cycle.
+
+**82 / 292** Gizmo catalog · **8** Familiar tools · **5 / 42** Verified cases / total cases
+
+Start with one reproducible case: name the tool, package version, OS and GPU, and attach a minimal non-sensitive scene with expected and actual output. Propose a focused patch and confirm controls, render, save and reopen. Follow the license and third-party notices.
+
+### What ships
+
+Five optional components: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · installation, repair, rollback, return and removal.
+
+10 EXR comparisons; CTest 10/10 per CPU, Vulkan software and Vulkan hardware.
+
+### Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.
+
+| Platform | Status |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Verified |
+| macOS | Not available yet |
+| Windows x64 | Not available yet |
+
+Local integration and model reuse verified; full fresh download and GPU inference are outside the installer acceptance tests.
+
+Curve gestures, expression links, context menus and 3D navigation need physical desktop checks. Shape, mask, deep, vector and particle cases remain open.
+
+Fresh host · no components selected
+
+42 product cases · 5 closed in original scope · 37 open or deferred.
+
+### Familiar tools
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Eight native shortcuts; 31 equivalences need broader validation and nine operator equivalents are open.
+
+[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Project progress](Guide-en.txt)
+
+### Contribute
+
+The repository is private during testing. The project is open to code contributions under the applicable license terms.
+
+Linux is the reference build. macOS needs a native build and validation by architecture; Windows needs its own installer and native validation.
+
+[Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="es"></a>
+## Español · El proyecto
+
+No hay paridad completa. Una herramienta puede venir incluida y tener casos abiertos; un buen render no demuestra que funcionen todos los controles ni la reapertura.
+
+**82 / 292** Catálogo de gizmos · **8** Herramientas Familiar · **5 / 42** Casos cerrados / casos totales
+
+Empieza por un caso reproducible: indica herramienta, versión, sistema y GPU, y adjunta una escena mínima sin datos privados con el resultado esperado y el real. Propón un parche acotado y prueba controles, render, guardado y reapertura. Respeta las licencias y avisos de terceros.
+
+### Qué incluye
+
+Cinco componentes opcionales: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · instalación, reparación, rollback, retorno y desinstalación.
+
+10 comparaciones EXR; CTest 10/10 en CPU, Vulkan software y Vulkan hardware.
+
+### Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.
+
+| Plataforma | Estado |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Verificado |
+| macOS | Aún no disponible |
+| Windows x64 | Aún no disponible |
+
+Integración local y reutilización del modelo verificadas. No se validaron la descarga completa desde cero ni la inferencia GPU en la aceptación del instalador.
+
+Los gestos de curva, enlaces, menús y navegación 3D necesitan pruebas en escritorio real. Quedan casos de formas, máscaras, deep, vectores y partículas.
+
+Instalación limpia · sin componentes
+
+42 casos de producto: 5 cerrados en su alcance original y 37 abiertos o aplazados.
+
+### Herramientas Familiar
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Ocho accesos nativos; quedan 31 equivalencias por verificar más a fondo y nueve operadores sin equivalente cerrado.
+
+[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progreso del proyecto](Guide-es.txt)
+
+### Contribuir
+
+El repositorio es privado durante las pruebas. El proyecto acepta contribuciones de código bajo las licencias aplicables.
+
+Linux es la build de referencia. macOS necesita compilación nativa y validación por arquitectura; Windows necesita su instalador y pruebas nativas.
+
+[Descargas](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="fr"></a>
+## Français · Le projet
+
+La parité complète n’est pas acquise. Un outil livré peut avoir des cas ouverts ; un bon rendu ne valide pas tous les réglages ni la réouverture.
+
+**82 / 292** Catalogue de gizmos · **8** Outils Familiar · **5 / 42** Cas clos / total
+
+Partez d’un cas reproductible : indiquez outil, version, système et GPU, puis joignez une scène minimale sans données privées et les résultats attendu et réel. Proposez un correctif ciblé et testez réglages, rendu, enregistrement et réouverture. Respectez les licences et mentions tierces.
+
+### Contenu livré
+
+Cinq composants facultatifs: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · installation, réparation, retour arrière, rétablissement et désinstallation.
+
+10 comparaisons EXR ; CTest 10/10 en CPU, Vulkan logiciel et Vulkan matériel.
+
+### Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.
+
+| Plateforme | État |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Vérifié |
+| macOS | Pas encore disponible |
+| Windows x64 | Pas encore disponible |
+
+Intégration locale et réemploi du modèle vérifiés. Le téléchargement complet et l’inférence GPU ne font pas partie de la validation de l’installateur.
+
+Gestes de courbe, liens, menus et navigation 3D restent à tester sur un vrai bureau. Des cas de formes, masques, deep, vecteurs et particules restent ouverts.
+
+Installation vierge · aucun composant
+
+42 cas produit : 5 clos dans leur périmètre initial, 37 ouverts ou reportés.
+
+### Outils Familiar
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Huit raccourcis natifs ; 31 équivalences restent à approfondir et neuf opérateurs sont sans équivalent validé.
+
+[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avancement du projet](Guide-fr.txt)
+
+### Contribuer
+
+Le dépôt reste privé pendant les tests. Les contributions au code sont possibles dans le respect des licences applicables.
+
+Linux sert de référence. macOS demande une compilation native et une validation par architecture ; Windows demande son propre installateur et des tests natifs.
+
+[Téléchargements](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="de"></a>
+## Deutsch · Projektübersicht
+
+Vollständige Funktionsgleichheit ist nicht erreicht. Enthaltene Werkzeuge können offene Fälle haben; ein korrekter Render belegt nicht alle Regler oder das erneute Öffnen.
+
+**82 / 292** Gizmo-Katalog · **8** Familiar-Werkzeuge · **5 / 42** Abgeschlossene Fälle / alle Fälle
+
+Beginne mit einem reproduzierbaren Fall: Werkzeug, Version, System und GPU sowie eine minimale Szene ohne private Daten mit Soll- und Ist-Ergebnis. Schlage einen kleinen Patch vor und prüfe Regler, Render, Speichern und erneutes Öffnen. Lizenzen und Hinweise Dritter bleiben erhalten.
+
+### Lieferumfang
+
+Fünf optionale Komponenten: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · Installation, Reparatur, Rollback, Rückkehr und Deinstallation.
+
+10 EXR-Vergleiche; CTest 10/10 auf CPU, Software-Vulkan und Hardware-Vulkan.
+
+### Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.
+
+| Plattform | Status |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Geprüft |
+| macOS | Noch nicht verfügbar |
+| Windows x64 | Noch nicht verfügbar |
+
+Lokale Integration und Wiederverwendung des Modells geprüft. Vollständiger Download und GPU-Inferenz waren nicht Teil der Installer-Abnahme.
+
+Kurvengesten, Verknüpfungen, Menüs und 3D-Navigation brauchen Desktop-Tests. Fälle zu Formen, Masken, Deep, Vektoren und Partikeln sind offen.
+
+Saubere Installation · keine Komponenten
+
+42 Produktfälle: 5 im ursprünglichen Umfang abgeschlossen, 37 offen oder zurückgestellt.
+
+### Familiar-Werkzeuge
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Acht native Kurzbefehle; 31 Entsprechungen brauchen weitere Tests, für neun Operatoren fehlt eine bestätigte Entsprechung.
+
+[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Projektfortschritt](Guide-de.txt)
+
+### Mitwirken
+
+Das Repository ist während der Tests privat. Codebeiträge sind unter den geltenden Lizenzen willkommen.
+
+Linux ist die Referenz. macOS braucht native Builds und Tests je Architektur; Windows braucht einen eigenen Installer und native Tests.
+
+[Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="it"></a>
+## Italiano · Il progetto
+
+La parità completa non è garantita. Uno strumento incluso può avere casi aperti; un buon render non dimostra tutti i controlli o la riapertura.
+
+**82 / 292** Catalogo dei gizmo · **8** Strumenti Familiar · **5 / 42** Casi chiusi / casi totali
+
+Parti da un caso riproducibile: indica strumento, versione, sistema e GPU e allega una scena minima senza dati privati con risultato atteso e reale. Proponi una modifica mirata e verifica controlli, render, salvataggio e riapertura. Rispetta licenze e avvisi di terze parti.
+
+### Cosa include
+
+Cinque componenti facoltativi: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · installazione, riparazione, rollback, ripristino e disinstallazione.
+
+10 confronti EXR; CTest 10/10 su CPU, Vulkan software e Vulkan hardware.
+
+### Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.
+
+| Piattaforma | Stato |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Verificato |
+| macOS | Non ancora disponibile |
+| Windows x64 | Non ancora disponibile |
+
+Integrazione locale e riutilizzo del modello verificati. Il download completo e l’inferenza GPU non rientrano nei test dell’installer.
+
+Gesti sulle curve, collegamenti, menu e navigazione 3D richiedono test su desktop reale. Restano casi aperti su forme, maschere, deep, vettori e particelle.
+
+Installazione pulita · nessun componente
+
+42 casi di prodotto: 5 chiusi nel loro ambito iniziale, 37 aperti o rinviati.
+
+### Strumenti Familiar
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Otto scorciatoie native; 31 equivalenze richiedono altre prove e nove operatori non hanno un equivalente verificato.
+
+[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avanzamento del progetto](Guide-it.txt)
+
+### Contribuisci
+
+Il repository è privato durante i test. I contributi al codice sono benvenuti secondo le licenze applicabili.
+
+Linux è la build di riferimento. macOS richiede compilazione nativa e verifica per architettura; Windows richiede il suo installer e test nativi.
+
+[Download](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="pt"></a>
+## Português · O projeto
+
+Não se afirma paridade total. Uma ferramenta incluída pode ter casos em aberto; um bom render não comprova todos os controlos nem a reabertura.
+
+**82 / 292** Catálogo de gizmos · **8** Ferramentas Familiar · **5 / 42** Casos fechados / total de casos
+
+Começa por um caso reproduzível: indica ferramenta, versão, sistema e GPU, e anexa uma cena mínima sem dados privados com o resultado esperado e o real. Propõe uma correção focada e testa controlos, render, gravação e reabertura. Respeita as licenças e avisos de terceiros.
+
+### O que inclui
+
+Cinco componentes opcionais: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · instalação, reparação, reversão, retorno e desinstalação.
+
+10 comparações EXR; CTest 10/10 em CPU, Vulkan por software e Vulkan por hardware.
+
+### O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.
+
+| Plataforma | Estado |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Verificado |
+| macOS | Ainda indisponível |
+| Windows x64 | Ainda indisponível |
+
+Integração local e reutilização do modelo verificadas. A transferência integral e a inferência GPU não foram validadas na aceitação do instalador.
+
+Gestos das curvas, ligações, menus e navegação 3D precisam de testes no ambiente de trabalho. Há casos abertos em formas, máscaras, deep, vetores e partículas.
+
+Instalação limpa · sem componentes
+
+42 casos de produto: 5 fechados no âmbito original e 37 abertos ou adiados.
+
+### Ferramentas Familiar
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Oito atalhos nativos; 31 equivalências pedem mais testes e nove operadores ainda não têm equivalente validado.
+
+[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progresso do projeto](Guide-pt.txt)
+
+### Contribuir
+
+O repositório é privado durante os testes. O projeto aceita contribuições de código nos termos das licenças aplicáveis.
+
+Linux é a versão de referência. O macOS precisa de compilação nativa e validação por arquitetura; o Windows precisa do próprio instalador e de testes nativos.
+
+[Transferências](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="ru"></a>
+## Русский · О проекте
+
+Полное соответствие не достигнуто. Даже у включённого инструмента могут быть открытые задачи; удачный рендер не подтверждает работу всех параметров и повторное открытие.
+
+**82 / 292** Каталог gizmo · **8** Инструменты Familiar · **5 / 42** Закрытые случаи / всего
+
+Начните с воспроизводимого случая: укажите инструмент, версию, систему и GPU, приложите минимальную сцену без личных данных и опишите ожидаемый и фактический результат. Предложите узкое исправление и проверьте параметры, рендер, сохранение и повторное открытие. Соблюдайте лицензии и сторонние уведомления.
+
+### Что входит
+
+Пять дополнительных компонентов: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · установка, исправление, откат, возврат и удаление.
+
+10 сравнений EXR; CTest 10/10 на CPU, программном и аппаратном Vulkan.
+
+### Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.
+
+| Платформа | Статус |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | Проверено |
+| macOS | Пока недоступно |
+| Windows x64 | Пока недоступно |
+
+Локальная интеграция и повторное использование модели проверены. Полная загрузка и GPU-инференс не входили в приёмку установщика.
+
+Жесты кривых, связи, меню и 3D-навигация требуют проверки на реальном рабочем столе. Остаются задачи по формам, маскам, deep, векторам и частицам.
+
+Чистая установка · без компонентов
+
+42 случая: 5 закрыты в исходном объёме, 37 открыты или отложены.
+
+### Инструменты Familiar
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+Восемь нативных ярлыков; 31 соответствие требует расширенной проверки, у девяти операторов нет подтверждённого аналога.
+
+[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Ход проекта](Guide-ru.txt)
+
+### Участие
+
+На этапе тестирования репозиторий закрыт. Вклад в код возможен на условиях применимых лицензий.
+
+Linux — эталонная сборка. Для macOS нужны нативная сборка и проверка каждой архитектуры; для Windows — отдельный установщик и нативные тесты.
+
+[Загрузки](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="zh"></a>
+## 简体中文 · 项目概览
+
+暂不宣称全面兼容。已提供的工具也可能有未解决的情况；一次正确渲染不能证明所有控件和重新打开流程都正常。
+
+**82 / 292** Gizmo 目录 · **8** Familiar 工具 · **5 / 42** 已关闭 / 全部用例
+
+从可复现的问题入手：注明工具、版本、系统和 GPU，附上不含隐私信息的最小场景以及预期和实际结果。提交范围明确的补丁，并测试控件、渲染、保存和重新打开。请遵守相关许可证和第三方声明。
+
+### 已包含内容
+
+五项可选组件: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
+
+10 项 EXR 对比；CPU、软件 Vulkan、硬件 Vulkan 的 CTest 均为 10/10。
+
+### Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。
+
+| 平台 | 状态 |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | 已验证 |
+| macOS | 尚未提供 |
+| Windows x64 | 尚未提供 |
+
+已验证本地集成与模型复用。安装器验收未包含首次完整下载及 GPU 推理。
+
+曲线拖动、表达式关联、菜单和 3D 导航仍需实际桌面测试。形状、遮罩、深度合成、向量和粒子仍有未完成的项目。
+
+全新安装 · 未选组件
+
+42 个产品用例：5 个在原范围内关闭，37 个未完成或延期。
+
+### Familiar 工具
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+八个原生快捷方式；31 项对应功能仍需深入测试，九个算子尚无已验证的对应功能。
+
+[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [项目进度](Guide-zh.txt)
+
+### 参与贡献
+
+测试期间仓库保持私有。欢迎按适用许可贡献代码。
+
+Linux 为已验证的参考版本。macOS 需要原生构建并按架构验证；Windows 需要独立安装器和原生测试。
+
+[下载](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="ja"></a>
+## 日本語 · プロジェクト概要
+
+完全な機能一致を保証するものではありません。収録済みでも未解決のケースがあり、レンダーの成功だけでは全コントロールや再読み込みを確認したことにはなりません。
+
+**82 / 292** Gizmo カタログ · **8** Familiar ツール · **5 / 42** 完了 / 全ケース
+
+再現可能なケースから始めてください。ツール、バージョン、OS、GPU、期待結果と実際の結果を記し、個人情報のない最小シーンを添付します。修正は範囲を絞り、操作・レンダー・保存・再読み込みを確認してください。ライセンスと第三者の通知を維持してください。
+
+### 収録内容
+
+5 つの追加コンポーネント: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · インストール、修復、ロールバック、復帰、削除。
+
+EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェア Vulkan で各 10/10。
+
+### Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。
+
+| プラットフォーム | 状態 |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | 検証済み |
+| macOS | 未提供 |
+| Windows x64 | 未提供 |
+
+ローカル統合とモデルの再利用を検証済みです。完全な新規ダウンロードと GPU 推論はインストーラーの検証対象外です。
+
+カーブ操作、リンク、メニュー、3D ナビゲーションは実機デスクトップでの確認が必要です。形状、マスク、Deep、ベクトル、パーティクルに未解決のケースがあります。
+
+新規インストール · 未選択
+
+全 42 件。5 件が当初の範囲で完了、37 件は未完了または延期。
+
+### Familiar ツール
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+ネイティブのショートカットは 8 個。31 項目は追加検証が必要で、9 演算子は対応未確認です。
+
+[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [進捗](Guide-ja.txt)
+
+### 貢献する
+
+テスト中はリポジトリを非公開にしています。適用されるライセンスに従ったコードへの貢献を歓迎します。
+
+Linux が基準です。macOS はネイティブビルドとアーキテクチャ別の検証、Windows は専用インストーラーとネイティブ環境での検証が必要です。
+
+[ダウンロード](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="ko"></a>
+## 한국어 · 프로젝트 개요
+
+완전한 기능 일치는 검증되지 않았습니다. 포함된 도구에도 미해결 사례가 있을 수 있으며 렌더 성공만으로 모든 제어와 다시 열기가 검증되지는 않습니다.
+
+**82 / 292** Gizmo 카탈로그 · **8** Familiar 도구 · **5 / 42** 완료 사례 / 전체 사례
+
+재현 가능한 사례 하나부터 시작하세요. 도구, 버전, OS, GPU와 예상 결과 및 실제 결과를 적고 개인정보가 없는 최소 장면을 첨부하세요. 범위가 작은 수정안을 제안하고 제어, 렌더, 저장 및 다시 열기를 검증하세요. 라이선스와 제3자 고지 사항을 지켜 주세요.
+
+### 포함 항목
+
+선택 구성 요소 5개: **Partial Survival Toolkit**, **Corridor Key**, **Corridor Key — including model installation**, **Familiar skin**, **Familiar tools**.
+
+Familiar / Studio / Original · 설치, 복구, 롤백, 복원, 제거.
+
+EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest 각각 10/10.
+
+### Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.
+
+| 플랫폼 | 상태 |
+| --- | --- |
+| Linux x86-64 · Welder 0.2.9 | 검증 완료 |
+| macOS | 아직 제공되지 않음 |
+| Windows x64 | 아직 제공되지 않음 |
+
+로컬 통합과 기존 모델 재사용을 검증했습니다. 전체 신규 다운로드와 GPU 추론은 설치 프로그램 검증 범위에 포함되지 않았습니다.
+
+곡선 조작, 연결, 메뉴 및 3D 탐색은 실제 데스크톱에서 추가로 검증해야 합니다. 모양, 마스크, Deep, 벡터 및 파티클의 미해결 사례가 남아 있습니다.
+
+새 설치 · 구성 요소 없음
+
+제품 사례 42개: 원래 범위에서 5개 완료, 37개 미완료 또는 보류.
+
+### Familiar 도구
+
+`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+
+네이티브 바로 가기는 8개입니다. 31개 대응 항목은 추가 검증이 필요하고, 연산자 9개는 검증된 대응 항목이 없습니다.
+
+[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [프로젝트 진행 상황](Guide-ko.txt)
+
+### 기여하기
+
+테스트 기간에는 저장소가 비공개입니다. 적용되는 라이선스에 따른 코드 기여를 환영합니다.
+
+Linux가 기준 빌드입니다. macOS는 네이티브 빌드와 아키텍처별 검증, Windows는 전용 설치 프로그램과 네이티브 검증이 필요합니다.
+
+[다운로드](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+
+<a name="screenshots"></a>
+## Screenshots
+
+| Clean · Linux | Installed · Linux | Compatibility · Linux |
+| --- | --- | --- |
+| ![Clean Linux installer](clean-en.png) | ![Detected components](installed-es.png) | ![Untested host](untested-en.png) |
+
+<a name="toolkit-index"></a>
+## Partial Survival Toolkit · 292 entries
+
+### Included (81)
+
+`NST_AntiAliasingFilter` · `NST_apChromaBlurNew` · `NST_apChromaMergeNew` · `NST_apChromaPremult` · `NST_apChromaUnpremult` · `NST_apDirLight` · `NST_apeScreenClean` · `NST_apFresnel` · `NST_BiasedSaturation` · `NST_BinaryAlpha` · `NST_ChannelCombiner` · `NST_ChannelControl` · `NST_ColorCopy` · `NST_ColorSmear` · `NST_Contrast` · `NST_ConvolutionMatrix` · `NST_CrossProductVector2` · `NST_CrossProductVector3` · `NST_Deep2VPosition` · `NST_DeepCopyBBox` · `NST_DeepCropSoft` · `NST_DeepFromDepth` · `NST_DeepFromPosition` · `NST_DeepHoldoutSmoother` · `NST_DeepKeyMix` · `NST_DeepMerge_Advanced` · `NST_DeepRecolorMatte` · `NST_DeepSampleCount` · `NST_DespillToColor` · `NST_Diffusion` · `NST_Distance3D` · `NST_DistanceBetween_CS` · `NST_DotProductVector2` · `NST_DotProductVector3` · `NST_DVPColorCorrect` · `NST_DVPsetLight` · `NST_DVPToImage` · `NST_Edge_Expand` · `NST_Edge_RimLight` · `NST_EdgeDetectAlias` · `NST_EdgeDetectPRO` · `NST_EdgeFromAlpha` · `NST_ErodeSmooth` · `NST_FrameHoldSpecial` · `NST_GammaPlus` · `NST_GenerateMatrix4` · `NST_GenerateSTMap` · `NST_GradeLayerPass` · `NST_HighPass` · `NST_iErode` · `NST_InvertMatrix4` · `NST_KeymixBBox` · `NST_LumaKeyer` · `NST_LumaToVector3` · `NST_MagnitudeVector2` · `NST_MagnitudeVector3` · `NST_MergeAll` · `NST_MergeBlend` · `NST_MonochromePlus` · `NST_MultiplyVector3Matrix3` · `NST_NAN_INF_Killer` · `NST_NormalizeVector2` · `NST_NormalizeVector3` · `NST_ProductMatrix4` · `NST_RotateMatrix4` · `NST_RotateVector2` · `NST_RotateVector3` · `NST_ScaleMatrix4` · `NST_ShadowMult` · `NST_Spill_Correct` · `NST_STMapToVector2` · `NST_Suppress_RGBCMY` · `NST_TransformVector3` · `NST_TranslateMatrix4` · `NST_TransposeMatrix4` · `NST_Vector2ToSTMap` · `NST_Vector3ToMatrix4` · `NST_Vectors_Direction` · `NST_Vectors_to_Degrees` · `NST_waveCustom` · `NST_WhiteBalance`
+
+### Included with follow-up (1)
+
+`NST_DeepSer`
+
+### Blocked (45)
+
+`NST_AdditiveKeyerPro` · `NST_aeRefracTHOR` · `NST_aeRelight2D` · `NST_aeShadows` · `NST_AnimationCurve` · `NST_apChroma` · `NST_apChromaTransformNew` · `NST_apDespill` · `NST_apEdgeCrush` · `NST_apEdgePush` · `NST_apeScreenGrow` · `NST_apLoop` · `NST_aPMatte_v2` · `NST_apViewerBlocker` · `NST_apVignette` · `NST_AutoCropTool` · `NST_BBoxToFormat` · `NST_BeautifulSkin` · `NST_BlacksExpon` · `NST_BlacksMatch` · `NST_bm_CurveRemapper` · `NST_bm_MatteCheck` · `NST_bm_NoiseGen` · `NST_bm_OpticalGlow` · `NST_bm_OpticalLightwrap` · `NST_C44Kernel` · `NST_CellNoise` · `NST_ChannelCreator` · `NST_ChromaSmear` · `NST_Chromatik` · `NST_ColorSampler` · `NST_ConstantPro` · `NST_ContactSheetAuto` · `NST_DasGrain` · `NST_DeflickerVelocity` · `NST_deHaze` · `NST_DirectionalBlur` · `NST_Edge` · `NST_Erode_Fine` · `NST_ExponBlurSimple` · `NST_FastComplexityDistort` · `NST_FillSampler` · `NST_FractalBlur` · `NST_FrameFiller` · `NST_FrameMedian`
+
+### Documented failure (6)
+
+`NST_Halation` · `NST_HexColor` · `NST_HighlightSuppress` · `NST_MirrorBorder` · `NST_VoronoiGradient` · `NST_WhiteSoftClip`
+
+### Awaiting validation (159)
+
+`SHA-256 e46b769c2273…` · `NST_aPCard` · `NST_apeGlow` · `NST_AutoFlare2` · `NST_bm_CameraShake` · `NST_BokehBuilder` · `NST_CameraNormals` · `NST_CardToTrack` · `NST_CardToTrack2` · `NST_CatsEyeDefocus` · `NST_ConvertPNZ` · `NST_CornerPin2D_Matrix` · `NST_CProject` · `NST_CProject2` · `NST_Deep2VP` · `NST_DeepBoolean` · `NST_DefocusSwirlyBokeh` · `NST_DummyCam` · `NST_DVP_Shader` · `NST_DVP_ToonShader` · `NST_DVPattern` · `NST_DVPfresnel` · `NST_DVPmatte` · `NST_DVPortal` · `NST_DVPrelight` · `NST_DVPrelightPT` · `NST_DVProjection` · `NST_DVPscene` · `NST_Emission` · `NST_EnvReflect_BB` · `NST_ExponGlow` · `NST_F_P_Project` · `NST_F_P_Ramp` · `NST_FlareSuperStar` · `NST_fxT_ChromaticAberration` · `NST_GeoToPoints` · `NST_Glass` · `NST_Glow_Exponential` · `NST_GlueP` · `NST_GodRaysProjector` · `NST_GradMagic` · `NST_Grain_Advanced` · `NST_GUI_Switch` · `NST_GuidedBlur` · `NST_h_gradienteditor` · `NST_h_silk` · `NST_h_stickit` · `NST_HeatWave` · `NST_HSL_Tool` · `NST_iBlurU` · `NST_iConvolve` · `NST_ID_Extractor` · `NST_IIDistort` · `NST_ImagePlane3D` · `NST_iMorph` · `NST_iMorph_v2` · `NST_InjectMatteChannel` · `NST_InverseMatrix33` · `NST_InverseMatrix44` · `NST_InvertAxis` · `NST_iTransform_ae` · `NST_ITransformU` · `NST_KeyChew` · `NST_KillOutline` · `NST_LabelFromRead` · `NST_LensEngine` · `NST_Lightning3D` · `NST_LightSwitch` · `NST_LightWrapPro` · `NST_LineTool` · `NST_Looper` · `NST_LumaGrain` · `NST_Matrix4x4_Inverse` · `NST_Matrix4x4Math` · `NST_MECfiller` · `NST_MergeAtmos` · `NST_MirrorDimension` · `NST_MorphDissolve` · `NST_MotionBlurPaint` · `NST_mScatterGeo` · `NST_N_Reflection` · `NST_Noise3D_spin` · `NST_Noise3DTexture` · `NST_NoiseAdvanced` · `NST_NormalsRotate` · `NST_origami` · `NST_P2N` · `NST_P2Z` · `NST_P_Noise_Advanced` · `NST_ParticleKiller` · `NST_ParticleLights` · `NST_PerspectiveGuide` · `NST_PlanarProjection` · `NST_PlotScanline` · `NST_PointCloudKeyer` · `NST_PosMatte_MJ` · `NST_PosPattern_MJ` · `NST_PosProjection_MJ` · `NST_Pyclopedia` · `NST_Python_and_TCL` · `NST_RadialAdvanced` · `NST_RadialDilate` · `NST_RainMaker` · `NST_Randomizer` · `NST_RankFilter` · `NST_RayDeepAO` · `NST_Reconcile3DFast` · `NST_Relight_bb` · `NST_Relight_Simple` · `NST_renameChannels` · `NST_ReProject_3D` · `NST_Rings_of_Power` · `NST_RotoCentroid` · `NST_RotoPaintTransform` · `NST_RotoQC` · `NST_RP_Reformat` · `NST_SceneDepthCalculator` · `NST_SimpleSSS` · `NST_SkyMatte` · `NST_SliceTool` · `NST_Sparky` · `NST_SpotFlare` · `NST_SpotLight` · `NST_SSMesh` · `NST_STmapInverse` · `NST_streamCart` · `NST_Symmetry` · `NST_TimeMachine` · `NST_TProject` · `NST_TProject2` · `NST_TransformCutOut` · `NST_TransformMatrix` · `NST_TransformMatrix4` · `NST_TransformMix` · `NST_TransformVector2` · `NST_Unify3DCoordinate` · `NST_UV_Map` · `NST_UV_Mapper` · `NST_UVEditor` · `NST_vector3DMathExpression` · `NST_VectorExtendEdge` · `NST_VectorTracker` · `NST_viewer_render` · `NST_WaterLens` · `NST_waterSchmutz` · `NST_waveGrade` · `NST_WaveletBlur` · `NST_waveMaker` · `NST_waveMerge` · `NST_waveRetime` · `NST_X_Aton_Volumetrics` · `NST_X_Denoise` · `NST_X_Distort` · `NST_X_Sharpen` · `NST_X_Soften` · `NST_X_Tesla` · `NST_Z2N` · `NST_Z2P` · `NST_ZeroAxis`
+
+<a name="case-index"></a>
+## Progress index · 42 cases
+
+| ID | Scope | Status |
+| --- | --- | --- |
+| G01 | MirrorBorder · AutoCrop | Open |
+| G02 | Multiply · mask | Open |
+| G03 | MirrorBorder · Crop | Open |
+| G04 | Edge_Expand · Edge Matte | Verified within original scope |
+| G05 | Edge_Expand · panel | Verified within original scope |
+| G06 | Edge_Expand · catalog | Verified within original scope |
+| G07 | ChromaSmear · VectorBlur | Open |
+| G08 | HexColor | Open |
+| G09 | VoronoiGradient | Open |
+| G10 | DeepSer · buttons | Open |
+| G11 | DeepSer · separators | Open |
+| G12 | DeepSer · sample discard | Open |
+| G13 | Glass · depth / IDistort | Open |
+| V01 | VectorDistort · inverse | Open |
+| V02 | VectorDistort · producer/sampler | Open |
+| V03 | VectorCornerPin | Open |
+| V04 | SmartVector · occlusion | Open |
+| V05 | EXR vector cache | Open |
+| D01 | PointCloudGenerator | Open |
+| D02 | Reconcile3D | Open |
+| P01 | Historical patches | Open |
+| P02 | ParticleGrid | Open |
+| P03 | ParticleSettings | Open |
+| P04 | MotionAlign / LookAt | Open |
+| P05 | Cache invalidation | Open |
+| P06 | ParticleGrid / ParticleShockWave | Open |
+| P07 | Output window | Open |
+| P08 | ParticleEmitter | Open |
+| P09 | ParticleBounce / LookAt / ParticleFuse / ParticleFieldForce | Open |
+| P10 | Attributes and evaluation order | Open |
+| F01 | Operator coverage | Open |
+| F02 | History and render queues | Open |
+| F03 | Ultimatte | Deferred |
+| F04 | 31 Familiar equivalences | Open |
+| F05 | Node graph | Open |
+| F06 | Mixed display scaling | Open |
+| F07 | Drawing tablet | Open |
+| F08 | 3D navigation | Open |
+| F09 | OpenFX extensions | Open |
+| F10 | 3D viewport | Verified within original scope |
+| F11 | Corridor Key workflow | Verified within original scope |
+| L01 | Rights and notices | Open |
+
+## Particle coverage
+
+36 classes · 642 observations · 627 matches · 13 differences · 2 without reference geometry.
+
+| Class | Observations | Matches | Differences | No reference geometry |
+| --- | ---: | ---: | ---: | ---: |
+| ParticleSettings | 28 | 20 | 6 | 2 |
+| ParticleEmitter | 14 | 14 | 0 | 0 |
+| ParticleGrid | 28 | 21 | 7 | 0 |
+| ParticleMerge | 14 | 14 | 0 | 0 |
+| ParticleInfo | 14 | 14 | 0 | 0 |
+| ParticleToGeo | 14 | 14 | 0 | 0 |
+| ParticleDirection | 14 | 14 | 0 | 0 |
+| ParticleDirectionalForce | 14 | 14 | 0 | 0 |
+| ParticleGravity | 14 | 14 | 0 | 0 |
+| ParticleDrag2 | 14 | 14 | 0 | 0 |
+| ParticlePointForce | 14 | 14 | 0 | 0 |
+| ParticleSpeedLimit | 14 | 14 | 0 | 0 |
+| ParticleWind | 14 | 14 | 0 | 0 |
+| ParticleTurbulence | 14 | 14 | 0 | 0 |
+| ParticleAttractToSphere | 14 | 14 | 0 | 0 |
+| ParticleConstrainToSphere | 14 | 14 | 0 | 0 |
+| ParticleBounce | 28 | 28 | 0 | 0 |
+| ParticleCylinderFlow | 14 | 14 | 0 | 0 |
+| ParticleDistributeSphere | 14 | 14 | 0 | 0 |
+| ParticleHelixFlow | 14 | 14 | 0 | 0 |
+| ParticleShockWave | 14 | 14 | 0 | 0 |
+| ParticleVortex | 14 | 14 | 0 | 0 |
+| ParticleColorByAge | 14 | 14 | 0 | 0 |
+| ParticleCurve | 14 | 14 | 0 | 0 |
+| ParticleLookAt | 28 | 28 | 0 | 0 |
+| ParticleMotionAlign | 28 | 28 | 0 | 0 |
+| ParticleProjectDisplace | 14 | 14 | 0 | 0 |
+| ParticleProjectImage | 14 | 14 | 0 | 0 |
+| ParticleKill | 14 | 14 | 0 | 0 |
+| ParticleSpawn | 14 | 14 | 0 | 0 |
+| ParticleFuse | 28 | 28 | 0 | 0 |
+| ParticleFlock | 14 | 14 | 0 | 0 |
+| ParticleCache | 12 | 12 | 0 | 0 |
+| ParticleFieldForce | 70 | 70 | 0 | 0 |
+| ParticleExpression | 14 | 14 | 0 | 0 |
+| ParticleBlinkScript | 14 | 14 | 0 | 0 |
+
+**OPUS BRAIN DEVELOPER** · Credits and licensing follow the [project’s terms](LICENSE) and the component notices included in the release.

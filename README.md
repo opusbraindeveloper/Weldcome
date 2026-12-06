@@ -1,48 +1,28 @@
-![Weldcome · Familiar skin for Welder](Weldcome.png)
+![Weldcome](Weldcome.png)
 
-# Weldcome Manager · Familiar
+# Weldcome · Familiar workflows for Welder
 
-Weldcome configura el perfil **Familiar** en **Welder**. Desde un mismo asistente puedes elegir el aspecto, añadir herramientas de composición, activar la integración de **Corridor Key** y reparar o revertir la instalación.
+Weldcome adds a Familiar workspace to Welder and puts skins, compositing tools, and optional components in a single manager. It is not a claim of full feature parity.
 
-[Descargas y fuentes de la versión 1.0.0](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Kit de desarrollo y pruebas](Weldcome-repositorio.zip)
+[**Project portal**](PROJECT-PORTAL.md) · [**Download v1.0.0**](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [**Report a problem**](https://github.com/opusbraindeveloper/Weldcome/issues/new)
 
-## Instalación en Linux x86-64
+[English](PROJECT-PORTAL.md#en) · [Español](PROJECT-PORTAL.md#es) · [Français](PROJECT-PORTAL.md#fr) · [Deutsch](PROJECT-PORTAL.md#de) · [Italiano](PROJECT-PORTAL.md#it) · [Português](PROJECT-PORTAL.md#pt) · [Русский](PROJECT-PORTAL.md#ru) · [简体中文](PROJECT-PORTAL.md#zh) · [日本語](PROJECT-PORTAL.md#ja) · [한국어](PROJECT-PORTAL.md#ko)
 
-1. Descarga el instalador Linux y el fichero de huellas desde la release. Compara el SHA-256 del ZIP antes de extraerlo.
-2. Prepara una copia de Welder 0.2.9 oficial. El asistente requiere una sesión gráfica, Python 3, PyGObject, GTK 3 y un destino con permisos POSIX.
-3. Extrae el ZIP completo y abre `install.sh`. Selecciona la carpeta de Welder, el idioma y los componentes. Revisa el resumen y confirma.
-4. Abre Welder para comprobar el perfil y las herramientas. Vuelve al asistente para modificar, reparar o desinstalar. La descarga opcional de modelos se ofrece por separado.
-
-### Guías del instalador
-
-[de](Guide-de.txt) · [en](Guide-en.txt) · [es](Guide-es.txt) · [fr](Guide-fr.txt) · [it](Guide-it.txt) · [ja](Guide-ja.txt) · [ko](Guide-ko.txt) · [pt](Guide-pt.txt) · [ru](Guide-ru.txt) · [zh](Guide-zh.txt)
-
-## El asistente
-
-| Instalación limpia | Componentes instalados |
+| Component | 1.0.0 status |
 | --- | --- |
-| ![Selección inicial en inglés](clean-en.png) | ![Componentes detectados en español](installed-es.png) |
+| Linux x86-64 | Verified with the official Welder 0.2.9 distribution |
+| macOS / Windows | Not yet validated |
+| Familiar skin | Familiar, Studio and Original profiles checked |
+| Familiar tools | Eight native shortcuts; broader equivalence tests remain open |
+| Partial Survival Toolkit | 82 of 292 tracked originals installable; 210 outside the catalog |
+| Corridor Key | Local integration and model reuse verified; full first download and GPU inference outside installer acceptance |
 
-[Reparación en inglés](installed-en.png) · [Aviso de compatibilidad](untested-en.png)
-
-## Objetivos y estado
-
-| Objetivo | Estado en 1.0.0 |
+| Clean installation | Components detected |
 | --- | --- |
-| Instalador gráfico Linux, diez idiomas y cinco opciones de componentes | Cumplido sobre Welder 0.2.9 oficial x86-64 |
-| Partial Survival Toolkit y Familiar tools | 82 gizmos y ocho accesos nativos verificados |
-| Instalar, modificar, reparar, reinstalar, revertir y desinstalar | Verificado en réplicas Linux |
-| Corridor Key con recursos locales | Integración y reutilización verificadas. Descarga completa e inferencia GPU pendientes de validación |
-| Regresión de imagen y motor | Diez comparaciones EXR sin error de muestra. CTest 10/10 en CPU, Vulkan por software y Vulkan por hardware |
-| Windows x64 | Pendiente de port con MinGW-w64 y pruebas de instalación, reparación, render y rollback en Windows |
-| macOS | Pendiente de compilación con SDK nativo, empaquetado y pruebas por arquitectura. Firma y notarización por verificar |
+| ![Clean installer](clean-en.png) | ![Detected components](installed-es.png) |
 
-## Para desarrolladores y testers
+**Start on a clean copy.** Download the Linux ZIP and its checksum, verify SHA-256, extract it, and open `install.sh`. Pick the Welder folder and the components you want. [Installation guide](Guide-en.txt)
 
-La release contiene el instalador completo, el árbol de fuentes nativas y el handover de QA. El kit del repositorio contiene la envoltura editable, documentación del catálogo, criterios de aceptación y plantilla de incidencias. Verifica los archivos con `SHA256SUMS`. Empieza por `HANDOVER.md` dentro del archivo de QA y `src/BUILD.md` dentro del archivo de fuentes. En Windows y macOS, registra sistema, arquitectura, versión del host, huella del paquete y resultado de cada prueba.
+**Contributions welcome.** Pick an open case from the portal, then share a minimal scene, a focused patch, or an installation report. This repo is private during testing. The repository and distributed components have their own applicable terms and third-party notices. [Repository license](LICENSE) · [Component notices and source](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0)
 
-## Créditos y licencias
-
-**Welder** es el compositor anfitrión y el origen del código nativo de referencia. **Corridor Key** es el proyecto de keying integrado como componente opcional. **OPUS BRAIN DEVELOPER** publica Weldcome Manager y el perfil Familiar. Cada componente conserva su licencia y sus atribuciones. Consulta `src/LICENSE`, `src/THIRD_PARTY_NOTICES.md` y los avisos incluidos con el instalador para conocer los términos de los componentes distribuidos.
-
-[Welder · proyecto original](https://github.com/weldereffects/welder) · [Corridor Key · Niko Pueringer / Corridor](https://github.com/nikopueringer/CorridorKey2.0)
+**OPUS BRAIN DEVELOPER**
