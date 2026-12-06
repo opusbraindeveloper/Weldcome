@@ -1,0 +1,29 @@
+Weldcome Manager 1.0.0 · Linux x86-64
+OPUS BRAIN DEVELOPER
+
+Extract the complete ZIP and run install.sh. Choose the Welder folder, review the detected components and confirm the operation.
+Recommended: official Welder 0.2.9 for Linux x86-64. A graphical session, Python 3, PyGObject and GTK 3 are required.
+
+Components
+  Partial Survival Toolkit
+  Corridor Key
+  Corridor Key — including model installation
+  Familiar skin
+  Familiar tools
+
+The toolkit contains 82 gizmos. Familiar tools adds eight node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
+This option downloads the external model and CUDA runtime if needed. Internet and an NVIDIA GPU are required. Shared model files are kept on removal.
+
+Action
+Install · Install the manager with the selected components.
+Repair installation · Restore the recorded components and their files.
+Reinstall · Reinstall the manager using the selection below.
+Modify components · Apply the component selection to this installation.
+Uninstall · Restore the previous launcher and keep a local backup.
+Switch to previous version · Swap the active and previous releases.
+
+./install.sh --lang en
+./install.sh --welder ../Welder status
+./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
+./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
+./uninstall.sh --welder ../Welder

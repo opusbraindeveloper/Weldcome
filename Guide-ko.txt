@@ -1,0 +1,29 @@
+Weldcome Manager 1.0.0 · Linux x86-64
+OPUS BRAIN DEVELOPER
+
+ZIP 전체를 압축 해제한 뒤 install.sh를 실행하세요. Welder 폴더를 선택하고 감지된 구성 요소를 검토한 뒤 확인하세요.
+Linux x86-64용 Welder 0.2.9 공식 버전을 권장합니다. 그래픽 세션, Python 3, PyGObject 및 GTK 3이 필요합니다.
+
+구성 요소
+  Partial Survival Toolkit
+  Corridor Key
+  Corridor Key — 모델 설치 포함
+  Familiar 스킨
+  Familiar 도구
+
+툴킷에는 기즈모 82개가 포함되어 있습니다. Familiar 도구는 Familiar 프로필에 노드 바로가기 8개를 추가합니다. Familiar 스킨을 선택하지 않으면 Welder는 Studio 모드로 시작합니다.
+필요한 경우 외부 모델과 CUDA 런타임을 다운로드합니다. 인터넷 연결과 NVIDIA GPU가 필요합니다. 제거해도 공유 모델 파일은 유지됩니다.
+
+작업
+설치 · 선택한 구성 요소와 함께 관리자를 설치합니다.
+설치 복구 · 기록된 구성 요소와 해당 파일을 복원합니다.
+다시 설치 · 아래에서 선택한 구성 요소로 관리자를 다시 설치합니다.
+구성 요소 변경 · 선택한 구성 요소를 이 설치 위치에 적용합니다.
+제거 · 이전 실행기를 복원하고 로컬 백업을 보관합니다.
+이전 버전으로 전환 · 현재 버전과 이전 버전을 서로 바꿉니다.
+
+./install.sh --lang ko
+./install.sh --welder ../Welder status
+./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
+./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
+./uninstall.sh --welder ../Welder
