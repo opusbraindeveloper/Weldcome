@@ -2,7 +2,7 @@
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
 
-[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Release 1.0.0](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0)
+[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Linux prerelease 1.0.1-rc1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1)
 
 <a name="en"></a>
 ## English · Project overview
@@ -54,7 +54,7 @@ Fresh host · no components selected
 
 A native identifier or a successful import is not proof of parity. This list tracks evidenced ports and named equivalents, not all engine identifiers.
 
-[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Project progress](Guide-en.txt)
+[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Project progress](Guide-en.txt)
 
 ### Contribute
 
@@ -114,7 +114,7 @@ Instalación limpia · sin componentes
 
 Un identificador nativo o una importación correcta no demuestran paridad. Aquí se recogen ports con evidencia y equivalencias identificadas, no todos los identificadores del motor.
 
-[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progreso del proyecto](Guide-es.txt)
+[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Progreso del proyecto](Guide-es.txt)
 
 ### Contribuir
 
@@ -174,7 +174,7 @@ Installation vierge · aucun composant
 
 Un identifiant natif ou un import réussi ne garantit pas la parité. La liste présente les portages documentés et les correspondances identifiées.
 
-[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avancement du projet](Guide-fr.txt)
+[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Avancement du projet](Guide-fr.txt)
 
 ### Contribuer
 
@@ -234,7 +234,7 @@ Saubere Installation · keine Komponenten
 
 Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Erfasst sind belegte Portierungen und bekannte Entsprechungen.
 
-[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Projektfortschritt](Guide-de.txt)
+[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Projektfortschritt](Guide-de.txt)
 
 ### Mitwirken
 
@@ -294,7 +294,7 @@ Installazione pulita · nessun componente
 
 Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco riguarda port documentati ed equivalenze identificate.
 
-[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Avanzamento del progetto](Guide-it.txt)
+[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Avanzamento del progetto](Guide-it.txt)
 
 ### Contribuisci
 
@@ -354,7 +354,7 @@ Instalação limpa · sem componentes
 
 Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abrange ports documentados e equivalências identificadas.
 
-[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Progresso do projeto](Guide-pt.txt)
+[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Progresso do projeto](Guide-pt.txt)
 
 ### Contribuir
 
@@ -414,7 +414,7 @@ Familiar / Studio / Original · установка, исправление, от
 
 Имя класса или успешный импорт не доказывают полного соответствия. Список охватывает подтверждённые порты и найденные аналоги.
 
-[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [Ход проекта](Guide-ru.txt)
+[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [Ход проекта](Guide-ru.txt)
 
 ### Участие
 
@@ -474,7 +474,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 原生标识或成功导入不代表功能完全一致。此处列出有证据的移植和已确认的对应项。
 
-[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [项目进度](Guide-zh.txt)
+[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [项目进度](Guide-zh.txt)
 
 ### 参与贡献
 
@@ -534,7 +534,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 ネイティブ名やインポートの成功だけでは完全な一致は確認できません。ここでは実績のある移植と判明した対応項目を掲載します。
 
-[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [進捗](Guide-ja.txt)
+[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [進捗](Guide-ja.txt)
 
 ### 貢献する
 
@@ -594,7 +594,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 네이티브 이름이나 가져오기 성공만으로 완전한 동등성이 입증되지는 않습니다. 근거가 있는 포트와 확인된 대응 항목을 정리했습니다.
 
-[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.0) · [프로젝트 진행 상황](Guide-ko.txt)
+[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc1) · [프로젝트 진행 상황](Guide-ko.txt)
 
 ### 기여하기
 
@@ -614,7 +614,7 @@ Linux가 기준 빌드입니다. macOS는 네이티브 빌드와 아키텍처별
 <a name="familiar-inventory"></a>
 ## Familiar · native ports and compatibility mappings
 
-These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; 1.0.1-rc1 is a private Linux candidate with 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
+These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; the 1.0.1-rc1 private Linux prerelease ships 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
 
 | Native class | 1.0.0 shortcut | 1.0.1-rc1 shortcut | Basis |
 | --- | --- | --- | --- |

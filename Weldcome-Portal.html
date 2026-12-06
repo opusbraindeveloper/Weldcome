@@ -9,7 +9,7 @@ const lang=el('lang'); for(const [code,a] of Object.entries(D.L)){const o=docume
 let c=new URLSearchParams(location.search).get('lang')||'en'; if(!D.L[c])c='en';lang.value=c;
 function draw(){const a=D.L[c],k=D.K[c], f=el('find'),sel=el('filter'); const old=sel.value, z=D.coverage.labels[c], cov=D.coverage;
 document.documentElement.lang=c==='zh'?'zh-Hans':c;el('menu').innerHTML=sections.map(([id,n])=>'<a href="#'+id+'">'+esc(a[n])+'</a>').join(' ');
-el('tag').textContent='MANAGER 1.0.0 · v770'; el('intro').textContent=a[29];el('limit').textContent=a[30];el('cta').innerHTML=link(a[26],R+'/releases/tag/v1.0.0')+link(a[27],R+'/blob/main/Guide-'+c+'.txt');
+el('tag').textContent='MANAGER 1.0.1-rc1 · v771'; el('intro').textContent=a[29];el('limit').textContent=a[30];el('cta').innerHTML=link(a[26],R+'/releases/tag/v1.0.1-rc1')+link(a[27],R+'/blob/main/Guide-'+c+'.txt');
 for(const [id,n] of sections.slice(1))el(id+'H').textContent=a[n];
 el('metrics').innerHTML=[['82 / 292',a[5]],['8',a[6]],['5 / 42',k[2]]].map(([n,t])=>'<div class="card"><div class="metric">'+n+'</div><p>'+esc(t)+'</p></div>').join('');
 el('component').innerHTML='<p>'+esc(k[0])+'</p><ul>'+['Partial Survival Toolkit','Corridor Key','Corridor Key — including model installation','Familiar skin','Familiar tools'].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><p>'+esc(k[8])+'</p><p>'+esc(a[34])+'</p>';
