@@ -2,12 +2,14 @@
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
 
-[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Linux prerelease 1.0.1-rc3](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3)
+[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Linux prerelease 1.0.1-rc4](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
 
 <a name="en"></a>
 ## English · Project overview
 
-**Linux RC3.** Floating Panels is included with Familiar and off by default. RC3 also bundles Linux dependencies, improves error reporting and provides a Corridor Key model-only retry.
+**Linux RC4.** Floating Panels is included with Familiar and off by default. The installer also bundles Linux dependencies, improves error reporting and provides a Corridor Key model-only retry.
+
+**Familiar · v776.** Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
 
 Full feature parity is not claimed. A tool can ship with open cases; a good render is not proof of every control or save cycle.
 
@@ -17,7 +19,7 @@ Start with one reproducible case: name the tool, package version, OS and GPU, an
 
 ### What ships
 
-| What ships | Installer 1.0.0 | Linux candidate 1.0.1-rc3 | Status |
+| What ships | Installer 1.0.0 | Linux candidate 1.0.1-rc4 | Status |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Ported; more checks needed |
 | Familiar · Compatibility mapping | 31 → 29 | 29 | More validation needed |
@@ -56,7 +58,7 @@ Fresh host · no components selected
 
 A native identifier or a successful import is not proof of parity. This list tracks evidenced ports and named equivalents, not all engine identifiers.
 
-[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Project progress](Guide-en.txt)
+[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Project progress](Guide-en.txt)
 
 ### Contribute
 
@@ -69,7 +71,9 @@ Linux is the reference build. macOS needs a native build and validation by archi
 <a name="es"></a>
 ## Español · El proyecto
 
-**Linux RC3.** Familiar incluye Floating Panels, desactivado por defecto. RC3 también incluye las bibliotecas de Linux, muestra errores detallados y permite reintentar solo los modelos de Corridor Key.
+**Linux RC4.** Familiar incluye Floating Panels, desactivado por defecto. El instalador también incluye las bibliotecas de Linux, muestra errores detallados y permite reintentar solo los modelos de Corridor Key.
+
+**Familiar · v776.** Las flechas editan el dígito del cursor sin quitar la rueda. Los filtros nuevos prolongan los bordes sin sustituir el negro explícito. La barra del Viewer gana espacio; en Read un clic abre carpetas.
 
 No hay paridad completa. Una herramienta puede venir incluida y tener casos abiertos; un buen render no demuestra que funcionen todos los controles ni la reapertura.
 
@@ -79,7 +83,7 @@ Empieza por un caso reproducible: indica herramienta, versión, sistema y GPU, y
 
 ### Qué incluye
 
-| Qué incluye | Instalador 1.0.0 | Candidato Linux 1.0.1-rc3 | Estado |
+| Qué incluye | Instalador 1.0.0 | Candidato Linux 1.0.1-rc4 | Estado |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portado; faltan pruebas |
 | Familiar · Equivalencia importable | 31 → 29 | 29 | Faltan pruebas |
@@ -118,7 +122,7 @@ Instalación limpia · sin componentes
 
 Un identificador nativo o una importación correcta no demuestran paridad. Aquí se recogen ports con evidencia y equivalencias identificadas, no todos los identificadores del motor.
 
-[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Progreso del proyecto](Guide-es.txt)
+[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Progreso del proyecto](Guide-es.txt)
 
 ### Contribuir
 
@@ -131,7 +135,9 @@ Linux es la build de referencia. macOS necesita compilación nativa y validació
 <a name="fr"></a>
 ## Français · Le projet
 
-**Linux RC3.** Familiar inclut les panneaux flottants, désactivés par défaut. RC3 fournit aussi les bibliothèques Linux, des erreurs détaillées et une relance des seuls modèles Corridor Key.
+**Linux RC4.** Familiar inclut les panneaux flottants, désactivés par défaut. L’installateur fournit aussi les bibliothèques Linux, des erreurs détaillées et une relance des seuls modèles Corridor Key.
+
+**Familiar · v776.** Les flèches modifient le chiffre au curseur; la molette reste active. Les nouveaux filtres prolongent les bords sans remplacer le noir explicite. La barre du Viewer gagne de la place; un clic ouvre un dossier dans Read.
 
 La parité complète n’est pas acquise. Un outil livré peut avoir des cas ouverts ; un bon rendu ne valide pas tous les réglages ni la réouverture.
 
@@ -141,7 +147,7 @@ Partez d’un cas reproductible : indiquez outil, version, système et GPU, puis
 
 ### Contenu livré
 
-| Contenu livré | Installateur 1.0.0 | Candidat Linux 1.0.1-rc3 | État |
+| Contenu livré | Installateur 1.0.0 | Candidat Linux 1.0.1-rc4 | État |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Porté; tests à compléter |
 | Familiar · Correspondance à l’import | 31 → 29 | 29 | Validation à compléter |
@@ -180,7 +186,7 @@ Installation vierge · aucun composant
 
 Un identifiant natif ou un import réussi ne garantit pas la parité. La liste présente les portages documentés et les correspondances identifiées.
 
-[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Avancement du projet](Guide-fr.txt)
+[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Avancement du projet](Guide-fr.txt)
 
 ### Contribuer
 
@@ -193,7 +199,9 @@ Linux sert de référence. macOS demande une compilation native et une validatio
 <a name="de"></a>
 ## Deutsch · Projektübersicht
 
-**Linux RC3.** Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. RC3 bringt Linux-Bibliotheken, detaillierte Fehler und einen separaten Modell-Download für Corridor Key.
+**Linux RC4.** Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Der Installer bringt Linux-Bibliotheken, detaillierte Fehler und einen separaten Modell-Download für Corridor Key.
+
+**Familiar · v776.** Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
 
 Vollständige Funktionsgleichheit ist nicht erreicht. Enthaltene Werkzeuge können offene Fälle haben; ein korrekter Render belegt nicht alle Regler oder das erneute Öffnen.
 
@@ -203,7 +211,7 @@ Beginne mit einem reproduzierbaren Fall: Werkzeug, Version, System und GPU sowie
 
 ### Lieferumfang
 
-| Lieferumfang | Installer 1.0.0 | Linux-Kandidat 1.0.1-rc3 | Status |
+| Lieferumfang | Installer 1.0.0 | Linux-Kandidat 1.0.1-rc4 | Status |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portiert; weitere Tests nötig |
 | Familiar · Import-Entsprechung | 31 → 29 | 29 | Weitere Tests nötig |
@@ -242,7 +250,7 @@ Saubere Installation · keine Komponenten
 
 Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Erfasst sind belegte Portierungen und bekannte Entsprechungen.
 
-[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Projektfortschritt](Guide-de.txt)
+[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Projektfortschritt](Guide-de.txt)
 
 ### Mitwirken
 
@@ -255,7 +263,9 @@ Linux ist die Referenz. macOS braucht native Builds und Tests je Architektur; Wi
 <a name="it"></a>
 ## Italiano · Il progetto
 
-**Linux RC3.** Familiar include pannelli flottanti, disattivati per impostazione predefinita. RC3 include anche le librerie Linux, errori dettagliati e il nuovo tentativo per i soli modelli Corridor Key.
+**Linux RC4.** Familiar include pannelli flottanti, disattivati per impostazione predefinita. L’installatore include anche le librerie Linux, errori dettagliati e il nuovo tentativo per i soli modelli Corridor Key.
+
+**Familiar · v776.** Le frecce modificano la cifra al cursore; la rotella resta attiva. I nuovi filtri estendono i bordi senza sostituire il nero esplicito. La barra del Viewer usa più spazio; in Read basta un clic per aprire una cartella.
 
 La parità completa non è garantita. Uno strumento incluso può avere casi aperti; un buon render non dimostra tutti i controlli o la riapertura.
 
@@ -265,7 +275,7 @@ Parti da un caso riproducibile: indica strumento, versione, sistema e GPU e alle
 
 ### Cosa include
 
-| Cosa include | Installer 1.0.0 | Candidato Linux 1.0.1-rc3 | Stato |
+| Cosa include | Installer 1.0.0 | Candidato Linux 1.0.1-rc4 | Stato |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portato; servono altri test |
 | Familiar · Equivalenza di importazione | 31 → 29 | 29 | Da verificare ulteriormente |
@@ -304,7 +314,7 @@ Installazione pulita · nessun componente
 
 Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco riguarda port documentati ed equivalenze identificate.
 
-[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Avanzamento del progetto](Guide-it.txt)
+[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Avanzamento del progetto](Guide-it.txt)
 
 ### Contribuisci
 
@@ -317,7 +327,9 @@ Linux è la build di riferimento. macOS richiede compilazione nativa e verifica 
 <a name="pt"></a>
 ## Português · O projeto
 
-**Linux RC3.** O Familiar inclui painéis flutuantes, desativados por padrão. O RC3 inclui bibliotecas Linux, erros detalhados e a opção de repetir apenas a instalação dos modelos Corridor Key.
+**Linux RC4.** O Familiar inclui painéis flutuantes, desativados por padrão. O instalador inclui bibliotecas Linux, erros detalhados e a opção de repetir apenas a instalação dos modelos Corridor Key.
+
+**Familiar · v776.** As setas ajustam o dígito no cursor sem desativar a roda. Os novos filtros estendem as bordas sem substituir o preto explícito. O Viewer aproveita mais espaço; um clique abre pastas em Read.
 
 Não se afirma paridade total. Uma ferramenta incluída pode ter casos em aberto; um bom render não comprova todos os controlos nem a reabertura.
 
@@ -327,7 +339,7 @@ Começa por um caso reproduzível: indica ferramenta, versão, sistema e GPU, e 
 
 ### O que inclui
 
-| O que inclui | Instalador 1.0.0 | Candidato Linux 1.0.1-rc3 | Estado |
+| O que inclui | Instalador 1.0.0 | Candidato Linux 1.0.1-rc4 | Estado |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portado; faltam testes |
 | Familiar · Equivalência na importação | 31 → 29 | 29 | Faltam testes |
@@ -366,7 +378,7 @@ Instalação limpa · sem componentes
 
 Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abrange ports documentados e equivalências identificadas.
 
-[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Progresso do projeto](Guide-pt.txt)
+[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Progresso do projeto](Guide-pt.txt)
 
 ### Contribuir
 
@@ -379,7 +391,9 @@ Linux é a versão de referência. O macOS precisa de compilação nativa e vali
 <a name="ru"></a>
 ## Русский · О проекте
 
-**Linux RC3.** Плавающие панели Familiar по умолчанию выключены. В RC3 включены библиотеки Linux, подробные сообщения об ошибках и отдельный повтор загрузки моделей Corridor Key.
+**Linux RC4.** Плавающие панели Familiar по умолчанию выключены. В установщик включены библиотеки Linux, подробные сообщения об ошибках и отдельный повтор загрузки моделей Corridor Key.
+
+**Familiar · v776.** Стрелки изменяют разряд у курсора; колесо мыши работает как раньше. Новые фильтры продолжают края, сохраняя явный чёрный цвет. Панель Viewer использует больше места; папки в Read открываются одним щелчком.
 
 Полное соответствие не достигнуто. Даже у включённого инструмента могут быть открытые задачи; удачный рендер не подтверждает работу всех параметров и повторное открытие.
 
@@ -389,7 +403,7 @@ Linux é a versão de referência. O macOS precisa de compilação nativa e vali
 
 ### Что входит
 
-| Что входит | Установщик 1.0.0 | Кандидат Linux 1.0.1-rc3 | Статус |
+| Что входит | Установщик 1.0.0 | Кандидат Linux 1.0.1-rc4 | Статус |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Портировано; нужны тесты |
 | Familiar · Соответствие при импорте | 31 → 29 | 29 | Нужны дополнительные тесты |
@@ -428,7 +442,7 @@ Familiar / Studio / Original · установка, исправление, от
 
 Имя класса или успешный импорт не доказывают полного соответствия. Список охватывает подтверждённые порты и найденные аналоги.
 
-[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [Ход проекта](Guide-ru.txt)
+[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Ход проекта](Guide-ru.txt)
 
 ### Участие
 
@@ -441,7 +455,9 @@ Linux — эталонная сборка. Для macOS нужны нативн�
 <a name="zh"></a>
 ## 简体中文 · 项目概览
 
-**Linux RC3.** Familiar 自带浮动面板，默认关闭。RC3 还包含 Linux 库、详细错误提示和仅重试 Corridor Key 模型的选项。
+**Linux RC4.** Familiar 自带浮动面板，默认关闭。安装器还包含 Linux 库、详细错误提示和仅重试 Corridor Key 模型的选项。
+
+**Familiar · v776.** 方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。
 
 暂不宣称全面兼容。已提供的工具也可能有未解决的情况；一次正确渲染不能证明所有控件和重新打开流程都正常。
 
@@ -451,7 +467,7 @@ Linux — эталонная сборка. Для macOS нужны нативн�
 
 ### 已包含内容
 
-| 已包含内容 | 安装器 1.0.0 | Linux 候选版 1.0.1-rc3 | 状态 |
+| 已包含内容 | 安装器 1.0.0 | Linux 候选版 1.0.1-rc4 | 状态 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 已移植；仍需测试 |
 | Familiar · 导入对应功能 | 31 → 29 | 29 | 需进一步验证 |
@@ -490,7 +506,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 原生标识或成功导入不代表功能完全一致。此处列出有证据的移植和已确认的对应项。
 
-[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [项目进度](Guide-zh.txt)
+[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [项目进度](Guide-zh.txt)
 
 ### 参与贡献
 
@@ -503,7 +519,9 @@ Linux 为已验证的参考版本。macOS 需要原生构建并按架构验证�
 <a name="ja"></a>
 ## 日本語 · プロジェクト概要
 
-**Linux RC3.** Familiar のフローティングパネルは既定で無効です。RC3 は Linux ライブラリと詳細なエラー表示を備え、Corridor Key のモデルだけを再試行できます。
+**Linux RC4.** Familiar のフローティングパネルは既定で無効です。RC3 は Linux ライブラリと詳細なエラー表示を備え、Corridor Key のモデルだけを再試行できます。
+
+**Familiar · v776.** 矢印キーでカーソル位置の桁を調整し、マウスホイールも引き続き使えます。新規フィルターは明示的な黒を維持したまま画像端を延長します。Viewer のツールバーが広くなり、Read ではフォルダーをクリック一回で開けます。
 
 完全な機能一致を保証するものではありません。収録済みでも未解決のケースがあり、レンダーの成功だけでは全コントロールや再読み込みを確認したことにはなりません。
 
@@ -513,7 +531,7 @@ Linux 为已验证的参考版本。macOS 需要原生构建并按架构验证�
 
 ### 収録内容
 
-| 収録内容 | インストーラー 1.0.0 | Linux 候補版 1.0.1-rc3 | 状態 |
+| 収録内容 | インストーラー 1.0.0 | Linux 候補版 1.0.1-rc4 | 状態 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 移植済み・要追加テスト |
 | Familiar · 読み込み時の対応 | 31 → 29 | 29 | 要追加検証 |
@@ -552,7 +570,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 ネイティブ名やインポートの成功だけでは完全な一致は確認できません。ここでは実績のある移植と判明した対応項目を掲載します。
 
-[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [進捗](Guide-ja.txt)
+[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [進捗](Guide-ja.txt)
 
 ### 貢献する
 
@@ -565,7 +583,9 @@ Linux が基準です。macOS はネイティブビルドとアーキテクチ�
 <a name="ko"></a>
 ## 한국어 · 프로젝트 개요
 
-**Linux RC3.** Familiar의 플로팅 패널은 기본적으로 꺼져 있습니다. RC3는 Linux 라이브러리, 상세 오류 메시지, Corridor Key 모델만 다시 시도하는 기능을 제공합니다.
+**Linux RC4.** Familiar의 플로팅 패널은 기본적으로 꺼져 있습니다. RC3는 Linux 라이브러리, 상세 오류 메시지, Corridor Key 모델만 다시 시도하는 기능을 제공합니다.
+
+**Familiar · v776.** 화살표 키로 커서 위치의 자릿값을 조정하고 마우스 휠은 그대로 사용합니다. 새 필터는 지정한 검은 영역을 유지하면서 이미지 가장자리를 확장합니다. Viewer 도구 모음은 공간을 더 활용하며 Read에서 한 번 클릭해 폴더를 열 수 있습니다.
 
 완전한 기능 일치는 검증되지 않았습니다. 포함된 도구에도 미해결 사례가 있을 수 있으며 렌더 성공만으로 모든 제어와 다시 열기가 검증되지는 않습니다.
 
@@ -575,7 +595,7 @@ Linux が基準です。macOS はネイティブビルドとアーキテクチ�
 
 ### 포함 항목
 
-| 포함 항목 | 설치 프로그램 1.0.0 | Linux 후보 1.0.1-rc3 | 상태 |
+| 포함 항목 | 설치 프로그램 1.0.0 | Linux 후보 1.0.1-rc4 | 상태 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 포팅됨 · 추가 테스트 필요 |
 | Familiar · 가져오기 대응 항목 | 31 → 29 | 29 | 추가 검증 필요 |
@@ -614,7 +634,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 네이티브 이름이나 가져오기 성공만으로 완전한 동등성이 입증되지는 않습니다. 근거가 있는 포트와 확인된 대응 항목을 정리했습니다.
 
-[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc3) · [프로젝트 진행 상황](Guide-ko.txt)
+[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [프로젝트 진행 상황](Guide-ko.txt)
 
 ### 기여하기
 
@@ -634,9 +654,9 @@ Linux가 기준 빌드입니다. macOS는 네이티브 빌드와 아키텍처별
 <a name="familiar-inventory"></a>
 ## Familiar · native ports and compatibility mappings
 
-These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; the 1.0.1-rc3 private Linux prerelease ships 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
+These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; the 1.0.1-rc4 private Linux prerelease ships 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
 
-| Native class | 1.0.0 shortcut | 1.0.1-rc3 shortcut | Basis |
+| Native class | 1.0.0 shortcut | 1.0.1-rc4 shortcut | Basis |
 | --- | --- | --- | --- |
 | `BlinkScript` | ✓ | ✓ | Original shortcut |
 | `PointCloudGenerator` | ✓ | ✓ | Original shortcut |

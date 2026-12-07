@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 完整解压 ZIP 文件并运行 install.sh。选择 Welder 文件夹，检查检测到的组件，然后确认操作。
@@ -27,3 +27,8 @@ OPUS BRAIN DEVELOPER
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Familiar 自带浮动面板，默认关闭。启用路径：Weldcome → Floating Panels。
+
+Familiar · RC4
+方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。

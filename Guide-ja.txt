@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 ZIP 全体を展開し、install.sh を実行します。Welder フォルダーを選び、検出されたコンポーネントを確認して操作を確定してください。
@@ -11,7 +11,7 @@ Linux x86-64 用の公式版 Welder 0.2.9 を推奨します。 グラフィカ�
   Familiar スキン
   Familiar ツール
 
-ツールキットには 82 個のギズモが含まれます。Familiar ツールは Familiar プロファイルに 8 個のノードショートカットを追加します。Familiar スキンを選ばない場合、Welder は Studio で起動します。
+ツールキットには 82 個のギズモが含まれます。Familiar ツールは Familiar プロファイルに 43 個のノードショートカットを追加します。Familiar スキンを選ばない場合、Welder は Studio で起動します。
 必要に応じて外部モデルと CUDA ランタイムをダウンロードします。インターネット接続と NVIDIA GPU が必要です。共有モデルはアンインストール後も保持されます。
 
 操作
@@ -27,3 +27,8 @@ Linux x86-64 用の公式版 Welder 0.2.9 を推奨します。 グラフィカ�
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Familiar にはフローティングパネルが含まれ、既定では無効です。Weldcome → Floating Panels で有効にできます。
+
+Familiar · RC4
+矢印キーでカーソル位置の桁を調整し、マウスホイールも引き続き使えます。新規フィルターは明示的な黒を維持したまま画像端を延長します。Viewer のツールバーが広くなり、Read ではフォルダーをクリック一回で開けます。

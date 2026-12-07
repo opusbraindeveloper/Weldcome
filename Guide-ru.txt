@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 Распакуйте весь ZIP-архив и запустите install.sh. Выберите папку Welder, проверьте обнаруженные компоненты и подтвердите действие.
@@ -11,7 +11,7 @@ OPUS BRAIN DEVELOPER
   Оформление Familiar
   Инструменты Familiar
 
-Набор содержит 82 гизмо. Инструменты Familiar добавляют восемь ярлыков узлов в профиль Familiar. Без оформления Familiar приложение Welder запускается в режиме Studio.
+Набор содержит 82 гизмо. Инструменты Familiar добавляют 43 ярлыков узлов в профиль Familiar. Без оформления Familiar приложение Welder запускается в режиме Studio.
 При необходимости будут загружены внешняя модель и среда CUDA. Требуются интернет и видеокарта NVIDIA. Общие файлы моделей сохраняются при удалении.
 
 Действие
@@ -27,3 +27,8 @@ OPUS BRAIN DEVELOPER
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Плавающие панели входят в Familiar и по умолчанию выключены. Включение: Weldcome → Floating Panels.
+
+Familiar · RC4
+Стрелки изменяют разряд у курсора; колесо мыши работает как раньше. Новые фильтры продолжают края, сохраняя явный чёрный цвет. Панель Viewer использует больше места; папки в Read открываются одним щелчком.

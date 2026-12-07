@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 Entpacken Sie das vollständige ZIP und starten Sie install.sh. Wählen Sie den Welder-Ordner, prüfen Sie die erkannten Komponenten und bestätigen Sie.
@@ -27,3 +27,8 @@ Zur vorherigen Version wechseln · Aktive und vorherige Version tauschen.
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Aktivierung: Weldcome → Floating Panels.
+
+Familiar · RC4
+Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.

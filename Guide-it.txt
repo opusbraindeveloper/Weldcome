@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 Estrai l’intero ZIP ed esegui install.sh. Scegli la cartella di Welder, verifica i componenti rilevati e conferma.
@@ -11,7 +11,7 @@ Componenti
   Interfaccia Familiar
   Strumenti Familiar
 
-Il toolkit contiene 82 gizmo. Gli strumenti Familiar aggiungono otto scorciatoie per i nodi del profilo Familiar. Senza l’interfaccia Familiar, Welder si apre in Studio.
+Il toolkit contiene 82 gizmo. Gli strumenti Familiar aggiungono 43 scorciatoie per i nodi del profilo Familiar. Senza l’interfaccia Familiar, Welder si apre in Studio.
 Se necessario, questa opzione scarica il modello esterno e il runtime CUDA. Servono Internet e una GPU NVIDIA. I modelli condivisi vengono conservati alla disinstallazione.
 
 Operazione
@@ -27,3 +27,8 @@ Passa alla versione precedente · Scambia la versione attiva con quella preceden
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Familiar include i pannelli flottanti, disattivati per impostazione predefinita. Attivazione: Weldcome → Floating Panels.
+
+Familiar · RC4
+Le frecce modificano la cifra al cursore; la rotella resta attiva. I nuovi filtri estendono i bordi senza sostituire il nero esplicito. La barra del Viewer usa più spazio; in Read basta un clic per aprire una cartella.

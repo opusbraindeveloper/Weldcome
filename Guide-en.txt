@@ -1,4 +1,4 @@
-Weldcome Manager 1.0.0 · Linux x86-64
+Weldcome Manager 1.0.1-rc4 · Linux x86-64
 OPUS BRAIN DEVELOPER
 
 Extract the complete ZIP and run install.sh. Choose the Welder folder, review the detected components and confirm the operation.
@@ -11,7 +11,7 @@ Components
   Familiar skin
   Familiar tools
 
-The toolkit contains 82 gizmos. Familiar tools adds eight node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
+The toolkit contains 82 gizmos. Familiar tools adds 43 node shortcuts for the Familiar profile. Without the Familiar skin, Welder opens in Studio.
 This option downloads the external model and CUDA runtime if needed. Internet and an NVIDIA GPU are required. Shared model files are kept on removal.
 
 Action
@@ -27,3 +27,12 @@ Switch to previous version · Swap the active and previous releases.
 ./install.sh --welder ../Welder install --components toolkit,corridor,skin,familiar
 ./install.sh --welder ../Welder components --components toolkit,corridor,models,skin,familiar --accept-model-download
 ./uninstall.sh --welder ../Welder
+
+Floating Panels is included with Familiar, off by default. To enable it: Weldcome → Floating Panels.
+
+Allow roughly 13 GB plus temporary headroom for optional models. If local installation
+finished but model setup failed, retry without restaging components:
+  ./install.sh --welder ../Welder retry-models --accept-model-download
+
+Familiar · RC4
+Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
