@@ -2,14 +2,18 @@
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
 
-[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Windows x64 preview](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) · [Linux prerelease 1.0.1-rc4](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
+[**Weldcome 1.0.1 · downloads**](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Interactive portal (download the HTML)](Weldcome-Portal.html) · [Verification and licenses](SOURCE-AND-VERIFICATION.md) · [Mac setup](MACOS.md) · [Windows preview](WINDOWS-PREVIEW.md)
+
+The status tables report evidence and limits, not blanket feature parity. The Linux catalog is the reference; platform builds can omit capabilities.
 
 <a name="en"></a>
 ## English · Project overview
 
-**Linux RC4.** Floating Panels is included with Familiar and off by default. The installer also bundles Linux dependencies, improves error reporting and provides a Corridor Key model-only retry.
+**Linux 1.0.1.** Floating Panels is included with Familiar and off by default. The installer also bundles Linux dependencies, improves error reporting and provides a Corridor Key model-only retry.
 
-**Familiar · v776.** Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
+**Familiar.** Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
+
+Supported .nk filters preserve their stored edge policy; full format round-trip parity is not claimed.
 
 Full feature parity is not claimed. A tool can ship with open cases; a good render is not proof of every control or save cycle.
 
@@ -19,7 +23,7 @@ Start with one reproducible case: name the tool, package version, OS and GPU, an
 
 ### What ships
 
-| What ships | Installer 1.0.0 | Linux candidate 1.0.1-rc4 | Status |
+| What ships | Installer 1.0.0 | Linux 1.0.1 | Status |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Ported; more checks needed |
 | Familiar · Compatibility mapping | 31 → 29 | 29 | More validation needed |
@@ -36,44 +40,42 @@ Familiar / Studio / Original · installation, repair, rollback, return and remov
 
 10 EXR comparisons; CTest 10/10 per CPU, Vulkan software and Vulkan hardware.
 
-### Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.
+### Platform builds
 
 | Platform | Status |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verified |
-| macOS | Not available yet |
-| Windows x64 | [CPU preview; tested in Wine, not yet on native Windows](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Native testing reported. Ad hoc signed, not notarized. No Intel, GPU or model workflow support in this package. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [CPU preview; tested in Wine, not yet on native Windows](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Local integration and model reuse verified; full fresh download and GPU inference are outside the installer acceptance tests.
 
-Curve gestures, expression links, context menus and 3D navigation need physical desktop checks. Shape, mask, deep, vector and particle cases remain open.
-
+Linux x86-64 on Welder 0.2.9 is the reference build. The optional model workflow needs a separate hardware test.
 Fresh host · no components selected
 
 42 product cases · 5 closed in original scope · 37 open or deferred.
 
 ### Familiar tools
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**The original eight shortcuts:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 A native identifier or a successful import is not proof of parity. This list tracks evidenced ports and named equivalents, not all engine identifiers.
 
-[Gizmo catalog](#toolkit-index) · [Weldcome brings familiar compositing workflows to Welder. Pick your workspace, tools and optional components in a single manager.](#case-index) · [Screenshots](#screenshots) · [Install guide](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Project progress](Guide-en.txt)
+[Gizmo catalog](#toolkit-index) · [Project progress](#case-index) · [Screenshots](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Install guide](Guide-en.txt)
 
 ### Contribute
 
-The repository is private during testing. The project is open to code contributions under the applicable license terms.
 
-Linux RC4 is the reference release. The updated macOS build has not been received or validated.
-
-[Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Report an issue](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="es"></a>
 ## Español · El proyecto
 
-**Linux RC4.** Familiar incluye Floating Panels, desactivado por defecto. El instalador también incluye las bibliotecas de Linux, muestra errores detallados y permite reintentar solo los modelos de Corridor Key.
+**Linux 1.0.1.** Familiar incluye Floating Panels, desactivado por defecto. El instalador también incluye las bibliotecas de Linux, muestra errores detallados y permite reintentar solo los modelos de Corridor Key.
 
-**Familiar · v776.** Las flechas editan el dígito del cursor sin quitar la rueda. Los filtros nuevos prolongan los bordes sin sustituir el negro explícito. La barra del Viewer gana espacio; en Read un clic abre carpetas.
+**Familiar.** Las flechas editan el dígito del cursor sin quitar la rueda. Los filtros nuevos prolongan los bordes sin sustituir el negro explícito. La barra del Viewer gana espacio; en Read un clic abre carpetas.
+
+Los filtros compatibles conservan su política de bordes en .nk; no se garantiza la compatibilidad completa de ida y vuelta.
 
 No hay paridad completa. Una herramienta puede venir incluida y tener casos abiertos; un buen render no demuestra que funcionen todos los controles ni la reapertura.
 
@@ -83,7 +85,7 @@ Empieza por un caso reproducible: indica herramienta, versión, sistema y GPU, y
 
 ### Qué incluye
 
-| Qué incluye | Instalador 1.0.0 | Candidato Linux 1.0.1-rc4 | Estado |
+| Qué incluye | Instalador 1.0.0 | Linux 1.0.1 | Estado |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portado; faltan pruebas |
 | Familiar · Equivalencia importable | 31 → 29 | 29 | Faltan pruebas |
@@ -100,44 +102,42 @@ Familiar / Studio / Original · instalación, reparación, rollback, retorno y d
 
 10 comparaciones EXR; CTest 10/10 en CPU, Vulkan software y Vulkan hardware.
 
-### Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.
+### Versiones por plataforma
 
 | Plataforma | Estado |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificado |
-| macOS | Aún no disponible |
-| Windows x64 | [Prueba para CPU; comprobada en Wine, falta Windows nativo](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Pruebas nativas notificadas. Firma ad hoc, sin notarización. Este paquete no admite Intel, GPU ni modelos. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [Prueba para CPU; comprobada en Wine, falta Windows nativo](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Integración local y reutilización del modelo verificadas. No se validaron la descarga completa desde cero ni la inferencia GPU en la aceptación del instalador.
 
-Los gestos de curva, enlaces, menús y navegación 3D necesitan pruebas en escritorio real. Quedan casos de formas, máscaras, deep, vectores y partículas.
-
+La versión de referencia es Linux x86-64 con Welder 0.2.9. Los modelos opcionales requieren una prueba de hardware aparte.
 Instalación limpia · sin componentes
 
 42 casos de producto: 5 cerrados en su alcance original y 37 abiertos o aplazados.
 
 ### Herramientas Familiar
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Los ocho accesos directos originales:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Un identificador nativo o una importación correcta no demuestran paridad. Aquí se recogen ports con evidencia y equivalencias identificadas, no todos los identificadores del motor.
 
-[Catálogo de gizmos](#toolkit-index) · [Weldcome lleva flujos de composición familiares a Welder. Elige el entorno, las herramientas y los componentes opcionales desde un mismo gestor.](#case-index) · [Capturas](#screenshots) · [Guía de instalación](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Progreso del proyecto](Guide-es.txt)
+[Catálogo de gizmos](#toolkit-index) · [Progreso del proyecto](#case-index) · [Capturas](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Guía de instalación](Guide-es.txt)
 
 ### Contribuir
 
-El repositorio es privado durante las pruebas. El proyecto acepta contribuciones de código bajo las licencias aplicables.
 
-Linux RC4 es la versión de referencia. La build actualizada de macOS aún no se ha recibido ni validado.
-
-[Descargas](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Notificar un problema](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="fr"></a>
 ## Français · Le projet
 
-**Linux RC4.** Familiar inclut les panneaux flottants, désactivés par défaut. L’installateur fournit aussi les bibliothèques Linux, des erreurs détaillées et une relance des seuls modèles Corridor Key.
+**Linux 1.0.1.** Familiar inclut les panneaux flottants, désactivés par défaut. L’installateur fournit aussi les bibliothèques Linux, des erreurs détaillées et une relance des seuls modèles Corridor Key.
 
-**Familiar · v776.** Les flèches modifient le chiffre au curseur; la molette reste active. Les nouveaux filtres prolongent les bords sans remplacer le noir explicite. La barre du Viewer gagne de la place; un clic ouvre un dossier dans Read.
+**Familiar.** Les flèches modifient le chiffre au curseur; la molette reste active. Les nouveaux filtres prolongent les bords sans remplacer le noir explicite. La barre du Viewer gagne de la place; un clic ouvre un dossier dans Read.
+
+Les filtres pris en charge conservent leur réglage de bord en .nk ; la compatibilité complète aller-retour n’est pas garantie.
 
 La parité complète n’est pas acquise. Un outil livré peut avoir des cas ouverts ; un bon rendu ne valide pas tous les réglages ni la réouverture.
 
@@ -147,7 +147,7 @@ Partez d’un cas reproductible : indiquez outil, version, système et GPU, puis
 
 ### Contenu livré
 
-| Contenu livré | Installateur 1.0.0 | Candidat Linux 1.0.1-rc4 | État |
+| Contenu livré | Installateur 1.0.0 | Linux 1.0.1 | État |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Porté; tests à compléter |
 | Familiar · Correspondance à l’import | 31 → 29 | 29 | Validation à compléter |
@@ -164,44 +164,42 @@ Familiar / Studio / Original · installation, réparation, retour arrière, rét
 
 10 comparaisons EXR ; CTest 10/10 en CPU, Vulkan logiciel et Vulkan matériel.
 
-### Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.
+### Versions par plateforme
 
 | Plateforme | État |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Vérifié |
-| macOS | Pas encore disponible |
-| Windows x64 | [Préversion CPU testée sous Wine ; validation Windows native en attente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Tests natifs signalés. Signature ad hoc, sans notarisation. Intel, GPU et modèles non pris en charge dans ce paquet. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [Préversion CPU testée sous Wine ; validation Windows native en attente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Intégration locale et réemploi du modèle vérifiés. Le téléchargement complet et l’inférence GPU ne font pas partie de la validation de l’installateur.
 
-Gestes de courbe, liens, menus et navigation 3D restent à tester sur un vrai bureau. Des cas de formes, masques, deep, vecteurs et particules restent ouverts.
-
+La version de référence est Linux x86-64 avec Welder 0.2.9. Les modèles facultatifs nécessitent un test matériel séparé.
 Installation vierge · aucun composant
 
 42 cas produit : 5 clos dans leur périmètre initial, 37 ouverts ou reportés.
 
 ### Outils Familiar
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Les huit raccourcis d’origine:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Un identifiant natif ou un import réussi ne garantit pas la parité. La liste présente les portages documentés et les correspondances identifiées.
 
-[Catalogue de gizmos](#toolkit-index) · [Weldcome apporte à Welder un environnement de compositing familier. Choisissez l’espace de travail, les outils et les composants facultatifs dans un seul gestionnaire.](#case-index) · [Captures](#screenshots) · [Guide d’installation](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Avancement du projet](Guide-fr.txt)
+[Catalogue de gizmos](#toolkit-index) · [Avancement du projet](#case-index) · [Captures](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Guide d’installation](Guide-fr.txt)
 
 ### Contribuer
 
-Le dépôt reste privé pendant les tests. Les contributions au code sont possibles dans le respect des licences applicables.
 
-Linux RC4 sert de référence. La version macOS mise à jour n’a pas encore été reçue ni validée.
-
-[Téléchargements](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Signaler un problème](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="de"></a>
 ## Deutsch · Projektübersicht
 
-**Linux RC4.** Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Der Installer bringt Linux-Bibliotheken, detaillierte Fehler und einen separaten Modell-Download für Corridor Key.
+**Linux 1.0.1.** Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Der Installer bringt Linux-Bibliotheken, detaillierte Fehler und einen separaten Modell-Download für Corridor Key.
 
-**Familiar · v776.** Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
+**Familiar.** Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
+
+Unterstützte Filter behalten ihre Kanteneinstellung in .nk bei. Eine vollständige Hin- und Rückkonvertierung wird nicht zugesichert.
 
 Vollständige Funktionsgleichheit ist nicht erreicht. Enthaltene Werkzeuge können offene Fälle haben; ein korrekter Render belegt nicht alle Regler oder das erneute Öffnen.
 
@@ -211,7 +209,7 @@ Beginne mit einem reproduzierbaren Fall: Werkzeug, Version, System und GPU sowie
 
 ### Lieferumfang
 
-| Lieferumfang | Installer 1.0.0 | Linux-Kandidat 1.0.1-rc4 | Status |
+| Lieferumfang | Installer 1.0.0 | Linux 1.0.1 | Status |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portiert; weitere Tests nötig |
 | Familiar · Import-Entsprechung | 31 → 29 | 29 | Weitere Tests nötig |
@@ -228,44 +226,43 @@ Familiar / Studio / Original · Installation, Reparatur, Rollback, Rückkehr und
 
 10 EXR-Vergleiche; CTest 10/10 auf CPU, Software-Vulkan und Hardware-Vulkan.
 
-### Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.
+### Plattformvarianten
 
 | Plattform | Status |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Geprüft |
-| macOS | Noch nicht verfügbar |
-| Windows x64 | [CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Native Tests gemeldet. Ad-hoc-signiert, nicht notarisiert. Kein Intel-, GPU- oder Modellsupport in diesem Paket. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Lokale Integration und Wiederverwendung des Modells geprüft. Vollständiger Download und GPU-Inferenz waren nicht Teil der Installer-Abnahme.
 
-Kurvengesten, Verknüpfungen, Menüs und 3D-Navigation brauchen Desktop-Tests. Fälle zu Formen, Masken, Deep, Vektoren und Partikeln sind offen.
-
+Referenz ist Linux x86-64 mit Welder 0.2.9. Die optionalen Modelle erfordern einen gesonderten Hardwaretest.
 Saubere Installation · keine Komponenten
 
 42 Produktfälle: 5 im ursprünglichen Umfang abgeschlossen, 37 offen oder zurückgestellt.
 
 ### Familiar-Werkzeuge
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Die acht ursprünglichen Kurzbefehle:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Erfasst sind belegte Portierungen und bekannte Entsprechungen.
 
-[Gizmo-Katalog](#toolkit-index) · [Weldcome bringt vertraute Compositing-Abläufe zu Welder. Arbeitsbereich, Werkzeuge und optionale Komponenten werden zentral verwaltet.](#case-index) · [Screenshots](#screenshots) · [Installationsanleitung](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Projektfortschritt](Guide-de.txt)
+[Gizmo-Katalog](#toolkit-index) · [Projektfortschritt](#case-index) · [Screenshots](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Installationsanleitung](Guide-de.txt)
 
 ### Mitwirken
 
 Das Repository ist während der Tests privat. Codebeiträge sind unter den geltenden Lizenzen willkommen.
 
-Linux RC4 ist die Referenz. Der aktualisierte macOS-Build liegt noch nicht vor und wurde nicht geprüft.
-
-[Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Problem melden](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="it"></a>
 ## Italiano · Il progetto
 
-**Linux RC4.** Familiar include pannelli flottanti, disattivati per impostazione predefinita. L’installatore include anche le librerie Linux, errori dettagliati e il nuovo tentativo per i soli modelli Corridor Key.
+**Linux 1.0.1.** Familiar include pannelli flottanti, disattivati per impostazione predefinita. L’installatore include anche le librerie Linux, errori dettagliati e il nuovo tentativo per i soli modelli Corridor Key.
 
-**Familiar · v776.** Le frecce modificano la cifra al cursore; la rotella resta attiva. I nuovi filtri estendono i bordi senza sostituire il nero esplicito. La barra del Viewer usa più spazio; in Read basta un clic per aprire una cartella.
+**Familiar.** Le frecce modificano la cifra al cursore; la rotella resta attiva. I nuovi filtri estendono i bordi senza sostituire il nero esplicito. La barra del Viewer usa più spazio; in Read basta un clic per aprire una cartella.
+
+I filtri supportati mantengono le impostazioni del bordo in .nk. Non è garantita la piena compatibilità di andata e ritorno.
 
 La parità completa non è garantita. Uno strumento incluso può avere casi aperti; un buon render non dimostra tutti i controlli o la riapertura.
 
@@ -275,7 +272,7 @@ Parti da un caso riproducibile: indica strumento, versione, sistema e GPU e alle
 
 ### Cosa include
 
-| Cosa include | Installer 1.0.0 | Candidato Linux 1.0.1-rc4 | Stato |
+| Cosa include | Installer 1.0.0 | Linux 1.0.1 | Stato |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portato; servono altri test |
 | Familiar · Equivalenza di importazione | 31 → 29 | 29 | Da verificare ulteriormente |
@@ -292,44 +289,43 @@ Familiar / Studio / Original · installazione, riparazione, rollback, ripristino
 
 10 confronti EXR; CTest 10/10 su CPU, Vulkan software e Vulkan hardware.
 
-### Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.
+### Versioni per piattaforma
 
 | Piattaforma | Stato |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificato |
-| macOS | Non ancora disponibile |
-| Windows x64 | [Anteprima CPU testata con Wine; verifica su Windows nativo in sospeso](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Test nativi segnalati. Firma ad hoc, senza notarizzazione. Il pacchetto non supporta Intel, GPU o modelli. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [Anteprima CPU testata con Wine; verifica su Windows nativo in sospeso](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Integrazione locale e riutilizzo del modello verificati. Il download completo e l’inferenza GPU non rientrano nei test dell’installer.
 
-Gesti sulle curve, collegamenti, menu e navigazione 3D richiedono test su desktop reale. Restano casi aperti su forme, maschere, deep, vettori e particelle.
-
+Il riferimento è Linux x86-64 con Welder 0.2.9. I modelli opzionali richiedono un test hardware separato.
 Installazione pulita · nessun componente
 
 42 casi di prodotto: 5 chiusi nel loro ambito iniziale, 37 aperti o rinviati.
 
 ### Strumenti Familiar
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Le otto scorciatoie originali:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco riguarda port documentati ed equivalenze identificate.
 
-[Catalogo dei gizmo](#toolkit-index) · [Weldcome porta in Welder flussi di compositing familiari. Scegli area di lavoro, strumenti e componenti facoltativi da un unico gestore.](#case-index) · [Schermate](#screenshots) · [Guida all’installazione](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Avanzamento del progetto](Guide-it.txt)
+[Catalogo dei gizmo](#toolkit-index) · [Avanzamento del progetto](#case-index) · [Schermate](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Guida all’installazione](Guide-it.txt)
 
 ### Contribuisci
 
 Il repository è privato durante i test. I contributi al codice sono benvenuti secondo le licenze applicabili.
 
-Linux RC4 è la versione di riferimento. Il nuovo pacchetto macOS non è ancora stato ricevuto né verificato.
-
-[Download](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Segnala un problema](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="pt"></a>
 ## Português · O projeto
 
-**Linux RC4.** O Familiar inclui painéis flutuantes, desativados por padrão. O instalador inclui bibliotecas Linux, erros detalhados e a opção de repetir apenas a instalação dos modelos Corridor Key.
+**Linux 1.0.1.** O Familiar inclui painéis flutuantes, desativados por padrão. O instalador inclui bibliotecas Linux, erros detalhados e a opção de repetir apenas a instalação dos modelos Corridor Key.
 
-**Familiar · v776.** As setas ajustam o dígito no cursor sem desativar a roda. Os novos filtros estendem as bordas sem substituir o preto explícito. O Viewer aproveita mais espaço; um clique abre pastas em Read.
+**Familiar.** As setas ajustam o dígito no cursor sem desativar a roda. Os novos filtros estendem as bordas sem substituir o preto explícito. O Viewer aproveita mais espaço; um clique abre pastas em Read.
+
+Os filtros suportados mantêm a configuração de bordas em .nk. Não há garantia de compatibilidade completa de ida e volta.
 
 Não se afirma paridade total. Uma ferramenta incluída pode ter casos em aberto; um bom render não comprova todos os controlos nem a reabertura.
 
@@ -339,7 +335,7 @@ Começa por um caso reproduzível: indica ferramenta, versão, sistema e GPU, e 
 
 ### O que inclui
 
-| O que inclui | Instalador 1.0.0 | Candidato Linux 1.0.1-rc4 | Estado |
+| O que inclui | Instalador 1.0.0 | Linux 1.0.1 | Estado |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Portado; faltam testes |
 | Familiar · Equivalência na importação | 31 → 29 | 29 | Faltam testes |
@@ -356,44 +352,42 @@ Familiar / Studio / Original · instalação, reparação, reversão, retorno e 
 
 10 comparações EXR; CTest 10/10 em CPU, Vulkan por software e Vulkan por hardware.
 
-### O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.
+### Versões por plataforma
 
 | Plataforma | Estado |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificado |
-| macOS | Ainda indisponível |
-| Windows x64 | [Prévia para CPU testada no Wine; validação no Windows nativo pendente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Testes nativos reportados. Assinatura ad hoc, sem notarização. Este pacote não oferece suporte a Intel, GPU ou modelos. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [Prévia para CPU testada no Wine; validação no Windows nativo pendente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Integração local e reutilização do modelo verificadas. A transferência integral e a inferência GPU não foram validadas na aceitação do instalador.
 
-Gestos das curvas, ligações, menus e navegação 3D precisam de testes no ambiente de trabalho. Há casos abertos em formas, máscaras, deep, vetores e partículas.
-
+A referência é Linux x86-64 com Welder 0.2.9. Os modelos opcionais requerem um teste de hardware separado.
 Instalação limpa · sem componentes
 
 42 casos de produto: 5 fechados no âmbito original e 37 abertos ou adiados.
 
 ### Ferramentas Familiar
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Os oito atalhos originais:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abrange ports documentados e equivalências identificadas.
 
-[Catálogo de gizmos](#toolkit-index) · [O Weldcome traz fluxos de composição familiares ao Welder. Escolhe o espaço de trabalho, as ferramentas e os componentes opcionais num só gestor.](#case-index) · [Capturas](#screenshots) · [Guia de instalação](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Progresso do projeto](Guide-pt.txt)
+[Catálogo de gizmos](#toolkit-index) · [Progresso do projeto](#case-index) · [Capturas](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Guia de instalação](Guide-pt.txt)
 
 ### Contribuir
 
-O repositório é privado durante os testes. O projeto aceita contribuições de código nos termos das licenças aplicáveis.
 
-Linux RC4 é a versão de referência. A versão atualizada do macOS ainda não foi recebida nem validada.
-
-[Transferências](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Comunicar um problema](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="ru"></a>
 ## Русский · О проекте
 
-**Linux RC4.** Плавающие панели Familiar по умолчанию выключены. В установщик включены библиотеки Linux, подробные сообщения об ошибках и отдельный повтор загрузки моделей Corridor Key.
+**Linux 1.0.1.** Плавающие панели Familiar по умолчанию выключены. В установщик включены библиотеки Linux, подробные сообщения об ошибках и отдельный повтор загрузки моделей Corridor Key.
 
-**Familiar · v776.** Стрелки изменяют разряд у курсора; колесо мыши работает как раньше. Новые фильтры продолжают края, сохраняя явный чёрный цвет. Панель Viewer использует больше места; папки в Read открываются одним щелчком.
+**Familiar.** Стрелки изменяют разряд у курсора; колесо мыши работает как раньше. Новые фильтры продолжают края, сохраняя явный чёрный цвет. Панель Viewer использует больше места; папки в Read открываются одним щелчком.
+
+Поддерживаемые фильтры сохраняют настройки границ в .nk. Полная совместимость при обмене файлами не гарантируется.
 
 Полное соответствие не достигнуто. Даже у включённого инструмента могут быть открытые задачи; удачный рендер не подтверждает работу всех параметров и повторное открытие.
 
@@ -403,7 +397,7 @@ Linux RC4 é a versão de referência. A versão atualizada do macOS ainda não 
 
 ### Что входит
 
-| Что входит | Установщик 1.0.0 | Кандидат Linux 1.0.1-rc4 | Статус |
+| Что входит | Установщик 1.0.0 | Linux 1.0.1 | Статус |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | Портировано; нужны тесты |
 | Familiar · Соответствие при импорте | 31 → 29 | 29 | Нужны дополнительные тесты |
@@ -420,44 +414,42 @@ Familiar / Studio / Original · установка, исправление, от
 
 10 сравнений EXR; CTest 10/10 на CPU, программном и аппаратном Vulkan.
 
-### Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.
+### Сборки по платформам
 
 | Платформа | Статус |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Проверено |
-| macOS | Пока недоступно |
-| Windows x64 | [Предварительная версия для CPU проверена в Wine; тесты в Windows предстоят](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. Сообщено о тестах в macOS. Подпись ad hoc, без нотариального удостоверения. Intel, GPU и модели в пакете не поддерживаются. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [Предварительная версия для CPU проверена в Wine; тесты в Windows предстоят](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 Локальная интеграция и повторное использование модели проверены. Полная загрузка и GPU-инференс не входили в приёмку установщика.
 
-Жесты кривых, связи, меню и 3D-навигация требуют проверки на реальном рабочем столе. Остаются задачи по формам, маскам, deep, векторам и частицам.
-
+Эталонная сборка — Linux x86-64 с Welder 0.2.9. Для дополнительных моделей нужна отдельная проверка оборудования.
 Чистая установка · без компонентов
 
 42 случая: 5 закрыты в исходном объёме, 37 открыты или отложены.
 
 ### Инструменты Familiar
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**Восемь исходных ярлыков:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 Имя класса или успешный импорт не доказывают полного соответствия. Список охватывает подтверждённые порты и найденные аналоги.
 
-[Каталог gizmo](#toolkit-index) · [Weldcome переносит привычные процессы композитинга в Welder. Выбирайте рабочую среду, инструменты и дополнительные компоненты в одном менеджере.](#case-index) · [Снимки экрана](#screenshots) · [Руководство по установке](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [Ход проекта](Guide-ru.txt)
+[Каталог gizmo](#toolkit-index) · [Ход проекта](#case-index) · [Снимки экрана](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Руководство по установке](Guide-ru.txt)
 
 ### Участие
 
-На этапе тестирования репозиторий закрыт. Вклад в код возможен на условиях применимых лицензий.
 
-Linux RC4 — эталонная сборка. Обновлённая сборка macOS ещё не получена и не проверена.
-
-[Загрузки](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[Сообщить о проблеме](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="zh"></a>
 ## 简体中文 · 项目概览
 
-**Linux RC4.** Familiar 自带浮动面板，默认关闭。安装器还包含 Linux 库、详细错误提示和仅重试 Corridor Key 模型的选项。
+**Linux 1.0.1.** Familiar 自带浮动面板，默认关闭。安装器还包含 Linux 库、详细错误提示和仅重试 Corridor Key 模型的选项。
 
-**Familiar · v776.** 方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。
+**Familiar.** 方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。
+
+受支持的滤镜在 .nk 交换时保留边缘设置，不保证完整的往返兼容性。
 
 暂不宣称全面兼容。已提供的工具也可能有未解决的情况；一次正确渲染不能证明所有控件和重新打开流程都正常。
 
@@ -467,7 +459,7 @@ Linux RC4 — эталонная сборка. Обновлённая сборк
 
 ### 已包含内容
 
-| 已包含内容 | 安装器 1.0.0 | Linux 候选版 1.0.1-rc4 | 状态 |
+| 已包含内容 | 安装器 1.0.0 | Linux 1.0.1 | 状态 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 已移植；仍需测试 |
 | Familiar · 导入对应功能 | 31 → 29 | 29 | 需进一步验证 |
@@ -484,44 +476,43 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 10 项 EXR 对比；CPU、软件 Vulkan、硬件 Vulkan 的 CTest 均为 10/10。
 
-### Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。
+### 各平台版本
 
 | 平台 | 状态 |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 已验证 |
-| macOS | 尚未提供 |
-| Windows x64 | [CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+。已有原生测试报告。仅临时签名，未经公证。此软件包不支持 Intel、GPU 或模型。 Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 已验证本地集成与模型复用。安装器验收未包含首次完整下载及 GPU 推理。
 
-曲线拖动、表达式关联、菜单和 3D 导航仍需实际桌面测试。形状、遮罩、深度合成、向量和粒子仍有未完成的项目。
-
+参考版本为使用 Welder 0.2.9 的 Linux x86-64。可选模型需要单独进行硬件测试。
 全新安装 · 未选组件
 
 42 个产品用例：5 个在原范围内关闭，37 个未完成或延期。
 
 ### Familiar 工具
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**最初的 8 个快捷工具:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 原生标识或成功导入不代表功能完全一致。此处列出有证据的移植和已确认的对应项。
 
-[Gizmo 目录](#toolkit-index) · [Weldcome 为 Welder 提供熟悉的合成工作流。在同一个管理器内选择工作区、工具和可选组件。](#case-index) · [截图](#screenshots) · [安装指南](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [项目进度](Guide-zh.txt)
+[Gizmo 目录](#toolkit-index) · [项目进度](#case-index) · [截图](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [安装指南](Guide-zh.txt)
 
 ### 参与贡献
 
 测试期间仓库保持私有。欢迎按适用许可贡献代码。
 
-Linux RC4 是参考版本。尚未收到或验证更新后的 macOS 构建。
-
-[下载](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[报告问题](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="ja"></a>
 ## 日本語 · プロジェクト概要
 
-**Linux RC4.** Familiar のフローティングパネルは既定で無効です。RC3 は Linux ライブラリと詳細なエラー表示を備え、Corridor Key のモデルだけを再試行できます。
+**Linux 1.0.1.** Familiar のフローティングパネルは既定で無効です。Linux 1.0.1 は Linux ライブラリと詳細なエラー表示を備え、Corridor Key のモデルだけを再試行できます。
 
-**Familiar · v776.** 矢印キーでカーソル位置の桁を調整し、マウスホイールも引き続き使えます。新規フィルターは明示的な黒を維持したまま画像端を延長します。Viewer のツールバーが広くなり、Read ではフォルダーをクリック一回で開けます。
+**Familiar.** 矢印キーでカーソル位置の桁を調整し、マウスホイールも引き続き使えます。新規フィルターは明示的な黒を維持したまま画像端を延長します。Viewer のツールバーが広くなり、Read ではフォルダーをクリック一回で開けます。
+
+対応フィルターは .nk 形式で境界設定を保持します。完全な往復互換性を保証するものではありません。
 
 完全な機能一致を保証するものではありません。収録済みでも未解決のケースがあり、レンダーの成功だけでは全コントロールや再読み込みを確認したことにはなりません。
 
@@ -531,7 +522,7 @@ Linux RC4 是参考版本。尚未收到或验证更新后的 macOS 构建。
 
 ### 収録内容
 
-| 収録内容 | インストーラー 1.0.0 | Linux 候補版 1.0.1-rc4 | 状態 |
+| 収録内容 | インストーラー 1.0.0 | Linux 1.0.1 | 状態 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 移植済み・要追加テスト |
 | Familiar · 読み込み時の対応 | 31 → 29 | 29 | 要追加検証 |
@@ -548,44 +539,42 @@ Familiar / Studio / Original · インストール、修復、ロールバック
 
 EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェア Vulkan で各 10/10。
 
-### Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。
+### プラットフォーム別ビルド
 
 | プラットフォーム | 状態 |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 検証済み |
-| macOS | 未提供 |
-| Windows x64 | [CPU プレビュー版は Wine でテスト済み。実機 Windows の検証は未実施](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon・macOS 26+。ネイティブ環境のテスト報告あり。アドホック署名のみで公証なし。Intel、GPU、モデルには非対応。 Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [CPU プレビュー版は Wine でテスト済み。実機 Windows の検証は未実施](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 ローカル統合とモデルの再利用を検証済みです。完全な新規ダウンロードと GPU 推論はインストーラーの検証対象外です。
 
-カーブ操作、リンク、メニュー、3D ナビゲーションは実機デスクトップでの確認が必要です。形状、マスク、Deep、ベクトル、パーティクルに未解決のケースがあります。
-
+基準は Welder 0.2.9 を使う Linux x86-64 です。オプションのモデルは別途実機での確認が必要です。
 新規インストール · 未選択
 
 全 42 件。5 件が当初の範囲で完了、37 件は未完了または延期。
 
 ### Familiar ツール
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**当初の8つのショートカット:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 ネイティブ名やインポートの成功だけでは完全な一致は確認できません。ここでは実績のある移植と判明した対応項目を掲載します。
 
-[Gizmo カタログ](#toolkit-index) · [Weldcome は Welder に馴染みのあるコンポジット作業環境を提供します。ワークスペース、ツール、追加コンポーネントをひとつの管理画面から選択できます。](#case-index) · [スクリーンショット](#screenshots) · [インストールガイド](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [進捗](Guide-ja.txt)
+[Gizmo カタログ](#toolkit-index) · [進捗](#case-index) · [スクリーンショット](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [インストールガイド](Guide-ja.txt)
 
 ### 貢献する
 
-テスト中はリポジトリを非公開にしています。適用されるライセンスに従ったコードへの貢献を歓迎します。
 
-Linux RC4 が基準です。更新版 macOS ビルドは未受領・未検証です。
-
-[ダウンロード](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[問題を報告](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="ko"></a>
 ## 한국어 · 프로젝트 개요
 
-**Linux RC4.** Familiar의 플로팅 패널은 기본적으로 꺼져 있습니다. RC3는 Linux 라이브러리, 상세 오류 메시지, Corridor Key 모델만 다시 시도하는 기능을 제공합니다.
+**Linux 1.0.1.** Familiar의 플로팅 패널은 기본적으로 꺼져 있습니다. Linux 1.0.1은 Linux 라이브러리, 상세 오류 메시지, Corridor Key 모델만 다시 시도하는 기능을 제공합니다.
 
-**Familiar · v776.** 화살표 키로 커서 위치의 자릿값을 조정하고 마우스 휠은 그대로 사용합니다. 새 필터는 지정한 검은 영역을 유지하면서 이미지 가장자리를 확장합니다. Viewer 도구 모음은 공간을 더 활용하며 Read에서 한 번 클릭해 폴더를 열 수 있습니다.
+**Familiar.** 화살표 키로 커서 위치의 자릿값을 조정하고 마우스 휠은 그대로 사용합니다. 새 필터는 지정한 검은 영역을 유지하면서 이미지 가장자리를 확장합니다. Viewer 도구 모음은 공간을 더 활용하며 Read에서 한 번 클릭해 폴더를 열 수 있습니다.
+
+지원되는 필터는 .nk 교환 시 경계 설정을 보존합니다. 전체 왕복 호환성을 보장하지는 않습니다.
 
 완전한 기능 일치는 검증되지 않았습니다. 포함된 도구에도 미해결 사례가 있을 수 있으며 렌더 성공만으로 모든 제어와 다시 열기가 검증되지는 않습니다.
 
@@ -595,7 +584,7 @@ Linux RC4 が基準です。更新版 macOS ビルドは未受領・未検証で
 
 ### 포함 항목
 
-| 포함 항목 | 설치 프로그램 1.0.0 | Linux 후보 1.0.1-rc4 | 상태 |
+| 포함 항목 | 설치 프로그램 1.0.0 | Linux 1.0.1 | 상태 |
 | --- | --- | --- | --- |
 | Familiar Tools | 8 | 43 | 포팅됨 · 추가 테스트 필요 |
 | Familiar · 가져오기 대응 항목 | 31 → 29 | 29 | 추가 검증 필요 |
@@ -612,51 +601,50 @@ Familiar / Studio / Original · 설치, 복구, 롤백, 복원, 제거.
 
 EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest 각각 10/10.
 
-### Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.
+### 플랫폼별 빌드
 
 | 플랫폼 | 상태 |
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 검증 완료 |
-| macOS | 아직 제공되지 않음 |
-| Windows x64 | [CPU 프리뷰는 Wine 테스트 완료, 실제 Windows 환경 검증 대기 중](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
+| macOS | Apple Silicon · macOS 26+. 네이티브 테스트 보고됨. 임시 서명만 적용되었으며 공증되지 않았습니다. Intel, GPU, 모델은 지원하지 않습니다. Python 3.9+ · Apple Command Line Tools. |
+| Windows x64 | [CPU 프리뷰는 Wine 테스트 완료, 실제 Windows 환경 검증 대기 중](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
 
 로컬 통합과 기존 모델 재사용을 검증했습니다. 전체 신규 다운로드와 GPU 추론은 설치 프로그램 검증 범위에 포함되지 않았습니다.
 
-곡선 조작, 연결, 메뉴 및 3D 탐색은 실제 데스크톱에서 추가로 검증해야 합니다. 모양, 마스크, Deep, 벡터 및 파티클의 미해결 사례가 남아 있습니다.
-
+기준은 Welder 0.2.9를 사용하는 Linux x86-64입니다. 선택 모델은 별도의 하드웨어 테스트가 필요합니다.
 새 설치 · 구성 요소 없음
 
 제품 사례 42개: 원래 범위에서 5개 완료, 37개 미완료 또는 보류.
 
 ### Familiar 도구
 
-`BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
+**기존 단축 도구 8개:** `BlinkScript`, `PointCloudGenerator`, `RadialDistort`, `Reconcile3D`, `SmartVector`, `SplineWarp3`, `VectorCornerPin`, `VectorDistort`.
 
 네이티브 이름이나 가져오기 성공만으로 완전한 동등성이 입증되지는 않습니다. 근거가 있는 포트와 확인된 대응 항목을 정리했습니다.
 
-[Gizmo 카탈로그](#toolkit-index) · [Weldcome은 Welder에 익숙한 합성 작업 환경을 제공합니다. 하나의 관리자에서 작업 공간, 도구, 선택 구성 요소를 고를 수 있습니다.](#case-index) · [스크린샷](#screenshots) · [설치 가이드](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [프로젝트 진행 상황](Guide-ko.txt)
+[Gizmo 카탈로그](#toolkit-index) · [프로젝트 진행 상황](#case-index) · [스크린샷](#screenshots) · [1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [설치 가이드](Guide-ko.txt)
 
 ### 기여하기
 
 테스트 기간에는 저장소가 비공개입니다. 적용되는 라이선스에 따른 코드 기여를 환영합니다.
 
-Linux RC4가 기준 버전입니다. 업데이트된 macOS 빌드는 아직 받지 못했으며 검증하지 않았습니다.
-
-[다운로드](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
+[문제 신고](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="screenshots"></a>
 ## Screenshots
 
-| Clean · Linux | Installed · Linux | Compatibility · Linux |
-| --- | --- | --- |
-| ![Clean Linux installer](clean-en.png) | ![Detected components](installed-es.png) | ![Untested host](untested-en.png) |
+Historical Linux installer examples from 1.0.0; the current UI and component count differ. These examples show a clean install and component detection, not validation of individual features.
+
+| Clean install · English | Component detection · Español |
+| --- | --- |
+| ![Historical clean Linux installer](clean-en.png) | ![Historical component detection](installed-es.png) |
 
 <a name="familiar-inventory"></a>
 ## Familiar · native ports and compatibility mappings
 
-These rows distinguish the shortcut pack from the underlying engine. The v770 engine lists 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; the 1.0.1-rc4 private Linux prerelease ships 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
+These rows distinguish the shortcut pack from the underlying engine. The audited reference engine listed 544 identifiers (316 in the official host); these are not counts of ports or of tested functionality. 1.0.0 ships eight shortcuts; the 1.0.1 Linux installer ships 43. A tick refers to a shortcut in the selected component, not to the underlying class being absent without the optional pack.
 
-| Native class | 1.0.0 shortcut | 1.0.1-rc4 shortcut | Basis |
+| Native class | 1.0.0 shortcut | 1.0.1 shortcut | Basis |
 | --- | --- | --- | --- |
 | `BlinkScript` | ✓ | ✓ | Original shortcut |
 | `PointCloudGenerator` | ✓ | ✓ | Original shortcut |
@@ -869,4 +857,4 @@ These rows distinguish the shortcut pack from the underlying engine. The v770 en
 | ParticleExpression | 14 | 14 | 0 | 0 |
 | ParticleBlinkScript | 14 | 14 | 0 | 0 |
 
-**OPUS BRAIN DEVELOPER** · Credits and licensing follow the [project’s terms](LICENSE) and the component notices included in the release.
+**OPUS BRAIN DEV** · Credits and licensing follow the [project’s terms](LICENSE) and the component notices included in the release.

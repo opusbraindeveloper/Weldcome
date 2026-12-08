@@ -1,5 +1,5 @@
-Weldcome Manager 1.0.1-rc4 · Linux x86-64
-OPUS BRAIN DEVELOPER
+Weldcome Manager 1.0.1 · Linux x86-64
+OPUS BRAIN DEV
 
 Extract the complete ZIP and run install.sh. Choose the Welder folder, review the detected components and confirm the operation.
 Recommended: official Welder 0.2.9 for Linux x86-64. A graphical session, Python 3, PyGObject and GTK 3 are required.
@@ -34,10 +34,13 @@ Allow roughly 13 GB plus temporary headroom for optional models. If local instal
 finished but model setup failed, retry without restaging components:
   ./install.sh --welder ../Welder retry-models --accept-model-download
 
-Familiar · RC4
+Familiar · 1.0.1
 Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
 
-Windows x64 / macOS
-CPU preview; tested in Wine, not yet on native Windows.
-Linux RC4 is the reference release. The updated macOS build has not been received or validated.
-https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1
+Supported .nk filters preserve their stored edge policy; full format round-trip parity is not claimed.
+
+Platform builds
+Windows x64: CPU preview; tested in Wine, not yet on native Windows.
+macOS: Apple Silicon · macOS 26+. Native testing reported. Ad hoc signed, not notarized. No Intel, GPU or model workflow support in this package. Python 3.9+ · Apple Command Line Tools.
+Choose a build from the same release. The availability and validation of features vary by platform.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1

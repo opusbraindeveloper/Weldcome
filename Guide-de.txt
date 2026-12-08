@@ -1,5 +1,5 @@
-Weldcome Manager 1.0.1-rc4 · Linux x86-64
-OPUS BRAIN DEVELOPER
+Weldcome Manager 1.0.1 · Linux x86-64
+OPUS BRAIN DEV
 
 Entpacken Sie das vollständige ZIP und starten Sie install.sh. Wählen Sie den Welder-Ordner, prüfen Sie die erkannten Komponenten und bestätigen Sie.
 Empfohlen: die offizielle Version Welder 0.2.9 für Linux x86-64. Eine grafische Sitzung, Python 3, PyGObject und GTK 3 sind erforderlich.
@@ -30,10 +30,13 @@ Zur vorherigen Version wechseln · Aktive und vorherige Version tauschen.
 
 Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Aktivierung: Weldcome → Floating Panels.
 
-Familiar · RC4
+Familiar · 1.0.1
 Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
 
-Windows x64 / macOS
-CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus.
-Linux RC4 ist die Referenz. Der aktualisierte macOS-Build liegt noch nicht vor und wurde nicht geprüft.
-https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1
+Unterstützte Filter behalten ihre Kanteneinstellung in .nk bei. Eine vollständige Hin- und Rückkonvertierung wird nicht zugesichert.
+
+Plattformvarianten
+Windows x64: CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus.
+macOS: Apple Silicon · macOS 26+. Native Tests gemeldet. Ad-hoc-signiert, nicht notarisiert. Kein Intel-, GPU- oder Modellsupport in diesem Paket. Python 3.9+ · Apple Command Line Tools.
+Wähle die Plattform aus derselben Veröffentlichung. Funktionsumfang und Tests unterscheiden sich.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1

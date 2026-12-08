@@ -1,47 +1,31 @@
-# Weldcome for Windows x64 · preview 1
+# Weldcome for Windows x64 · CPU preview
 
-This standalone CPU preview uses the same Familiar v776 changes as Linux RC4.
-It does not patch the official Welder installation. Windows 10/11 x64 is the
-target; this candidate has not yet been validated on native Windows.
+[Download from Weldcome 1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1)
+
+This x64 Setup installs its own Weldcome copy. It does not patch stock Welder. Windows 10/11 x64 is the target. Installation and CPU smoke tests were exercised in Wine; native Windows validation is pending.
 
 ## Install
 
-1. Download **Weldcome-Setup-1.0.1-win-preview1-x64.exe** from the [private
-   release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1).
-   It is the only file needed for an ordinary install.
-2. Run Setup as your regular user. Use a new folder for the first test rather
-   than an existing Welder folder. Select the add-ons you want.
-3. Launch through its Windows shortcut. Keep project files outside the program
-   folder. Use the same Setup to repair or change components.
+1. Download the Windows x64 Setup asset from the single release. Setup is the only file needed for an ordinary install.
+2. Run as your regular user and select a new folder for the first test. Keep projects outside that folder.
+3. Launch with the Windows shortcut. Use the same Setup to repair or change components.
 
-SHA256SUMS is optional for verifying the download, not a publisher signature.
-The preview is not Authenticode-signed. Do not turn off Windows protections to
-run it; if your system or organization blocks it, report the exact notice.
+The preview is not Authenticode-signed. Leave Windows protections enabled. If your system or organization blocks it, report the exact notice. The release checksum manifest is optional for verifying the download; it is not a publisher signature.
 
-## Included and pending
+## Scope
 
 | Area | Windows preview scope |
 | --- | --- |
-| Familiar workspace | Includes the v776 numeric caret controls, with the mouse wheel retained; Read folder navigation; adaptable Viewer toolbar; and edge extension for newly created filters. Existing saved nodes are not retuned. |
+| Familiar workspace | Numeric fields support caret editing with Up and Down; the wheel is unchanged. Read folders open on one click. The Viewer toolbar adapts to width. Saved filter-edge settings are preserved for supported nodes. |
 | Floating Panels | Included and off by default. Enable from **Weldcome → Floating Panels**. Native Windows positioning, DPI and multiple monitors remain to be tested. |
-| Optional tools | 43 Familiar node shortcuts and 82 Partial Survival Toolkit gizmos from the RC4 catalog. These counts describe the installable files, not a claim that each tool has been fully validated on Windows. |
-| Media | CPU OpenEXR, H.264 and HEVC reading, and ProRes writing and reopening. H.264/HEVC export is not validated. |
-| Not included | Vulkan compute, external OCIO configurations, OpenVDB, Alembic, Corridor Key and its model setup, RIFE, and embedded Python render callbacks. Installer Python is separate. The Linux in-app manager is not part of this Windows preview; component maintenance uses Setup. |
+| Optional tools | 43 Familiar node shortcuts and 82 Partial Survival Toolkit gizmos in the shared catalog. This does not claim each tool has been fully validated on Windows. |
+| Media | CPU OpenEXR, H.264 and HEVC reading, and ProRes writing and reopening were exercised in Wine. H.264/HEVC export is not validated. |
+| Not included | Vulkan compute, external OCIO configurations, OpenVDB, Alembic, Corridor Key and its models, RIFE, embedded Python render callbacks and the Linux in-app manager. Windows component maintenance uses Setup. |
 
 ## Validation and feedback
 
-Read the Windows release notes for exact tests on the final installer. Wine can
-catch installation and packaging regressions; it does not establish support on
-a native Windows system, physical GPU behavior or SmartScreen reputation.
+Read the release notes for exact tests on the final installer. Useful native tests include install, startup via shortcut, opening a synthetic scene, Floating Panels, repair and uninstall while preserving project files. Record Windows edition/version, CPU/GPU, steps, and the exact error. Use a minimal scene with shareable test media. Do not include production plates, private paths, credentials, or desktop information.
 
-The most helpful first report is whether Setup, the shortcut, a simple project
-and Floating Panels work on your machine, and whether repair and uninstall
-preserve your projects. Include Windows edition/version, CPU/GPU, the exact
-error and a small non-confidential reproduction. Do not attach private paths,
-credentials or production plates.
+[Source, component notices and hashes](SOURCE-AND-VERIFICATION.md) · [Report an issue](https://github.com/opusbraindeveloper/Weldcome/issues/new)
 
-Corresponding source and component notices are in the source ZIP next to the
-installer. Linux RC4 remains the reference build. The updated native macOS
-build is pending and is not included here.
-
-**OPUS BRAIN DEVELOPER**
+Maintained by **OPUS BRAIN DEV**.

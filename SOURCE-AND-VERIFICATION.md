@@ -1,30 +1,38 @@
-# Linux build provenance and verification
+# Source, licenses and verification
 
-Maintained by **OPUS BRAIN DEVELOPER**.
+**[Weldcome 1.0.1 · installers, matching source archives and SHA256SUMS](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1)**
 
-- This package is a Weldcome overlay, not a byte-for-byte copy of the official Welder 0.2.9 distribution.
-  The official 0.2.9 Linux x86-64 host is the tested base; its bundled mirror is checked against the pinned archive digest.
-- The UI and profile renderer are built from the corresponding v776 source snapshot, reusing unchanged
-  objects from the sealed build. They are not the host application's executables. The renderer's internal
-  `welder 0.2.4` banner is legacy metadata, not the compatible host version. Both executable digests are in `payload/skin.json`.
-- Build configuration: GCC/CMake Release, OpenColorIO 2.5.2, Alembic 1.8.8 and OpenVDB 10;
-  native host libraries as described in the source archive. See its `BUILD.md` and `build-private.sh`.
-  Building with different toolchains or dependency revisions can change binary bytes.
-- Bundled oneTBB: Ubuntu `libtbb12 2021.11.0-2ubuntu2`, source package
-  [onetbb](https://launchpad.net/ubuntu/+source/onetbb/2021.11.0-2ubuntu2); Blosc: Ubuntu
-  `libblosc1 1.21.5+ds-1build1`, source package
-  [c-blosc](https://launchpad.net/ubuntu/+source/c-blosc/1.21.5+ds-1build1).
-  Supplied unmodified alongside the OpenVDB runtime. License texts and dependencies are in `avisos/`.
-  The Linux executables' relative ELF RPATH resolves these libraries without a system installation.
-- The installer code is included in this archive. Corresponding native source, notices and build instructions
-  are provided in the separate source asset for the same release. The native source is AGPL-3.0; see its license
-  and the component-specific notices.
-- Check external hashes from the release before extraction, and run `sha256sum --strict -c SHA256SUMS`
-  inside this extracted archive. SHA-256 verifies integrity, not a publisher's identity. Use the private
-  repository's release as the trusted download channel; signing status is stated on the release.
-- Full first-time model download/inference is distinct from installer validation. This release's installer
-  QA validates the verified uv bootstrap and failure/retry behavior; it does not claim an end-to-end CUDA test.
+Weldcome packages differ by platform. Use the source and build instructions identified for the exact asset you downloaded. A matching SHA-256 checksum verifies the bytes, not a publisher's identity. It is not a substitute for OS signature checks or trusted distribution.
 
-## Windows x64 preview
+| Build | Source and installation model | Validation boundary |
+| --- | --- | --- |
+| Linux x86-64 | GCC/CMake Release; Welder 0.2.9 overlay. Follow the source archive's `BUILD.md`. The UI and renderer are not the stock host executables. | Linux installer workflow tested; this does not certify fresh optional model downloads or CUDA inference. |
+| macOS 26+ · Apple Silicon | arm64 native package; see the matching source and Mac build directions. Requires Python 3.9 or later and Apple Command Line Tools. Ad hoc signing only; not notarized. | Native smoke testing reported. No Intel build, or coverage claim for GPU acceleration and model workflows. |
+| Windows 10/11 x64 · CPU preview | Standalone Windows PE x64 build and Setup. No stock Welder patch. See the matching Windows source and [preview guide](WINDOWS-PREVIEW.md). | CPU workflows exercised in Wine. Native installation, drivers, desktop integration and SmartScreen reputation still need verification. |
 
-The [Windows prerelease](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) uses a separate PE x64 build and Windows installer, not the Linux overlay. See [Windows preview](WINDOWS-PREVIEW.md) for what was tested and what remains pending, and use the Windows release’s own source archive and SHA-256 manifest. The macOS build remains separate and pending.
+## Verify a download
+
+Download `SHA256SUMS` from the same release. Compare the digest for the exact filename, using the command for your platform:
+
+```bash
+sha256sum 'downloaded-file'       # Linux
+shasum -a 256 'downloaded-file'  # macOS
+```
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath 'downloaded-file'
+```
+
+Only compare against the matching artifact line. If the digest differs, stop and redownload from the release. On Linux the renderer's older internal version banner is legacy metadata, not the tested Welder host version.
+
+## Licenses and reproducibility
+
+Read the repository [license](LICENSE), native source license and the component notices included with each package. Native Welder source is distributed under AGPL-3.0; see the matching source archive and component-specific notices. Keep third-party attributions with redistributed work.
+
+Linux packages include runtime oneTBB and Blosc libraries. Consult the supplied notices for package revisions, sources and dependencies. Windows media components and macOS package dependencies have their own notices. Use the platform build instructions and record the toolchain and dependency revisions for reproducibility; independent builds may differ byte-for-byte.
+
+## Compatibility scope
+
+Supported filter nodes preserve their stored edge extension policy in `.nk` exchange. Explicit black remains image data and existing nodes without this setting are not retuned. This is coverage for the supported edge-policy cases, not a guarantee of full scene, control or pixel parity across file formats and platforms.
+
+Maintained by **OPUS BRAIN DEV**.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="340" viewBox="0 0 1160 340" role="img" aria-labelledby="title description">
+  <title id="title">Weldcome 1.0.1</title>
+  <desc id="description">Familiar compositing workflows for Welder, with builds for Linux, Apple Silicon and a Windows CPU preview.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#161423"/><stop offset="1" stop-color="#272042"/></linearGradient>
+    <linearGradient id="wire"><stop stop-color="#bba7f0"/><stop offset="1" stop-color="#72d8c8"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bba7f0" opacity=".19"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1158" height="338" rx="26" fill="url(#background)" stroke="#594d77" stroke-width="2"/>
+  <rect x="666" y="2" width="490" height="336" rx="24" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="64" y="71" fill="#c6b8eb" font-size="17" font-weight="700" letter-spacing="3">RELEASE 1.0.1</text>
+    <text x="60" y="155" fill="#f3efff" font-size="84" font-weight="750" letter-spacing="-5">Weldcome</text>
+    <text x="66" y="205" fill="#d4cce9" font-size="28">Familiar compositing workflows for Welder</text>
+    <text x="66" y="282" fill="#9ae2d7" font-size="17" font-weight="600">LINUX · APPLE SILICON · WINDOWS CPU PREVIEW</text>
+  </g>
+  <g fill="none" stroke="url(#wire)" stroke-width="3">
+    <path d="M743 94h46q25 0 25 25v32q0 20 20 20h58"/>
+    <path d="M743 248h46q25 0 25-25v-32q0-20 20-20h58"/>
+    <path d="M944 171h84"/>
+  </g>
+  <g fill="#282137" stroke="#c6b2ef" stroke-width="2.5">
+    <rect x="694" y="76" width="64" height="36" rx="8"/>
+    <rect x="694" y="230" width="64" height="36" rx="8"/>
+    <rect x="874" y="145" width="89" height="52" rx="10"/>
+  </g>
+  <rect x="1026" y="145" width="78" height="52" rx="10" fill="#24373b" stroke="#86e4d3" stroke-width="2.5"/>
+  <circle cx="1075" cy="171" r="6" fill="#86e4d3"/>
+  <path d="M711 94h30m-30 154h30m151-77h53" stroke="#c6b2ef" stroke-width="3" stroke-linecap="round"/>
+</svg>

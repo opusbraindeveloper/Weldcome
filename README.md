@@ -1,44 +1,44 @@
-![Weldcome](Weldcome.png)
+![Weldcome · Familiar compositing workflows](Weldcome-Release.svg)
 
-# Weldcome · Familiar workflows for Welder
+# Weldcome
 
-Weldcome adds a Familiar workspace to Welder and puts skins, compositing tools, and optional components in a single manager. It is not a claim of full feature parity.
+A Familiar compositing workspace for Welder. Choose a skin and optional tools, keep a docked or floating panel layout, and test the tools you rely on with your own scenes.
 
-[**Project portal**](PROJECT-PORTAL.md) · [**Download Linux 1.0.1-rc4**](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4) · [**Windows x64 preview**](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) · [**Report a problem**](https://github.com/opusbraindeveloper/Weldcome/issues/new)
+**[Download Weldcome 1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1)** · [Project portal & coverage](PROJECT-PORTAL.md) · [Builds, licenses & verification](SOURCE-AND-VERIFICATION.md) · [Report an issue](https://github.com/opusbraindeveloper/Weldcome/issues/new)
 
 [English](PROJECT-PORTAL.md#en) · [Español](PROJECT-PORTAL.md#es) · [Français](PROJECT-PORTAL.md#fr) · [Deutsch](PROJECT-PORTAL.md#de) · [Italiano](PROJECT-PORTAL.md#it) · [Português](PROJECT-PORTAL.md#pt) · [Русский](PROJECT-PORTAL.md#ru) · [简体中文](PROJECT-PORTAL.md#zh) · [日本語](PROJECT-PORTAL.md#ja) · [한국어](PROJECT-PORTAL.md#ko)
 
-| Component | Status |
+## Choose your build
+
+| Platform | Start here | Verification and scope |
+| --- | --- | --- |
+| **Linux x86-64** | [Linux ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/weldcome-manager-1.0.1-rc5-linux-x86_64.zip). Extract it and run `install.sh`. Pick your Welder folder and components. | Tested with the official Welder **0.2.9** host. Linux is the reference build. |
+| **macOS 26+ · Apple Silicon** | [Mac ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-v776-macOS-Apple-Silicon.zip). Extract it and follow the included instructions. [Mac setup guide](MACOS.md). Requires Python 3.9 or later and Apple Command Line Tools. | Native testing reported. Ad hoc signed, not notarized. No Intel build or validated GPU/model workflow. |
+| **Windows 10/11 x64 · CPU preview** | [Windows Setup](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-Setup-1.0.1-win-preview2-x64.exe). Run it as a regular user. It installs Weldcome separately from stock Welder. | Verified in Wine; native Windows validation pending. See the [preview guide](WINDOWS-PREVIEW.md) for codec and feature limits. |
+
+Choose the asset for your platform on the single release page. For an ordinary install, download only that installer/archive. The corresponding source archives and SHA-256 manifest are provided separately for development and integrity checks.
+
+## In the Familiar workspace
+
+- **Floating Panels** stay off by default. Enable them from **Weldcome → Floating Panels**.
+- **Numeric fields** support caret-position adjustments with Up and Down without removing mouse-wheel editing.
+- **Image edges** extend in new Blur, Sharpen, Defocus, EdgeBlur and Dilate nodes. Crop with **Black Outside** still supplies explicit black. Saved nodes keep their existing behavior. Supported `.nk` exchange preserves the stored edge policy; full format round-trip parity is not claimed.
+- **Viewer and Read** make better use of toolbar width and open folders with a single click. Single-clicking a file selects it.
+- **Optional packs** track 43 Familiar node shortcuts and 82 of 292 Survival Toolkit gizmos in the reference catalog. Catalog inclusion is not a claim that every tool or setting is supported on all platforms.
+- **Corridor Key (Linux)** includes verified bootstrap and model-only retry. Allow about 13 GB plus temporary space for optional models. A full fresh download and CUDA inference were not repeated as part of installer QA.
+
+## Gallery
+
+| Choose components | See what is installed |
 | --- | --- |
-| Linux x86-64 | Verified with the official Welder 0.2.9 distribution |
-| Windows 10/11 x64 | [Standalone CPU preview](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1). Wine smoke tests only; native Windows validation pending. |
-| macOS | Updated native build pending. No macOS installer in these releases. |
-| Familiar skin | Floating Panels included, off by default. Enable from **Weldcome → Floating Panels**. |
-| Familiar tools | 43 shortcuts in 1.0.1-rc4; 8 in the original 1.0.0; not an engine port count |
-| Partial Survival Toolkit | 82 of 292 installable, including entries needing follow-up; 210 not included, not 210 missing engine nodes |
-| Corridor Key | Verified uv bootstrap and model-only retry. Allow about 13 GB plus temporary space. Full download and CUDA inference were not repeated. |
+| ![Linux installer showing optional components](clean-en.png) | ![Linux installer showing components on a sample host](installed-es.png) |
 
-| Clean installation | Components detected |
-| --- | --- |
-| ![Clean installer](clean-en.png) | ![Detected components](installed-es.png) |
+Historical Linux screenshots from a test installation. The current installers differ by platform.
 
-**Linux: start on a clean copy.** Download and extract the Linux ZIP, then run `install.sh`. No separate checksum download is required to install. Pick the Welder folder and the components you want. [Release notes and updated guides](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
+## Test or contribute
 
-**Windows preview:** download Setup from the private release and run it as your regular user. It installs its own copy of Weldcome; it does not patch stock Welder. [Windows installation, capabilities and known gaps](WINDOWS-PREVIEW.md).
+Start with the [coverage tables](PROJECT-PORTAL.md#familiar-inventory) or the [searchable portal](Weldcome-Portal.html) (download and open the HTML). For a report, include the release asset name, platform and version, steps, expected and actual output, and a minimal shareable scene. In screenshots, use test media and hide private paths, usernames, notifications and anything unrelated. Do not send production plates or credentials.
 
-**Contributions welcome.** Pick an open case from the portal, then share a minimal scene, a focused patch, or an installation report. This repo is private during testing. The repository and distributed components have their own applicable terms and third-party notices. [Repository license](LICENSE) · [Component notices and corresponding source](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
+The repository license and component-specific terms apply separately; see [LICENSE](LICENSE) and [source and verification](SOURCE-AND-VERIFICATION.md).
 
-**Linux RC4:** bundled oneTBB/Blosc, actionable CLI and GTK errors, and a model-only retry. Includes the existing folder chooser and explicit opt-in for other Welder versions.
-
-**OPUS BRAIN DEVELOPER**
-
-[Historical RC1 source changes and packaging metadata](Weldcome-1.0.1-rc1-source.patch) · apply to the unpacked **1.0.0 installer source** with `patch -p1`, then verify `SHA256SUMS`. The original 1.0.0 release remains available.
-
-## Familiar changes in RC4
-
-- Up and Down adjust the decimal place at the text cursor; the mouse wheel remains available.
-- New Blur, Sharpen, Defocus, EdgeBlur and Dilate nodes extend image edges. Crop → Black Outside stays black; existing nodes retain their saved behavior.
-- The Viewer uses more toolbar width without changing framing. In Read, one click enters a folder; one click on a file selects it.
-- Linux RC4 and the Windows preview share the v776 changes, but their installers and validation are separate.
-
-[Build provenance and validation notes](SOURCE-AND-VERIFICATION.md)
+Maintained by **OPUS BRAIN DEV**.
