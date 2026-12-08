@@ -1,4 +1,4 @@
-![Weldcome · Familiar compositing workflows](Weldcome-Release.svg)
+![Original Weldcome splash: Feels like home](Weldcome.png)
 
 # Weldcome
 
@@ -29,16 +29,29 @@ Choose the asset for your platform on the single release page. For an ordinary i
 
 ## Gallery
 
-| Choose components | See what is installed |
-| --- | --- |
-| ![Linux installer showing optional components](clean-en.png) | ![Linux installer showing components on a sample host](installed-es.png) |
+[![Familiar workspace with Viewer, timeline, node graph and docked properties](familiar-workspace.png)](familiar-workspace.png)
 
-Historical Linux screenshots from a test installation. The current installers differ by platform.
+*The Familiar workspace on Linux: Viewer, timeline, node graph and docked node controls.*
+
+| Working with nodes | Managing the workspace |
+| --- | --- |
+| [![Blur controls in docked Properties](node-properties.png)](node-properties.png) | [![Separate Blur and Sharpen properties windows](floating-panels.png)](floating-panels.png) |
+| **Docked properties.** Inspect the selected node without leaving the graph. | **Floating Panels.** Open separate properties windows for the nodes you want to compare. |
+| [![Tab search in the node graph](node-search.png)](node-search.png) | [![Weldcome menu showing floating panels and extensions](weldcome-menu.png)](weldcome-menu.png) |
+| **Node search.** Press Tab over the graph to find and add a node. | **Weldcome menu.** Toggle floating panels, manage extensions or restore the previous setup. |
+
+### Linux installer
+
+[![Weldcome Manager folder selector and five component options](manager-linux.png)](manager-linux.png)
+
+Choose the Welder folder, then pick the skin and optional packs. These are real captures from the Linux 1.0.1 package with a synthetic demo scene. The macOS and Windows installers have different interfaces.
 
 ## Test or contribute
 
 Start with the [coverage tables](PROJECT-PORTAL.md#familiar-inventory) or the [searchable portal](Weldcome-Portal.html) (download and open the HTML). For a report, include the release asset name, platform and version, steps, expected and actual output, and a minimal shareable scene. In screenshots, use test media and hide private paths, usernames, notifications and anything unrelated. Do not send production plates or credentials.
 
 The repository license and component-specific terms apply separately; see [LICENSE](LICENSE) and [source and verification](SOURCE-AND-VERIFICATION.md).
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="weldcome-light.png"><img src="weldcome-dark.png" width="180" alt="Weldcome wordmark"></picture>
 
 Maintained by **OPUS BRAIN DEV**.

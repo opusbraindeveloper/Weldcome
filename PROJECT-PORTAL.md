@@ -1,3 +1,5 @@
+![Weldcome · Feels like home](Weldcome.png)
+
 # Weldcome project portal
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
@@ -633,11 +635,22 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 <a name="screenshots"></a>
 ## Screenshots
 
-Historical Linux installer examples from 1.0.0; the current UI and component count differ. These examples show a clean install and component detection, not validation of individual features.
+[![Familiar workspace with Viewer, timeline, node graph and docked properties](familiar-workspace.png)](familiar-workspace.png)
 
-| Clean install · English | Component detection · Español |
+*The Familiar workspace on Linux: Viewer, timeline, node graph and docked node controls.*
+
+| Working with nodes | Managing the workspace |
 | --- | --- |
-| ![Historical clean Linux installer](clean-en.png) | ![Historical component detection](installed-es.png) |
+| [![Blur controls in docked Properties](node-properties.png)](node-properties.png) | [![Separate Blur and Sharpen properties windows](floating-panels.png)](floating-panels.png) |
+| **Docked properties.** Inspect the selected node without leaving the graph. | **Floating Panels.** Open separate properties windows for the nodes you want to compare. |
+| [![Tab search in the node graph](node-search.png)](node-search.png) | [![Weldcome menu showing floating panels and extensions](weldcome-menu.png)](weldcome-menu.png) |
+| **Node search.** Press Tab over the graph to find and add a node. | **Weldcome menu.** Toggle floating panels, manage extensions or restore the previous setup. |
+
+### Linux installer
+
+[![Weldcome Manager folder selector and five component options](manager-linux.png)](manager-linux.png)
+
+Choose the Welder folder, then pick the skin and optional packs. These are real captures from the Linux 1.0.1 package with a synthetic demo scene. The macOS and Windows installers have different interfaces.
 
 <a name="familiar-inventory"></a>
 ## Familiar · native ports and compatibility mappings
