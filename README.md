@@ -1,57 +1,82 @@
-![Original Weldcome splash: Feels like home](Weldcome.png)
+<p align="center">
+  <img src="Weldcome.png" alt="Weldcome. Feels like home." width="960">
+</p>
 
-# Weldcome
+<h1 align="center">Weldcome</h1>
+<p align="center"><strong>A Familiar compositing workspace for Welder.</strong><br>Shape the workspace you want, add the tools you need, and keep the original workflow within reach.</p>
 
-A Familiar compositing workspace for Welder. Choose a skin and optional tools, keep a docked or floating panel layout, and test the tools you rely on with your own scenes.
-
-**[Download Weldcome 1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1)** · [Project portal & coverage](PROJECT-PORTAL.md) · [Builds, licenses & verification](SOURCE-AND-VERIFICATION.md) · [Report an issue](https://github.com/opusbraindeveloper/Weldcome/issues/new)
+<p align="center">
+  <a href="https://github.com/opusbraindeveloper/Weldcome/releases/latest"><strong>Download 1.0.1</strong></a> ·
+  <a href="GETTING-STARTED.md">Get started</a> ·
+  <a href="SHOWCASE.md">Showcases</a> ·
+  <a href="DOCUMENTATION.md">Documentation</a> ·
+  <a href="https://github.com/opusbraindeveloper/Weldcome/issues">Issues</a>
+</p>
 
 [English](PROJECT-PORTAL.md#en) · [Español](PROJECT-PORTAL.md#es) · [Français](PROJECT-PORTAL.md#fr) · [Deutsch](PROJECT-PORTAL.md#de) · [Italiano](PROJECT-PORTAL.md#it) · [Português](PROJECT-PORTAL.md#pt) · [Русский](PROJECT-PORTAL.md#ru) · [简体中文](PROJECT-PORTAL.md#zh) · [日本語](PROJECT-PORTAL.md#ja) · [한국어](PROJECT-PORTAL.md#ko)
 
-## Choose your build
+<p align="center">
+  <a href="SHOWCASE.md"><img src="workspace-demo.gif" alt="Short real Linux demo: node search and Weldcome menu" width="800"></a><br>
+  <em>Weldcome 1.0.1 on Linux. Real interface, synthetic scene. <a href="SHOWCASE.md">Open the examples and stills.</a></em>
+</p>
 
-| Platform | Start here | Verification and scope |
+## What Weldcome does
+
+Weldcome is a skin, a manager and an optional set of tools for the open-source Welder compositor. **Familiar** includes a docked workspace and optional per-node Floating Panels, plus improvements to numeric fields, the Read browser and the Viewer. Component choices and the exact installation model vary by platform.
+
+## Get started
+
+| Platform | Download and run | What is verified |
 | --- | --- | --- |
-| **Linux x86-64** | [Linux ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/weldcome-manager-1.0.1-rc5-linux-x86_64.zip). Extract it and run `install.sh`. Pick your Welder folder and components. | Tested with the official Welder **0.2.9** host. Linux is the reference build. |
-| **macOS 26+ · Apple Silicon** | [Mac ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-v776-macOS-Apple-Silicon.zip). Extract it and follow the included instructions. [Mac setup guide](MACOS.md). Requires Python 3.9 or later and Apple Command Line Tools. | Native testing reported. Ad hoc signed, not notarized. No Intel build or validated GPU/model workflow. |
-| **Windows 10/11 x64 · CPU preview** | [Windows Setup](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-Setup-1.0.1-win-preview2-x64.exe). Run it as a regular user. It installs Weldcome separately from stock Welder. | Verified in Wine; native Windows validation pending. See the [preview guide](WINDOWS-PREVIEW.md) for codec and feature limits. |
+| **Linux x86-64** | [Linux ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/weldcome-manager-1.0.1-rc5-linux-x86_64.zip) → extract → `install.sh`. Pick the Welder folder and desired components. | Tested on official Welder **0.2.9**. Clean install, repair and rollback exercised. |
+| **macOS 26+ · Apple Silicon** | [Mac ZIP](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-v776-macOS-Apple-Silicon.zip) → extract → open the manager. [Mac guide](MACOS.md). | Native testing reported. Ad hoc signed, not notarized. No Intel build or validated GPU/model workflow. |
+| **Windows 10/11 x64 · CPU preview** | [Windows Setup](https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/Weldcome-Setup-1.0.1-win-preview2-x64.exe) → run Setup → launch from Start. | Tested in Wine; native Windows validation pending. [Preview limits](WINDOWS-PREVIEW.md). |
 
-Choose the asset for your platform on the single release page. For an ordinary install, download only that installer/archive. The corresponding source archives and SHA-256 manifest are provided separately for development and integrity checks.
+Download only the installer for a normal install. The matching sources and optional checksum manifest are on the [same release](https://github.com/opusbraindeveloper/Weldcome/releases/latest). Open [Getting started](GETTING-STARTED.md) for your first comp.
 
-## In the Familiar workspace
+## Showcases
 
-- **Floating Panels** stay off by default. Enable them from **Weldcome → Floating Panels**.
-- **Numeric fields** support caret-position adjustments with Up and Down without removing mouse-wheel editing.
-- **Image edges** extend in new Blur, Sharpen, Defocus, EdgeBlur and Dilate nodes. Crop with **Black Outside** still supplies explicit black. Saved nodes keep their existing behavior. Supported `.nk` exchange preserves the stored edge policy; full format round-trip parity is not claimed.
-- **Viewer and Read** make better use of toolbar width and open folders with a single click. Single-clicking a file selects it.
-- **Optional packs** track 43 Familiar node shortcuts and 82 of 292 Survival Toolkit gizmos in the reference catalog. Catalog inclusion is not a claim that every tool or setting is supported on all platforms.
-- **Corridor Key (Linux)** includes verified bootstrap and model-only retry. Allow about 13 GB plus temporary space for optional models. A full fresh download and CUDA inference were not repeated as part of installer QA.
+[![Familiar workspace and connected node graph](feature-workspace.webp)](SHOWCASE.md#01--follow-a-small-comp)
 
-## Gallery
-
-[![Familiar workspace with Viewer, timeline, node graph and docked properties](familiar-workspace.png)](familiar-workspace.png)
-
-*The Familiar workspace on Linux: Viewer, timeline, node graph and docked node controls.*
-
-| Working with nodes | Managing the workspace |
+| Compare node controls | Explore in 3D |
 | --- | --- |
-| [![Blur controls in docked Properties](node-properties.png)](node-properties.png) | [![Separate Blur and Sharpen properties windows](floating-panels.png)](floating-panels.png) |
-| **Docked properties.** Inspect the selected node without leaving the graph. | **Floating Panels.** Open separate properties windows for the nodes you want to compare. |
-| [![Tab search in the node graph](node-search.png)](node-search.png) | [![Weldcome menu showing floating panels and extensions](weldcome-menu.png)](weldcome-menu.png) |
-| **Node search.** Press Tab over the graph to find and add a node. | **Weldcome menu.** Toggle floating panels, manage extensions or restore the previous setup. |
+| [![Floating Blur and Sharpen panels](feature-floating.webp)](SHOWCASE.md#03--compare-two-properties-windows) | [![Textured Card and Camera in the Viewer](feature-three-d.webp)](SHOWCASE.md#04--look-around-a-simple-3d-scene) |
 
-### Linux installer
+[See the node graph, manager and remaining screenshots](SHOWCASE.md) · [Download the two demo scenes](Weldcome-Demo-Scenes.zip).
 
-[![Weldcome Manager folder selector and five component options](manager-linux.png)](manager-linux.png)
+## How it fits together
 
-Choose the Welder folder, then pick the skin and optional packs. These are real captures from the Linux 1.0.1 package with a synthetic demo scene. The macOS and Windows installers have different interfaces.
+| Component | Purpose | Scope |
+| --- | --- | --- |
+| **Manager / installer** | Choose which pieces to install and maintain. | Linux overlays the tested Welder host; Mac uses its supplied manager; Windows has standalone Setup. |
+| **Familiar skin** | Viewer, graph and properties workspace; docked or optional floating panels. | Floating Panels are included and **off by default**. Enable them from **Weldcome → Floating Panels**. |
+| **Familiar Tools** | **43 shortcuts** in the reference installer. | Shortcut count is not a port count. See [Familiar inventory](PROJECT-PORTAL.md#familiar-inventory) for native ports, mappings and exceptions. |
+| **Partial Survival Toolkit** | **82 of 292 tracked entries** in the reference catalog. | **210 are outside the installer catalog.** They are not a count of missing engine nodes and are not silently installed. |
+| **Corridor Key** | Optional keying workflow and model bootstrap on supported packages. | Linux bootstrap and retry verified; fresh full download and CUDA inference were not repeated. Budget about 13 GB plus temporary space for optional files. |
 
-## Test or contribute
+Full feature parity is not claimed. A node that ships may still need more validation. See [coverage and progress](PROJECT-PORTAL.md), [known differences](FAQ.md) and [what changed in 1.0.1](CHANGELOG.md).
 
-Start with the [coverage tables](PROJECT-PORTAL.md#familiar-inventory) or the [searchable portal](Weldcome-Portal.html) (download and open the HTML). For a report, include the release asset name, platform and version, steps, expected and actual output, and a minimal shareable scene. In screenshots, use test media and hide private paths, usernames, notifications and anything unrelated. Do not send production plates or credentials.
+## Documentation
 
-The repository license and component-specific terms apply separately; see [LICENSE](LICENSE) and [source and verification](SOURCE-AND-VERIFICATION.md).
+| I want to… | Read |
+| --- | --- |
+| Install and build my first comp | [Getting started](GETTING-STARTED.md) |
+| Browse screenshots and replay the examples | [Showcases](SHOWCASE.md) |
+| Check whether a tool is included or needs more testing | [Project portal](PROJECT-PORTAL.md) · [Searchable HTML](Weldcome-Portal.html) |
+| Understand the packages, build sources and licenses | [Source and verification](SOURCE-AND-VERIFICATION.md) |
+| Fix a common problem | [Questions and troubleshooting](FAQ.md) |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="weldcome-light.png"><img src="weldcome-dark.png" width="180" alt="Weldcome wordmark"></picture>
+## Contributing
 
-Maintained by **OPUS BRAIN DEV**.
+Want to add a skin, a tool or a missing gizmo, or test a build on your platform? Start with [Contributing](CONTRIBUTING.md). Use a small scene with shareable media and report the exact platform, steps and observed result. [Open an issue](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [Security reports](SECURITY.md).
+
+## License
+
+See [LICENSE](LICENSE) and [component-specific licenses and source instructions](SOURCE-AND-VERIFICATION.md).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="weldcome-light.png">
+    <img src="weldcome-dark.png" width="150" alt="Weldcome wordmark">
+  </picture><br><strong>OPUS BRAIN DEV</strong>
+</p>
