@@ -36,3 +36,8 @@ la instalación de modelos, puedes reintentarlos sin reinstalar lo demás:
 
 Familiar · RC4
 Las flechas editan el dígito del cursor sin quitar la rueda. Los filtros nuevos prolongan los bordes sin sustituir el negro explícito. La barra del Viewer gana espacio; en Read un clic abre carpetas.
+
+Windows x64 / macOS
+Prueba para CPU; comprobada en Wine, falta Windows nativo.
+Linux RC4 es la versión de referencia. La build actualizada de macOS aún no se ha recibido ni validado.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

@@ -32,3 +32,8 @@ Familiar include i pannelli flottanti, disattivati per impostazione predefinita.
 
 Familiar · RC4
 Le frecce modificano la cifra al cursore; la rotella resta attiva. I nuovi filtri estendono i bordi senza sostituire il nero esplicito. La barra del Viewer usa più spazio; in Read basta un clic per aprire una cartella.
+
+Windows x64 / macOS
+Anteprima CPU testata con Wine; verifica su Windows nativo in sospeso.
+Linux RC4 è la versione di riferimento. Il nuovo pacchetto macOS non è ancora stato ricevuto né verificato.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

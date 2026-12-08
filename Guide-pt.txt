@@ -32,3 +32,8 @@ O Familiar inclui painéis flutuantes, desativados por padrão. Para ativar: Wel
 
 Familiar · RC4
 As setas ajustam o dígito no cursor sem desativar a roda. Os novos filtros estendem as bordas sem substituir o preto explícito. O Viewer aproveita mais espaço; um clique abre pastas em Read.
+
+Windows x64 / macOS
+Prévia para CPU testada no Wine; validação no Windows nativo pendente.
+Linux RC4 é a versão de referência. A versão atualizada do macOS ainda não foi recebida nem validada.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

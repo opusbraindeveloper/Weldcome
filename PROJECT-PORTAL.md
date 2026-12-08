@@ -2,7 +2,7 @@
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
 
-[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Linux prerelease 1.0.1-rc4](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
+[Interactive portal: download HTML and open it in a browser](Weldcome-Portal.html) · [Windows x64 preview](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) · [Linux prerelease 1.0.1-rc4](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-rc4)
 
 <a name="en"></a>
 ## English · Project overview
@@ -42,7 +42,7 @@ Familiar / Studio / Original · installation, repair, rollback, return and remov
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verified |
 | macOS | Not available yet |
-| Windows x64 | Not available yet |
+| Windows x64 | [CPU preview; tested in Wine, not yet on native Windows](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Local integration and model reuse verified; full fresh download and GPU inference are outside the installer acceptance tests.
 
@@ -64,7 +64,7 @@ A native identifier or a successful import is not proof of parity. This list tra
 
 The repository is private during testing. The project is open to code contributions under the applicable license terms.
 
-Linux is the reference build. macOS needs a native build and validation by architecture; Windows needs its own installer and native validation.
+Linux RC4 is the reference release. The updated macOS build has not been received or validated.
 
 [Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -106,7 +106,7 @@ Familiar / Studio / Original · instalación, reparación, rollback, retorno y d
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificado |
 | macOS | Aún no disponible |
-| Windows x64 | Aún no disponible |
+| Windows x64 | [Prueba para CPU; comprobada en Wine, falta Windows nativo](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Integración local y reutilización del modelo verificadas. No se validaron la descarga completa desde cero ni la inferencia GPU en la aceptación del instalador.
 
@@ -128,7 +128,7 @@ Un identificador nativo o una importación correcta no demuestran paridad. Aquí
 
 El repositorio es privado durante las pruebas. El proyecto acepta contribuciones de código bajo las licencias aplicables.
 
-Linux es la build de referencia. macOS necesita compilación nativa y validación por arquitectura; Windows necesita su instalador y pruebas nativas.
+Linux RC4 es la versión de referencia. La build actualizada de macOS aún no se ha recibido ni validado.
 
 [Descargas](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -170,7 +170,7 @@ Familiar / Studio / Original · installation, réparation, retour arrière, rét
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Vérifié |
 | macOS | Pas encore disponible |
-| Windows x64 | Pas encore disponible |
+| Windows x64 | [Préversion CPU testée sous Wine ; validation Windows native en attente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Intégration locale et réemploi du modèle vérifiés. Le téléchargement complet et l’inférence GPU ne font pas partie de la validation de l’installateur.
 
@@ -192,7 +192,7 @@ Un identifiant natif ou un import réussi ne garantit pas la parité. La liste p
 
 Le dépôt reste privé pendant les tests. Les contributions au code sont possibles dans le respect des licences applicables.
 
-Linux sert de référence. macOS demande une compilation native et une validation par architecture ; Windows demande son propre installateur et des tests natifs.
+Linux RC4 sert de référence. La version macOS mise à jour n’a pas encore été reçue ni validée.
 
 [Téléchargements](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -234,7 +234,7 @@ Familiar / Studio / Original · Installation, Reparatur, Rollback, Rückkehr und
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Geprüft |
 | macOS | Noch nicht verfügbar |
-| Windows x64 | Noch nicht verfügbar |
+| Windows x64 | [CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Lokale Integration und Wiederverwendung des Modells geprüft. Vollständiger Download und GPU-Inferenz waren nicht Teil der Installer-Abnahme.
 
@@ -256,7 +256,7 @@ Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Er
 
 Das Repository ist während der Tests privat. Codebeiträge sind unter den geltenden Lizenzen willkommen.
 
-Linux ist die Referenz. macOS braucht native Builds und Tests je Architektur; Windows braucht einen eigenen Installer und native Tests.
+Linux RC4 ist die Referenz. Der aktualisierte macOS-Build liegt noch nicht vor und wurde nicht geprüft.
 
 [Downloads](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -298,7 +298,7 @@ Familiar / Studio / Original · installazione, riparazione, rollback, ripristino
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificato |
 | macOS | Non ancora disponibile |
-| Windows x64 | Non ancora disponibile |
+| Windows x64 | [Anteprima CPU testata con Wine; verifica su Windows nativo in sospeso](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Integrazione locale e riutilizzo del modello verificati. Il download completo e l’inferenza GPU non rientrano nei test dell’installer.
 
@@ -320,7 +320,7 @@ Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco rig
 
 Il repository è privato durante i test. I contributi al codice sono benvenuti secondo le licenze applicabili.
 
-Linux è la build di riferimento. macOS richiede compilazione nativa e verifica per architettura; Windows richiede il suo installer e test nativi.
+Linux RC4 è la versione di riferimento. Il nuovo pacchetto macOS non è ancora stato ricevuto né verificato.
 
 [Download](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -362,7 +362,7 @@ Familiar / Studio / Original · instalação, reparação, reversão, retorno e 
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Verificado |
 | macOS | Ainda indisponível |
-| Windows x64 | Ainda indisponível |
+| Windows x64 | [Prévia para CPU testada no Wine; validação no Windows nativo pendente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Integração local e reutilização do modelo verificadas. A transferência integral e a inferência GPU não foram validadas na aceitação do instalador.
 
@@ -384,7 +384,7 @@ Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abr
 
 O repositório é privado durante os testes. O projeto aceita contribuições de código nos termos das licenças aplicáveis.
 
-Linux é a versão de referência. O macOS precisa de compilação nativa e validação por arquitetura; o Windows precisa do próprio instalador e de testes nativos.
+Linux RC4 é a versão de referência. A versão atualizada do macOS ainda não foi recebida nem validada.
 
 [Transferências](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -426,7 +426,7 @@ Familiar / Studio / Original · установка, исправление, от
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | Проверено |
 | macOS | Пока недоступно |
-| Windows x64 | Пока недоступно |
+| Windows x64 | [Предварительная версия для CPU проверена в Wine; тесты в Windows предстоят](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 Локальная интеграция и повторное использование модели проверены. Полная загрузка и GPU-инференс не входили в приёмку установщика.
 
@@ -448,7 +448,7 @@ Familiar / Studio / Original · установка, исправление, от
 
 На этапе тестирования репозиторий закрыт. Вклад в код возможен на условиях применимых лицензий.
 
-Linux — эталонная сборка. Для macOS нужны нативная сборка и проверка каждой архитектуры; для Windows — отдельный установщик и нативные тесты.
+Linux RC4 — эталонная сборка. Обновлённая сборка macOS ещё не получена и не проверена.
 
 [Загрузки](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -490,7 +490,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 已验证 |
 | macOS | 尚未提供 |
-| Windows x64 | 尚未提供 |
+| Windows x64 | [CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 已验证本地集成与模型复用。安装器验收未包含首次完整下载及 GPU 推理。
 
@@ -512,7 +512,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 测试期间仓库保持私有。欢迎按适用许可贡献代码。
 
-Linux 为已验证的参考版本。macOS 需要原生构建并按架构验证；Windows 需要独立安装器和原生测试。
+Linux RC4 是参考版本。尚未收到或验证更新后的 macOS 构建。
 
 [下载](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -554,7 +554,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 検証済み |
 | macOS | 未提供 |
-| Windows x64 | 未提供 |
+| Windows x64 | [CPU プレビュー版は Wine でテスト済み。実機 Windows の検証は未実施](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 ローカル統合とモデルの再利用を検証済みです。完全な新規ダウンロードと GPU 推論はインストーラーの検証対象外です。
 
@@ -576,7 +576,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 テスト中はリポジトリを非公開にしています。適用されるライセンスに従ったコードへの貢献を歓迎します。
 
-Linux が基準です。macOS はネイティブビルドとアーキテクチャ別の検証、Windows は専用インストーラーとネイティブ環境での検証が必要です。
+Linux RC4 が基準です。更新版 macOS ビルドは未受領・未検証です。
 
 [ダウンロード](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -618,7 +618,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 | --- | --- |
 | Linux x86-64 · Welder 0.2.9 | 검증 완료 |
 | macOS | 아직 제공되지 않음 |
-| Windows x64 | 아직 제공되지 않음 |
+| Windows x64 | [CPU 프리뷰는 Wine 테스트 완료, 실제 Windows 환경 검증 대기 중](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) |
 
 로컬 통합과 기존 모델 재사용을 검증했습니다. 전체 신규 다운로드와 GPU 추론은 설치 프로그램 검증 범위에 포함되지 않았습니다.
 
@@ -640,7 +640,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 테스트 기간에는 저장소가 비공개입니다. 적용되는 라이선스에 따른 코드 기여를 환영합니다.
 
-Linux가 기준 빌드입니다. macOS는 네이티브 빌드와 아키텍처별 검증, Windows는 전용 설치 프로그램과 네이티브 검증이 필요합니다.
+Linux RC4가 기준 버전입니다. 업데이트된 macOS 빌드는 아직 받지 못했으며 검증하지 않았습니다.
 
 [다운로드](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 

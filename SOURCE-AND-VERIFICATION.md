@@ -24,3 +24,7 @@ Maintained by **OPUS BRAIN DEVELOPER**.
   repository's release as the trusted download channel; signing status is stated on the release.
 - Full first-time model download/inference is distinct from installer validation. This release's installer
   QA validates the verified uv bootstrap and failure/retry behavior; it does not claim an end-to-end CUDA test.
+
+## Windows x64 preview
+
+The [Windows prerelease](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1) uses a separate PE x64 build and Windows installer, not the Linux overlay. See [Windows preview](WINDOWS-PREVIEW.md) for what was tested and what remains pending, and use the Windows release’s own source archive and SHA-256 manifest. The macOS build remains separate and pending.

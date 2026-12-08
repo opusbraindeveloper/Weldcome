@@ -32,3 +32,8 @@ Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Aktivier
 
 Familiar · RC4
 Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
+
+Windows x64 / macOS
+CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus.
+Linux RC4 ist die Referenz. Der aktualisierte macOS-Build liegt noch nicht vor und wurde nicht geprüft.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

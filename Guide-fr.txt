@@ -32,3 +32,8 @@ Les panneaux flottants sont inclus dans Familiar et désactivés par défaut. Po
 
 Familiar · RC4
 Les flèches modifient le chiffre au curseur; la molette reste active. Les nouveaux filtres prolongent les bords sans remplacer le noir explicite. La barre du Viewer gagne de la place; un clic ouvre un dossier dans Read.
+
+Windows x64 / macOS
+Préversion CPU testée sous Wine ; validation Windows native en attente.
+Linux RC4 sert de référence. La version macOS mise à jour n’a pas encore été reçue ni validée.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

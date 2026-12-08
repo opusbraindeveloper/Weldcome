@@ -32,3 +32,8 @@ Familiar 自带浮动面板，默认关闭。启用路径：Weldcome → Floatin
 
 Familiar · RC4
 方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。
+
+Windows x64 / macOS
+CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证.
+Linux RC4 是参考版本。尚未收到或验证更新后的 macOS 构建。
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

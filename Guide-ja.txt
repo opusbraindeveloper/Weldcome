@@ -32,3 +32,8 @@ Familiar にはフローティングパネルが含まれ、既定では無効�
 
 Familiar · RC4
 矢印キーでカーソル位置の桁を調整し、マウスホイールも引き続き使えます。新規フィルターは明示的な黒を維持したまま画像端を延長します。Viewer のツールバーが広くなり、Read ではフォルダーをクリック一回で開けます。
+
+Windows x64 / macOS
+CPU プレビュー版は Wine でテスト済み。実機 Windows の検証は未実施.
+Linux RC4 が基準です。更新版 macOS ビルドは未受領・未検証です。
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

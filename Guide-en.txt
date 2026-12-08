@@ -36,3 +36,8 @@ finished but model setup failed, retry without restaging components:
 
 Familiar · RC4
 Arrow keys edit at the caret and preserve the wheel. New filters extend image edges without replacing explicit black. The Viewer uses more toolbar space; Read opens folders with one click.
+
+Windows x64 / macOS
+CPU preview; tested in Wine, not yet on native Windows.
+Linux RC4 is the reference release. The updated macOS build has not been received or validated.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1

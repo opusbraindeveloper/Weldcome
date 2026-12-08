@@ -32,3 +32,8 @@ OPUS BRAIN DEVELOPER
 
 Familiar · RC4
 Стрелки изменяют разряд у курсора; колесо мыши работает как раньше. Новые фильтры продолжают края, сохраняя явный чёрный цвет. Панель Viewer использует больше места; папки в Read открываются одним щелчком.
+
+Windows x64 / macOS
+Предварительная версия для CPU проверена в Wine; тесты в Windows предстоят.
+Linux RC4 — эталонная сборка. Обновлённая сборка macOS ещё не получена и не проверена.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1-win-preview1
