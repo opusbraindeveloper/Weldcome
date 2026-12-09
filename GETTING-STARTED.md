@@ -2,13 +2,15 @@
 
 Weldcome adds the **Familiar** workspace and optional tools to Welder. [Find your installer in the official releases](https://github.com/opusbraindeveloper/Weldcome/releases), then choose **one** package for your operating system.
 
+These steps apply to [Weldcome 1.0.3 release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.3). Install [official Welder](https://github.com/weldereffects/welder/releases) first; use the detected folder or **Browse**, then choose your components. Weldcome is a separate app. A valid but unverified version can continue after a warning. For older packages, follow their release notes.
+
 | Platform | Start here | What to expect |
 |---|---|---|
-| Linux x86-64 | Extract the Linux ZIP and run `install.sh`. Browse to your Welder folder. Start with **Familiar skin** and **Familiar tools**. | Check the [20 exact Linux host packages](COMPATIBILITY.md). The manager links to the 0.2.9 reference and offline copy. |
-| macOS 26+ · Apple Silicon | Extract the whole ZIP. Open the manager, use **Install supplied candidate**, then **Open Weldcome**. | [Mac guide](MACOS.md): Apple Silicon only; Python 3.9+ and Apple Command Line Tools. |
-| Windows 10/11 x64 | Run the CPU preview Setup and launch via the Start menu. | [Windows preview guide](WINDOWS-PREVIEW.md): standalone CPU preview. See the exact asset’s release notes; Wine does not constitute native Windows validation. |
+| Linux x86-64 | Extract the Linux ZIP and run `install.sh`. Browse to your Welder folder. Start with **Familiar skin** and **Familiar tools**. | Check the [20 exact Linux host packages](COMPATIBILITY.md). Exact installation and repair in 1.0.3 were verified on 0.2.9 and 0.3.2. |
+| macOS 26+ · Apple Silicon | Extract the whole ZIP. Open **Weldcome Manager.app**, find Welder, select components and install. Then use **Open Weldcome**. | [Mac guide](MACOS.md): Apple Silicon only; Python 3.9+ and Apple Command Line Tools. |
+| Windows 10/11 x64 | Run the CPU preview Setup and launch via the Start menu. | [Windows preview guide](WINDOWS-PREVIEW.md): CPU Preview. Tested in Wine; native Windows desktop testing is pending. |
 
-On Linux, use **Open Original Welder** for the stock app. **Studio** is another Weldcome interface, not the stock app. [What each mode loads](COMPATIBILITY.md#linux-modes).
+Open official Welder from its existing launcher. **Studio**, where offered, is a Weldcome interface, not the stock app.
 
 For a normal install you do not need the source ZIP or the checksum file. For optional integrity checks and build provenance, see [Source and verification](SOURCE-AND-VERIFICATION.md). Keep your platform security protections enabled. Keep production scenes and source media outside the installation folder.
 
@@ -17,7 +19,7 @@ For a normal install you do not need the source ZIP or the checksum file. For op
 1. Open a blank project and add a Read with a shareable image, or use a Constant.
 2. In the node graph press **Tab**, type **Blur**, and connect the source. Add the result to the Viewer.
 3. Double-click Blur to open **Properties**. Change the size and observe the Viewer.
-4. To compare two nodes side by side, enable **Weldcome → Floating Panels** and open each node's properties. This setting is off on a fresh install.
+4. To compare two nodes side by side, enable **Weldcome → Floating Panels** or close the Properties tab. Open each node’s properties. Bring Properties back from **Workspace** to dock new panels without closing the existing floating panels.
 5. Save a copy as `.weld`, reopen it, and confirm the Viewer and the adjusted value. If your workflow uses `.nk`, test the particular controls and nodes you need before using it on a production scene.
 
 [See real captures and workflow examples](SHOWCASE.md).

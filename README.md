@@ -26,11 +26,13 @@ Weldcome is a skin, a manager and an optional set of tools for the open-source W
 
 ## Get started
 
+For 1.0.3, install [official Welder](https://github.com/weldereffects/welder/releases) separately first on all three platforms. Weldcome detects it or lets you browse to it, then installs separately. The [Weldcome 1.0.3 release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.3) contains all three downloads. Older packages follow the instructions in their own releases.
+
 | Platform | Download and run | What is verified |
 | --- | --- | --- |
 | **Linux x86-64** | [Linux ZIP from the release](https://github.com/opusbraindeveloper/Weldcome/releases/latest#assets) → extract → `install.sh`. Pick the Welder folder and desired components. | [20 official x86-64 hosts](COMPATIBILITY.md#linux-x86-64-tested-welder-installations) in the compatibility matrix. Testing is scoped to the listed packages. |
-| **macOS 26+ · Apple Silicon** | [Mac ZIP from the release](https://github.com/opusbraindeveloper/Weldcome/releases/latest#assets) → extract → open the manager. [Mac guide](MACOS.md). | Standalone. Ad hoc signed, not notarized. No Intel build or validated GPU/model workflow. Check the asset’s release notes. |
-| **Windows 10/11 x64 · CPU preview** | [Windows Setup from the release](https://github.com/opusbraindeveloper/Weldcome/releases/latest#assets) → run Setup → launch from Start. | Standalone CPU preview. Wine is not native Windows validation. [Preview limits](WINDOWS-PREVIEW.md). |
+| **macOS 26+ · Apple Silicon** | [Mac ZIP from the release](https://github.com/opusbraindeveloper/Weldcome/releases/latest#assets) → extract → open the manager. [Mac guide](MACOS.md). | **Preview.** Ad hoc signed, not notarized. Apple Silicon desktop testing is pending. |
+| **Windows 10/11 x64 · CPU preview** | [Windows Setup from the release](https://github.com/opusbraindeveloper/Weldcome/releases/latest#assets) → run Setup → launch from Start. | **CPU Preview.** Tested in Wine, not on native Windows. [Preview limits](WINDOWS-PREVIEW.md). |
 
 Download only the installer for a normal install. The matching sources and optional checksum manifest are on the [same release](https://github.com/opusbraindeveloper/Weldcome/releases/latest). Open [Getting started](GETTING-STARTED.md) for your first comp.
 
@@ -52,7 +54,7 @@ Download only the installer for a normal install. The matching sources and optio
 
 | Component | Purpose | Scope |
 | --- | --- | --- |
-| **Manager / installer** | Choose which pieces to install and maintain. | Linux keeps Familiar and the original installation selectable; the Mac and Windows packages are standalone. |
+| **Manager / installer** | Choose which pieces to install and maintain. | On 1.0.3, Weldcome is a separate add-on on all three platforms. The original Welder remains unchanged. |
 | **Familiar skin** | Move, group and split app panes; save layouts and choose a startup workspace. | Individual node Floating Panels are separate and **off by default**. Enable them from **Weldcome → Floating Panels**. |
 | **Familiar Tools** | **43 shortcuts** in the reference installer. | Shortcut count is not a port count. See [Familiar inventory](PROJECT-PORTAL.md#familiar-inventory) for native ports, mappings and exceptions. |
 | **Partial Survival Toolkit** | **82 of 292 tracked entries** in the reference catalog (81 included + DeepSer with follow-up). | **210 are outside the installer catalog.** They are not a count of missing engine nodes and are not silently installed. |
