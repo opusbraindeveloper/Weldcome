@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           test -f weldcome-macos-stock-first.sh && test ! -L weldcome-macos-stock-first.sh
-          echo "48e1993cba5b30207aeefa35cdf84561ff2da301e1b06c44091a9bb158a1f6d5  weldcome-macos-stock-first.sh" | shasum -a 256 -c -
+          echo "604ca02cb40ebec2ec4278f04e4ac6e0e057d39a884e0e914953251775682a4a  weldcome-macos-stock-first.sh" | shasum -a 256 -c -
           bash -n weldcome-macos-stock-first.sh
           bash weldcome-macos-stock-first.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
