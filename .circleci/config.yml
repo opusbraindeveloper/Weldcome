@@ -1,8 +1,4 @@
 version: 2.1
-parameters:
-  diagnose_gui:
-    type: boolean
-    default: true
 jobs:
   macos-gui-controls:
     macos:
@@ -80,19 +76,8 @@ jobs:
           path: weldcome-candidate/native-macos-qa.txt
 workflows:
   weldcome-gui-controls:
-    when: << pipeline.parameters.diagnose_gui >>
     jobs:
       - macos-gui-controls:
-          filters:
-            branches:
-              only: qa/weldcome-macos-1.0.2
-            tags:
-              ignore: /.*/
-  weldcome-apple-silicon:
-    when:
-      not: << pipeline.parameters.diagnose_gui >>
-    jobs:
-      - macos-release-qa:
           filters:
             branches:
               only: qa/weldcome-macos-1.0.2
