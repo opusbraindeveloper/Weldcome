@@ -1,0 +1,663 @@
+name: Weldcome macOS 1.0.2 native candidate (QA only)
+on:
+  push:
+    branches:
+      - qa/weldcome-macos-1.0.2
+    paths:
+      - .github/workflows/weldcome-macos-102-qa.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weldcome-macos-102-qa-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  macos:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - name: Fetch and verify the already public native source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -sm)" = "Darwin arm64"
+          xcodebuild -version
+          test "$(xcrun --sdk macosx --show-sdk-version | cut -d. -f1)" -ge 26
+          for p in cmake ninja python3; do command -v "$p"; done
+          area=$(mktemp -d /private/tmp/weldcome-102-ci.XXXXXXXX)
+          archive="$area/weldcome-v776-source.zip"
+          curl -fsSL --retry 2 -o "$archive" 'https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.1/weldcome-v776-macos-arm64-corresponding-source.zip'
+          printf '%s  %s\n' 'd7e665b3d22b074c59f282486ff5c98035fdc9238a555e8357085f593a656356' "$archive" | shasum -a 256 -c -
+          ditto -x -k --norsrc --noextattr "$archive" "$area"
+          mv "$area/Weldcome-v776-Mac-arm64" "$area/Weldcome-1.0.2-Mac-arm64-source"
+          echo "WELDCOME_CI_DIR=$area" >> "$GITHUB_ENV"
+          cd "$area/Weldcome-1.0.2-Mac-arm64-source"
+          shasum -a 256 -c SHA256SUMS
+
+      - name: Apply the reviewed source-only changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$WELDCOME_CI_DIR/Weldcome-1.0.2-Mac-arm64-source"
+          mkdir -p ci
+          cat > "$WELDCOME_CI_DIR/changes.patch" <<'WELDCOME_SOURCE_PATCH'
+          --- a/README.md
+          +++ b/README.md
+          @@ -1,9 +1,21 @@
+          -# Weldcome v776 macOS corresponding source
+          +# Weldcome 1.0.2 for macOS (Apple Silicon): corresponding source
+           
+          -The `source/native` tree is the exact delivered source. All build inputs in that tree match the result of applying the four supplied patches to the previous developer kit, in order: `native-macos-rc3.patch`, `Weldcome-v776-Mac-Linux.patch`, `nk-filter-policy-roundtrip.patch`, `mac-v776-release.patch`. No patching is needed to build this already-patched tree.
+          +Builds the standalone Weldcome application and manager for macOS 26+ on Apple Silicon. No original Welder installation is needed or modified. The Linux host compatibility matrix is not a macOS certification.
+           
+          -Use Xcode 26, its SDK, Python 3, CMake, Ninja, Git and an arm64 Mac as described in `source/native/tools/macos/RC3-BUILD.md`. This recipe builds the app (the historical RC3 name is retained for compatibility). From the native source root invoke `bash tools/build_weldcome_macos.sh <new-build-directory>`. The launcher code and build recipe are in `manager/`. Exact app code reproduced here does not imply byte-identical compiler output on a different SDK. The supplied binaries are ad hoc signed and not notarized.
+          +This exact source preserves the Mac v776 field, Read, Viewer and edge-filter changes, including the shared fix for repeated .nk exports. The Viewer now keeps its channel/display controls packed on the left, its A/B comparison centered in the available span, and its actions packed at the right edge. Only the two inter-group spaces adjust. Small layouts keep their compact controls. The Mac manager continues using its existing installation store and profile.
+           
+          -The .nk correction normalizes duplicate hidden edge-policy fields without removing unrelated artist controls; it does not change all exchange behavior. Generic EdgeBlur can map to a placeholder; the Familiar variant is the tested form. The binary release includes the manager, optional packs and their notices.
+          +## Native build
+           
+          -See `source/native/LICENSE` (AGPL-3.0), `source/native/THIRD_PARTY_NOTICES.md` and the preserved component notices. The build recipe identifies FFmpeg 7.1.1 and OpenColorIO 2.5.2 as inputs. The app does not bundle optional model weights. Do not copy production material into QA cases.
+          +On Apple Silicon, install Xcode 26, Python 3, CMake, Ninja, Git and nasm. Run:
+          +
+          +```sh
+          +bash build-macos-package.sh /private/tmp/weldcome-1.0.2-build ./out
+          +```
+          +
+          +This checks out the pinned dependency commits, compiles all three native binaries, builds the Cocoa manager, ad hoc signs and verifies both bundles, re-extracts the packaged result and checks its SHA-256 manifest and signatures. The linked binary is not notarized. The corresponding source is not an installer and cannot be opened as an app. Differences in compiler/SDK may change the output hash.
+          +
+          +Set `WELDCOME_RUN_MAC_QA=1` to run the existing packaged manager suite and six native CTest targets after building. Set `WELDCOME_MAC_BASELINE` to the root of the extracted public v776 kit to also check upgrade and rollback between generations in a disposable profile. The GitHub Actions template is an optional manual, artifact-only workflow that requires a separately supplied source URL and SHA-256. It does not publish releases.
+          +
+          +Mac-specific limits: this is an Apple Silicon CPU build, with no Vulkan, Corridor Key inference/model downloads, embedded render Python, external OpenVDB/Alembic or ncnn/RIFE. See the app labels and previous release notes for codec scope. The 82 Toolkit gizmos and 43 Familiar shortcuts retain their existing catalog and notices.
+          +
+          +Source is AGPL-3.0; see `source/native/LICENSE`, `source/native/THIRD_PARTY_NOTICES.md` and the component notices. The prior source archive is `weldcome-v776-macos-arm64-corresponding-source.zip`, SHA-256 `d7e665b3d22b074c59f282486ff5c98035fdc9238a555e8357085f593a656356`. The current tree is already patched: do not reapply the historical patches or `source/viewer-three-groups.patch`.
+          --- /dev/null
+          +++ b/START-HERE.md
+          @@ -0,0 +1,11 @@
+          +# Weldcome 1.0.2 on macOS
+          +
+          +Apple Silicon (arm64), macOS 26 or newer. The manager uses the Python 3 included in Apple’s Command Line Tools. This is a standalone app; it does not install over or alter a separate Welder application.
+          +
+          +Extract the whole ZIP and keep the folders together. Open **Weldcome Manager.app** inside `manager`, choose **Install supplied candidate**, then select the components. Open the manager again and choose **Open Weldcome**. If the manager requests its folder, point it at the extracted `manager` folder. This package is ad hoc signed, not notarized; macOS security checks still apply.
+          +
+          +The new Viewer header uses three compact groups, with the comparison controls in the middle and the zoom/tools against the right edge. Narrow Viewers retain the compact menu. Installation keeps the existing Weldcome Mac profile; the manager can restore the previous verified setup. Corridor Key node editing is optional; inference and model installation are not available in this Mac build.
+          +
+          +Checksums verify integrity, not publisher identity. Source and build instructions are distributed in a separate ZIP.
+          +
+          +OPUS BRAIN DEV
+          --- /dev/null
+          +++ b/build-macos-package.sh
+          @@ -0,0 +1,95 @@
+          +#!/usr/bin/env bash
+          +# Build the native Mac package from corresponding source; no publication side effects.
+          +set -euo pipefail
+          +export LC_ALL=C COPYFILE_DISABLE=1 PYTHONDONTWRITEBYTECODE=1
+          +root=$(cd "$(dirname "$0")" && pwd -P)
+          +[[ $(uname -sm) == 'Darwin arm64' ]] || { echo 'Apple Silicon macOS is required.' >&2; exit 1; }
+          +[[ $(sw_vers -productVersion | cut -d. -f1) -ge 26 ]] || { echo 'macOS 26 or newer is required.' >&2; exit 1; }
+          +[[ "$(xcrun --sdk macosx --show-sdk-version | cut -d. -f1)" -ge 26 ]] || { echo 'Select an Xcode with the macOS 26 SDK.' >&2; exit 1; }
+          +for t in cmake ninja git python3 ditto codesign xcodebuild lipo shasum; do command -v "$t" >/dev/null; done
+          +work=${1:?Supply a new directory under /private/tmp}
+          +out=${2:?Supply an output directory}
+          +mkdir -p "$work" "$out"
+          +work=$(cd "$work" && pwd -P)
+          +out=$(cd "$out" && pwd -P)
+          +case "$work" in /private/tmp/*) ;; *) echo 'Use a build directory under /private/tmp to keep local paths out of the bundle.' >&2; exit 1;; esac
+          +result="$out/Weldcome-1.0.2-macOS-Apple-Silicon.zip"
+          +test ! -e "$result"
+          +(cd "$root"; shasum -a 256 -c SHA256SUMS)
+          +deps="$work/deps/src"
+          +mkdir -p "$deps"
+          +pin_repo() {
+          +    local name=$1 repo=$2 revision=$3
+          +    if [[ ! -d "$deps/$name/.git" ]]; then
+          +        mkdir "$deps/$name"
+          +        git -C "$deps/$name" init -q
+          +        git -C "$deps/$name" fetch -q --depth=1 "https://github.com/$repo.git" "$revision"
+          +        git -C "$deps/$name" checkout --detach -q FETCH_HEAD
+          +    fi
+          +    [[ $(git -C "$deps/$name" rev-parse HEAD) == "$revision" ]] || { echo "Wrong dependency revision: $name" >&2; exit 1; }
+          +    git -C "$deps/$name" diff --quiet HEAD -- || { echo "Modified dependency tree: $name" >&2; exit 1; }
+          +    printf '%s %s\n' "$name" "$revision"
+          +}
+          +pin_repo sse2neon DLTcollab/sse2neon 227cc413fb2d50b2a10073087be96b59d5364aea
+          +pin_repo OpenColorIO AcademySoftwareFoundation/OpenColorIO c52966a6677723d5bd2dbef0ccec3fed9cbc3790
+          +pin_repo yaml-cpp jbeder/yaml-cpp f7320141120f720aecc4c32be25586e7da9eb978
+          +pin_repo libexpat libexpat/libexpat 2691aff4304a6d7e053199c205620136481b9dd1
+          +pin_repo pystring imageworks/pystring 7d16bc814ccb4cad03c300dcb77440034caa84f7
+          +pin_repo zlib madler/zlib 51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf
+          +pin_repo minizip-ng zlib-ng/minizip-ng fe5fedc365f7824ada0cf9a84fb79b30d5fc97a8
+          +pin_repo FFmpeg FFmpeg/FFmpeg db69d06eeeab4f46da15030a80d539efb4503ca8
+          +xcodebuild -version
+          +bash "$root/source/native/tools/build_weldcome_macos.sh" "$work"
+          +stage=$(mktemp -d /private/tmp/weldcome-102-kit.XXXXXXXX)
+          +trap 'rm -rf -- "$stage"' EXIT
+          +kit="$stage/Weldcome-1.0.2-Mac-arm64"
+          +mkdir -p "$kit"
+          +ditto -x -k --norsrc --noextattr "$work/Weldcome-1.0.2-macos26-arm64-app.zip" "$kit"
+          +cp -R "$root/manager" "$kit/manager"
+          +cp "$root/START-HERE.md" "$kit/START-HERE.md"
+          +bash "$kit/manager/build-launcher.sh"
+          +python3 -B "$kit/manager/manage.py" seal "$kit/Weldcome.app" > "$kit/manager/candidate.sha256"
+          +codesign --verify --deep --strict "$kit/Weldcome.app"
+          +codesign --verify --deep --strict "$kit/manager/Weldcome Manager.app"
+          +for name in welder welder_ui welder_frame_server; do
+          +    lipo "$kit/Weldcome.app/Contents/MacOS/$name" -verify_arch arm64
+          +done
+          +arm64_manager="$kit/manager/Weldcome Manager.app/Contents/MacOS/WeldcomeManager"
+          +lipo "$arm64_manager" -verify_arch arm64
+          +if [[ "${WELDCOME_RUN_MAC_QA:-0}" == 1 ]]; then
+          +    cmake --build "$work/build" --parallel 2 --target welder_tests welder_exr_tests welder_particle_tests welder_geo_selection_tests welder_view_tests welder_field_transform_tests
+          +    ctest --test-dir "$work/build" --output-on-failure --no-tests=error
+          +    python3 -B "$kit/manager/test_manager.py" "$kit/Weldcome.app"
+          +    if [[ -n "${WELDCOME_MAC_BASELINE:-}" ]]; then
+          +        python3 -B "$root/qa/test_upgrade.py" "$WELDCOME_MAC_BASELINE" "$kit" v776 v778
+          +    fi
+          +fi
+          +# The manager's test source belongs with corresponding source, not a runtime dependency.
+          +rm -- "$kit/manager/test_manager.py"
+          +python3 - "$kit" "$root" "$work" <<'PY'
+          +import hashlib,sys
+          +from pathlib import Path
+          +kit, source, work = map(Path, sys.argv[1:])
+          +manifest=[]
+          +for p in sorted(kit.rglob("*")):
+          +    if p.is_symlink() or p.name in {".DS_Store", "__pycache__", "candidate.zip"}:
+          +        raise SystemExit("Unexpected member: " + p.relative_to(kit).as_posix())
+          +    if not p.is_file():
+          +        continue
+          +    data=p.read_bytes()
+          +    rel=p.relative_to(kit).as_posix()
+          +    if any(w in data for w in (str(source).encode(), str(work).encode(), str(kit).encode())):
+          +        raise SystemExit("Local build path in " + rel)
+          +    manifest.append(f"{hashlib.sha256(data).hexdigest()}  {rel}\n")
+          +(kit/"SHA256SUMS").write_text("".join(manifest))
+          +PY
+          +ditto -c -k --norsrc --noextattr --keepParent "$kit" "$stage/final.zip"
+          +python3 -B "$root/qa/verify_return.py" "$stage/final.zip"
+          +ditto -x -k --norsrc --noextattr "$stage/final.zip" "$stage/verify"
+          +replayed="$stage/verify/Weldcome-1.0.2-Mac-arm64"
+          +codesign --verify --deep --strict "$replayed/Weldcome.app"
+          +codesign --verify --deep --strict "$replayed/manager/Weldcome Manager.app"
+          +[[ $(python3 -B "$replayed/manager/manage.py" seal "$replayed/Weldcome.app") == "$(cat "$replayed/manager/candidate.sha256")" ]]
+          +mv "$stage/final.zip" "$result"
+          +(cd "$out"; shasum -a 256 "$(basename "$result")") > "$out/SHA256SUMS-macos"
+          +cat "$out/SHA256SUMS-macos"
+          --- a/manager/build-launcher.sh
+          +++ b/manager/build-launcher.sh
+          @@ -12,8 +12,8 @@
+               <key>CFBundleIdentifier</key><string>local.weldcome.rc3.manager</string>
+               <key>CFBundleName</key><string>Weldcome Manager</string>
+               <key>CFBundlePackageType</key><string>APPL</string>
+          -    <key>CFBundleShortVersionString</key><string>1.0.1</string>
+          -    <key>CFBundleVersion</key><string>3</string>
+          +    <key>CFBundleShortVersionString</key><string>1.0.2</string>
+          +    <key>CFBundleVersion</key><string>4</string>
+               <key>LSMinimumSystemVersion</key><string>26.0</string>
+               <key>NSHighResolutionCapable</key><true/>
+           </dict>
+          --- a/manager/manage.py
+          +++ b/manager/manage.py
+          @@ -1,5 +1,5 @@
+           #!/usr/bin/env python3
+          -"""Weldcome RC3 macOS private candidate manager. Python 3.9+, macOS."""
+          +"""Weldcome macOS manager. Python 3.9+, macOS."""
+           import argparse
+           from contextlib import contextmanager
+           import fcntl
+          @@ -19,7 +19,7 @@
+           DEFAULTS = ("skin", "familiar", "toolkit")
+           SUPPORTED = (*DEFAULTS, "corridor-node")
+           UNSUPPORTED = ("corridor-inference", "models")
+          -VERSION = "1.0.1-rc3"
+          +VERSION = "1.0.2"
+           STORE = "Managed-RC3"
+           CATALOG = "catalog.json"
+           
+          @@ -193,7 +193,7 @@
+           def assets(stage, selected, server, profile):
+               catalog_path = PACKAGE / CATALOG
+               if digest(catalog_path) != "79fad3fb367a45f7d0d224d69284b179707f48679226152774bea6631f49146f":
+          -        raise ValueError("RC3 component catalog checksum mismatch")
+          +        raise ValueError("Component catalog checksum mismatch")
+               catalog = read_json(catalog_path)
+               if "familiar" in selected:
+                   environment = dict(os.environ, HOME=str(profile))
+          @@ -418,7 +418,7 @@
+                   if action == "setup":
+                       options = ["Open Weldcome", "Components", "Install supplied candidate", "Verify", "Repair",
+                                  "Rollback", "Uninstall"] if active else ["Install supplied candidate"]
+          -            action = choose("Weldcome · Apple Silicon · private RC3", options)
+          +            action = choose("Weldcome · Apple Silicon", options)
+                       if not action:
+                           return
+                       action = action[0].lower()
+          @@ -449,7 +449,7 @@
+                           rollback(root, state)
+                       return
+                   if action == "gui":
+          -            action = choose("Weldcome RC3 · settings apply on next launch. Corridor inference and models are unavailable.", 
+          +            action = choose("Weldcome · settings apply on next launch. Corridor inference and models are unavailable.", 
+                                       ["Components", "Repair", "Rollback"])
+                       if not action:
+                           return
+          --- a/qa/test_upgrade.py
+          +++ b/qa/test_upgrade.py
+          @@ -5,7 +5,9 @@
+           import sys
+           import tempfile
+           
+          -old, new = (Path(arg).resolve() for arg in sys.argv[1:])
+          +old, new = (Path(arg).resolve() for arg in sys.argv[1:3])
+          +releases = sys.argv[3:5] or ["v776", "v778"]
+          +assert len(releases) == 2
+           def manage(kit, *args):
+               return subprocess.check_output([sys.executable, "-B", kit/"manager/manage.py", "--root", root, *args], text=True)
+           def install(kit):
+          @@ -27,10 +29,10 @@
+               artist.parent.mkdir(parents=True)
+               artist.write_bytes(b"saved project")
+               install(old)
+          -    check(old, "v775")
+          +    check(old, releases[0])
+               install(new)
+          -    check(new, "v776")
+          +    check(new, releases[1])
+               manage(new, "rollback")
+          -    check(old, "v775")
+          +    check(old, releases[0])
+               manage(new, "rollback")
+          -    check(new, "v776")
+          +    check(new, releases[1])
+          --- a/source/native/src/ui/Viewer.cpp
+          +++ b/source/native/src/ui/Viewer.cpp
+          @@ -930,8 +930,16 @@
+               const float width = ImGui::GetWindowWidth();
+               const bool narrow = width < 790 * scale;
+               const bool fixedRows = !compact && nukeToolbarFitsInline(width);
+          -    const bool fullIconRow = width >= 1050 * scale;
+          +    constexpr float fullRowWidth = 1050.0f;
+          +    const bool fullIconRow = width >= fullRowWidth * scale;
+               const float tailOffset = fullIconRow ? 112.f : 0.f;
+          +    // The header has three packed clusters: channel/display controls on the
+          +    // left, comparison in the middle of the free span, and actions at the
+          +    // right edge. Stretch the two spaces between clusters, never the buttons.
+          +    const float rowWidth = nukeToolbarInlineWidth + 4.0f;
+          +    const float rightShift = fixedRows
+          +        ? std::max(0.0f, width - (rowWidth + tailOffset) * scale) : 0.0f;
+          +    const float compareShift = rightShift * 0.5f;
+               const float rowHeight = ImGui::GetFrameHeight();
+               constexpr double minDisplayGamma = 0.01;
+               const float x = 5 * scale;
+          @@ -947,17 +955,22 @@
+                   const ImU32 line = IM_COL32(25, 25, 25, 255);
+                   const float border = win.y + y + 25 * scale;
+                   chrome->AddRectFilled(ImVec2(win.x + scale, border), ImVec2(win.x + width - scale, border + scale), line);
+          -        const auto divider = [&](float offset, float from, float to) {
+          -            const float bx = win.x + offset * scale, top = win.y + y + from * scale, bottom = win.y + y + to * scale;
+          +        const auto divider = [&](float offset, float from, float to, float shift = 0.0f) {
+          +            const float bx = win.x + offset * scale + shift, top = win.y + y + from * scale, bottom = win.y + y + to * scale;
+                       chrome->AddRectFilled(ImVec2(bx, top), ImVec2(bx + scale, bottom), line);
+                       chrome->AddRectFilled(ImVec2(bx + scale, top), ImVec2(bx + 2 * scale, bottom), IM_COL32(77, 77, 77, 255));
+                   };
+          -        for (float offset : {54.f, 141.f}) divider(offset, 4, 19);
+          -        for (float offset : {193.f, 269.f, 862.f + tailOffset, 915.f + tailOffset}) divider(offset, 5, 17);
+          +        divider(54, 4, 19);
+          +        divider(141, 4, 19);
+          +        divider(193, 5, 17);
+                   divider(219, 3, 18);
+          -        divider(807 + tailOffset, 3, 19);
+          +        divider(269, 5, 17);
+          +        divider(807 + tailOffset, 3, 19, rightShift);
+          +        divider(862 + tailOffset, 5, 17, rightShift);
+          +        divider(915 + tailOffset, 5, 17, rightShift);
+                   if (vn) {
+          -            const ImVec2 a(win.x + 291 * scale, win.y + y), b(win.x + 707 * scale, win.y + y + 22 * scale);
+          +            const ImVec2 a(win.x + 291 * scale + compareShift, win.y + y);
+          +            const ImVec2 b(win.x + 707 * scale + compareShift, win.y + y + 22 * scale);
+                       chrome->AddRectFilled(a, b, IM_COL32_BLACK, scale);
+                       chrome->AddRectFilled(ImVec2(a.x + scale, a.y + scale), ImVec2(b.x - scale, b.y - scale),
+                                             IM_COL32(50, 50, 50, 255));
+          @@ -1036,7 +1049,7 @@
+                       selectLayer(LayerMode::NoColor, "rgba");
+                   ImGui::EndCombo();
+               }
+          -    ImGui::SameLine();
+          +    ImGui::SameLine(0, 2 * scale);
+               const Image* image = v.res.image ? v.res.image.get() : v.res.imageB.get();
+               const int alphaIndex = image ? viewerAlphaIndex(*image, v) : -1;
+               std::string selected;
+          @@ -1064,7 +1077,7 @@
+                   if (v.alphaSource && !selected.empty() && (!image || image->ch(selected) < 0)) select(selected);
+                   ImGui::EndCombo();
+               }
+          -    ImGui::SameLine();
+          +    ImGui::SameLine(0, 2 * scale);
+               const char* labels[] = {"RGB", "R", "G", "B", "A", "Y"};
+               if (choice("##channel", v.matte ? "Matte" : labels[std::clamp(v.channel, 0, 5)], 50, ImVec2(5, 4),
+                          HeaderChoiceStyle::Compact, choiceFont)) {
+          @@ -1087,7 +1100,7 @@
+                   ImGui::SameLine(0, 28 * scale);
+               }
+               viewerProcessCombo(app, fixedRows, choiceFont);
+          -    if (!narrow) ImGui::SameLine(310 * scale);
+          +    if (!narrow) ImGui::SameLine(310 * scale + compareShift);
+               pipeCombos(app, vn, aPipe, bPipe, v, fixedRows, choiceFont);
+           
+               const float right = win.x + width;
+          @@ -1180,7 +1193,7 @@
+                       app.viewPaused = !app.viewPaused;
+               };
+               if (fixedRows) {
+          -        ImGui::SameLine(727 * scale);
+          +        ImGui::SameLine(727 * scale + rightShift);
+                   safeGuideControl();
+                   ImGui::SameLine();
+                   frameMaskControl();
+          @@ -1241,7 +1254,7 @@
+                   }
+                   ImGui::PopID();
+               };
+          -    ImGui::SameLine(fixedRows ? (811 + tailOffset) * scale : 0, 4 * scale);
+          +    ImGui::SameLine(fixedRows ? (811 + tailOffset) * scale + rightShift : 0, 4 * scale);
+               char zoomLabel[16];
+               const float zoomUnit = nukeViewerZoomUnit(app);
+               std::snprintf(zoomLabel, sizeof zoomLabel, "%.1f%%", v.zoom / zoomUnit * 100);
+          @@ -1265,7 +1278,7 @@
+                           app.edit([reduced](Comp& comp) { comp.project.proxyMode = reduced; });
+                       ImGui::EndCombo();
+                   }
+          -        ImGui::SameLine((923 + tailOffset) * scale);
+          +        ImGui::SameLine((923 + tailOffset) * scale + rightShift);
+                   overflow("##header_overflow", -0.5f);
+               } else {
+                   ImGui::AlignTextToFramePadding();
+          @@ -1279,7 +1292,7 @@
+               // Give the wide adjustment row to its three rulers, not to the numeric
+               // fields. Offsets are measured in ImGui coordinates, already scaled for
+               // this UI, not in framebuffer pixels. The compact popup stays unchanged.
+          -    const float room = fixedRows ? std::max(0.0f, width - (nukeToolbarInlineWidth + 4) * scale) : 0.0f;
+          +    const float room = fixedRows ? std::max(0.0f, width - rowWidth * scale) : 0.0f;
+               const float exposureExtra = std::floor(room / 3);
+               const float gammaExtra = std::floor(2 * room / 3) - exposureExtra;
+               const float saturationExtra = room - exposureExtra - gammaExtra;
+          --- a/source/native/tools/package_weldcome_macos.sh
+          +++ b/source/native/tools/package_weldcome_macos.sh
+          @@ -32,8 +32,8 @@
+           import plistlib, sys
+           from pathlib import Path
+           pl = plistlib.loads(Path(sys.argv[1]).read_bytes())
+          -pl.update(CFBundleName="Weldcome", CFBundleDisplayName="Weldcome RC3", CFBundleIdentifier="dev.opusbrain.weldcome.rc3",
+          -          CFBundleVersion="101.3", CFBundleShortVersionString="1.0.1", WeldcomeRelease="v776", LSMinimumSystemVersion="26.0")
+          +pl.update(CFBundleName="Weldcome", CFBundleDisplayName="Weldcome", CFBundleIdentifier="dev.opusbrain.weldcome.rc3",
+          +          CFBundleVersion="102.0", CFBundleShortVersionString="1.0.2", WeldcomeRelease="v778", LSMinimumSystemVersion="26.0")
+           Path(sys.argv[2]).write_bytes(plistlib.dumps(pl))
+           PY
+           # Finder can attach this attribute to newly created bundles in File Provider folders.
+          --- a/source/native/tools/build_weldcome_macos.sh
+          +++ b/source/native/tools/build_weldcome_macos.sh
+          @@ -26,7 +26,7 @@
+               -DPython3_EXECUTABLE="${PYTHON_FOR_TESTS:-$(command -v python3)}"
+           cmake --build "$work/build" --parallel 2 --target welder_frame_server welder welder_ui
+           python3 "$src/tools/build_manual.py" "$work/build/Welder-Manual.html" --os mac --platform 'macOS arm64'
+          -archive="$work/Weldcome-1.0.1-rc3-macos26-arm64.zip"
+          +archive="$work/Weldcome-1.0.2-macos26-arm64-app.zip"
+           test ! -e "$archive" || { echo "Output already exists: $archive" >&2; exit 1; }
+           stage=$(mktemp -d /private/tmp/weldcome-package-XXXXXX)
+           bash "$src/tools/package_weldcome_macos.sh" "$work/build" "$stage/Weldcome.app"
+          --- /dev/null
+          +++ b/source/viewer-three-groups.patch
+          @@ -0,0 +1,112 @@
+          +--- a/src/ui/Viewer.cpp
+          ++++ b/src/ui/Viewer.cpp
+          +@@ -930,8 +930,16 @@
+          +     const float width = ImGui::GetWindowWidth();
+          +     const bool narrow = width < 790 * scale;
+          +     const bool fixedRows = !compact && nukeToolbarFitsInline(width);
+          +-    const bool fullIconRow = width >= 1050 * scale;
+          ++    constexpr float fullRowWidth = 1050.0f;
+          ++    const bool fullIconRow = width >= fullRowWidth * scale;
+          +     const float tailOffset = fullIconRow ? 112.f : 0.f;
+          ++    // The header has three packed clusters: channel/display controls on the
+          ++    // left, comparison in the middle of the free span, and actions at the
+          ++    // right edge. Stretch the two spaces between clusters, never the buttons.
+          ++    const float rowWidth = nukeToolbarInlineWidth + 4.0f;
+          ++    const float rightShift = fixedRows
+          ++        ? std::max(0.0f, width - (rowWidth + tailOffset) * scale) : 0.0f;
+          ++    const float compareShift = rightShift * 0.5f;
+          +     const float rowHeight = ImGui::GetFrameHeight();
+          +     constexpr double minDisplayGamma = 0.01;
+          +     const float x = 5 * scale;
+          +@@ -947,17 +955,22 @@
+          +         const ImU32 line = IM_COL32(25, 25, 25, 255);
+          +         const float border = win.y + y + 25 * scale;
+          +         chrome->AddRectFilled(ImVec2(win.x + scale, border), ImVec2(win.x + width - scale, border + scale), line);
+          +-        const auto divider = [&](float offset, float from, float to) {
+          +-            const float bx = win.x + offset * scale, top = win.y + y + from * scale, bottom = win.y + y + to * scale;
+          ++        const auto divider = [&](float offset, float from, float to, float shift = 0.0f) {
+          ++            const float bx = win.x + offset * scale + shift, top = win.y + y + from * scale, bottom = win.y + y + to * scale;
+          +             chrome->AddRectFilled(ImVec2(bx, top), ImVec2(bx + scale, bottom), line);
+          +             chrome->AddRectFilled(ImVec2(bx + scale, top), ImVec2(bx + 2 * scale, bottom), IM_COL32(77, 77, 77, 255));
+          +         };
+          +-        for (float offset : {54.f, 141.f}) divider(offset, 4, 19);
+          +-        for (float offset : {193.f, 269.f, 862.f + tailOffset, 915.f + tailOffset}) divider(offset, 5, 17);
+          ++        divider(54, 4, 19);
+          ++        divider(141, 4, 19);
+          ++        divider(193, 5, 17);
+          +         divider(219, 3, 18);
+          +-        divider(807 + tailOffset, 3, 19);
+          ++        divider(269, 5, 17);
+          ++        divider(807 + tailOffset, 3, 19, rightShift);
+          ++        divider(862 + tailOffset, 5, 17, rightShift);
+          ++        divider(915 + tailOffset, 5, 17, rightShift);
+          +         if (vn) {
+          +-            const ImVec2 a(win.x + 291 * scale, win.y + y), b(win.x + 707 * scale, win.y + y + 22 * scale);
+          ++            const ImVec2 a(win.x + 291 * scale + compareShift, win.y + y);
+          ++            const ImVec2 b(win.x + 707 * scale + compareShift, win.y + y + 22 * scale);
+          +             chrome->AddRectFilled(a, b, IM_COL32_BLACK, scale);
+          +             chrome->AddRectFilled(ImVec2(a.x + scale, a.y + scale), ImVec2(b.x - scale, b.y - scale),
+          +                                   IM_COL32(50, 50, 50, 255));
+          +@@ -1036,7 +1049,7 @@
+          +             selectLayer(LayerMode::NoColor, "rgba");
+          +         ImGui::EndCombo();
+          +     }
+          +-    ImGui::SameLine();
+          ++    ImGui::SameLine(0, 2 * scale);
+          +     const Image* image = v.res.image ? v.res.image.get() : v.res.imageB.get();
+          +     const int alphaIndex = image ? viewerAlphaIndex(*image, v) : -1;
+          +     std::string selected;
+          +@@ -1064,7 +1077,7 @@
+          +         if (v.alphaSource && !selected.empty() && (!image || image->ch(selected) < 0)) select(selected);
+          +         ImGui::EndCombo();
+          +     }
+          +-    ImGui::SameLine();
+          ++    ImGui::SameLine(0, 2 * scale);
+          +     const char* labels[] = {"RGB", "R", "G", "B", "A", "Y"};
+          +     if (choice("##channel", v.matte ? "Matte" : labels[std::clamp(v.channel, 0, 5)], 50, ImVec2(5, 4),
+          +                HeaderChoiceStyle::Compact, choiceFont)) {
+          +@@ -1087,7 +1100,7 @@
+          +         ImGui::SameLine(0, 28 * scale);
+          +     }
+          +     viewerProcessCombo(app, fixedRows, choiceFont);
+          +-    if (!narrow) ImGui::SameLine(310 * scale);
+          ++    if (!narrow) ImGui::SameLine(310 * scale + compareShift);
+          +     pipeCombos(app, vn, aPipe, bPipe, v, fixedRows, choiceFont);
+          + 
+          +     const float right = win.x + width;
+          +@@ -1180,7 +1193,7 @@
+          +             app.viewPaused = !app.viewPaused;
+          +     };
+          +     if (fixedRows) {
+          +-        ImGui::SameLine(727 * scale);
+          ++        ImGui::SameLine(727 * scale + rightShift);
+          +         safeGuideControl();
+          +         ImGui::SameLine();
+          +         frameMaskControl();
+          +@@ -1241,7 +1254,7 @@
+          +         }
+          +         ImGui::PopID();
+          +     };
+          +-    ImGui::SameLine(fixedRows ? (811 + tailOffset) * scale : 0, 4 * scale);
+          ++    ImGui::SameLine(fixedRows ? (811 + tailOffset) * scale + rightShift : 0, 4 * scale);
+          +     char zoomLabel[16];
+          +     const float zoomUnit = nukeViewerZoomUnit(app);
+          +     std::snprintf(zoomLabel, sizeof zoomLabel, "%.1f%%", v.zoom / zoomUnit * 100);
+          +@@ -1265,7 +1278,7 @@
+          +                 app.edit([reduced](Comp& comp) { comp.project.proxyMode = reduced; });
+          +             ImGui::EndCombo();
+          +         }
+          +-        ImGui::SameLine((923 + tailOffset) * scale);
+          ++        ImGui::SameLine((923 + tailOffset) * scale + rightShift);
+          +         overflow("##header_overflow", -0.5f);
+          +     } else {
+          +         ImGui::AlignTextToFramePadding();
+          +@@ -1279,7 +1292,7 @@
+          +     // Give the wide adjustment row to its three rulers, not to the numeric
+          +     // fields. Offsets are measured in ImGui coordinates, already scaled for
+          +     // this UI, not in framebuffer pixels. The compact popup stays unchanged.
+          +-    const float room = fixedRows ? std::max(0.0f, width - (nukeToolbarInlineWidth + 4) * scale) : 0.0f;
+          ++    const float room = fixedRows ? std::max(0.0f, width - rowWidth * scale) : 0.0f;
+          +     const float exposureExtra = std::floor(room / 3);
+          +     const float gammaExtra = std::floor(2 * room / 3) - exposureExtra;
+          +     const float saturationExtra = room - exposureExtra - gammaExtra;
+          --- /dev/null
+          +++ b/ci/README.md
+          @@ -0,0 +1,5 @@
+          +# Native GitHub runner handoff
+          +
+          +The workflow uses the GitHub-hosted arm64 `macos-26` runner, selected by label and checked at run time, with an Xcode SDK 26 or newer. It is manual, read-only and uploads artifacts to the run, not to the public release. The source archive may be tracked under `build-input/` at the selected ref, or supplied as a numeric asset ID of a release in the same repository (when the read-only workflow token can access it). In both cases provide the exact source SHA-256. Do not supply credentials in inputs.
+          +
+          +Install the workflow under `.github/workflows/` on the default branch to register it. The optional manager/CTest suites may be selected with `run_native_qa`; static Mach-O architecture, signing, re-extraction and checksum checks always run. No claim is made that the runner verifies interactive multi-monitor behavior or model inference.
+          --- /dev/null
+          +++ b/ci/weldcome-macos-native.yml
+          @@ -0,0 +1,88 @@
+          +name: Build Weldcome macOS arm64 candidate
+          +# Install as .github/workflows/weldcome-macos-native.yml. This job does not publish.
+          +on:
+          +  workflow_dispatch:
+          +    inputs:
+          +      source_asset_id:
+          +        description: Numeric release asset ID in this repository (leave empty for tracked source archive)
+          +        required: false
+          +        type: string
+          +      source_sha256:
+          +        description: Expected SHA-256 of weldcome-1.0.2-macos-arm64-corresponding-source.zip
+          +        required: true
+          +        type: string
+          +      run_native_qa:
+          +        description: Also run packaged manager tests and native CTest targets
+          +        required: false
+          +        default: false
+          +        type: boolean
+          +
+          +permissions:
+          +  contents: read
+          +
+          +concurrency:
+          +  group: weldcome-macos-native-${{ github.ref }}
+          +  cancel-in-progress: false
+          +
+          +jobs:
+          +  macos:
+          +    runs-on: macos-26
+          +    timeout-minutes: 90
+          +    steps:
+          +      - name: Checkout for optional tracked source input
+          +        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+          +        with:
+          +          persist-credentials: false
+          +
+          +      - name: Verify native toolchain
+          +        shell: bash
+          +        run: |
+          +          set -euo pipefail
+          +          test "$(uname -sm)" = "Darwin arm64"
+          +          xcodebuild -version
+          +          test "$(xcrun --sdk macosx --show-sdk-version | cut -d. -f1)" -ge 26
+          +          for p in cmake ninja nasm python3; do command -v "$p"; done
+          +
+          +      - name: Verify and unpack source
+          +        shell: bash
+          +        env:
+          +          ASSET_ID: ${{ inputs.source_asset_id }}
+          +          EXPECTED_SHA: ${{ inputs.source_sha256 }}
+          +          GH_TOKEN: ${{ github.token }}
+          +        run: |
+          +          set -euo pipefail
+          +          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{64}$ ]]
+          +          area=$(mktemp -d /private/tmp/weldcome-102-ci.XXXXXXXX)
+          +          archive="$area/weldcome-1.0.2-macos-arm64-corresponding-source.zip"
+          +          if [[ -n "$ASSET_ID" ]]; then
+          +            [[ "$ASSET_ID" =~ ^[0-9]+$ ]]
+          +            curl -fsSL --retry 2 -H "Authorization: Bearer $GH_TOKEN" \
+          +              -H 'Accept: application/octet-stream' -H 'X-GitHub-Api-Version: 2022-11-28' \
+          +              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/releases/assets/$ASSET_ID" -o "$archive"
+          +          else
+          +            cp "build-input/$(basename "$archive")" "$archive"
+          +          fi
+          +          printf '%s  %s\n' "$EXPECTED_SHA" "$archive" | shasum -a 256 -c -
+          +          ditto -x -k --norsrc --noextattr "$archive" "$area"
+          +          mkdir "$area/out"
+          +          echo "WELDCOME_CI_DIR=$area" >> "$GITHUB_ENV"
+          +
+          +      - name: Compile, sign ad hoc and verify Mac installer
+          +        shell: bash
+          +        env:
+          +          FULL_QA: ${{ inputs.run_native_qa }}
+          +        run: |
+          +          set -euo pipefail
+          +          if [[ "$FULL_QA" == true ]]; then export WELDCOME_RUN_MAC_QA=1; fi
+          +          bash "$WELDCOME_CI_DIR/Weldcome-1.0.2-Mac-arm64-source/build-macos-package.sh" \
+          +            "$WELDCOME_CI_DIR/build" "$WELDCOME_CI_DIR/out"
+          +
+          +      - name: Attach tested package to this run only
+          +        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+          +        with:
+          +          name: weldcome-1.0.2-macos-arm64-candidate
+          +          if-no-files-found: error
+          +          retention-days: 7
+          +          path: |
+          +            ${{ env.WELDCOME_CI_DIR }}/out/Weldcome-1.0.2-macOS-Apple-Silicon.zip
+          +            ${{ env.WELDCOME_CI_DIR }}/out/SHA256SUMS-macos
+          WELDCOME_SOURCE_PATCH
+          patch -F 0 -p1 < "$WELDCOME_CI_DIR/changes.patch"
+          chmod +x build-macos-package.sh
+          printf '%s  %s\n' '6d66476b813d8c413f094e8d21784f2d769218ba9fadfd93c58e9c265a7e53dc' source/native/src/ui/Viewer.cpp | shasum -a 256 -c -
+          python3 - <<'PYTHON'
+          import hashlib
+          from pathlib import Path
+          def write(root, manifest):
+              manifest.write_text("".join(
+                  f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(root).as_posix()}\n"
+                  for p in sorted(root.rglob("*")) if p.is_file() and p != manifest))
+          p = Path(".")
+          n = p / "source/native"
+          write(n, n / "SOURCE-SHA256SUMS")
+          write(p, p / "SHA256SUMS")
+          PYTHON
+
+      - name: Compile real arm64 app and manager, seal and verify archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$WELDCOME_CI_DIR"
+          mkdir out
+          d=Weldcome-1.0.2-Mac-arm64-source
+          bash "$d/build-macos-package.sh" "$WELDCOME_CI_DIR/build" "$WELDCOME_CI_DIR/out"
+          ditto -c -k --norsrc --noextattr --keepParent "$d" out/weldcome-1.0.2-macos-arm64-corresponding-source.zip
+          python3 -B "$d/qa/verify_return.py" out/weldcome-1.0.2-macos-arm64-corresponding-source.zip
+          cd out
+          shasum -a 256 Weldcome-1.0.2-macOS-Apple-Silicon.zip weldcome-1.0.2-macos-arm64-corresponding-source.zip > SHA256SUMS-macos
+
+      - name: Store binaries and corresponding source in the run only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: weldcome-1.0.2-macos-arm64-candidate
+          if-no-files-found: error
+          retention-days: 7
+          path: |
+            ${{ env.WELDCOME_CI_DIR }}/out/Weldcome-1.0.2-macOS-Apple-Silicon.zip
+            ${{ env.WELDCOME_CI_DIR }}/out/weldcome-1.0.2-macos-arm64-corresponding-source.zip
+            ${{ env.WELDCOME_CI_DIR }}/out/SHA256SUMS-macos
