@@ -19,14 +19,14 @@ jobs:
             printf '%s  %s\n' '604ca02cb40ebec2ec4278f04e4ac6e0e057d39a884e0e914953251775682a4a' "$script" | shasum -a 256 -c -
             prepared="$(mktemp)"
             trap 'rm -f -- "$prepared"' EXIT
-            python3 -B - "$script" >"$prepared" <<'PREPARE'
+            python3 -B - "$script" >"$prepared" \<<'PREPARE'
             from pathlib import Path
             import sys
             p=Path(sys.argv[1])
             s=p.read_text()
             needle='tar -xzf "$area/sidecar.tar.gz" -C sidecar\n'
             assert s.count(needle)==1
-            addition=r'''python3 -B - <<'POLICY'
+            addition=r'''python3 -B - \<<'POLICY'
             from pathlib import Path
             def replace(path, changes):
                 p=Path(path);s=p.read_text()
