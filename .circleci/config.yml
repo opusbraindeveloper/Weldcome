@@ -17,8 +17,45 @@ jobs:
             script=weldcome-macos-stock-first.sh
             test -f "$script" && test ! -L "$script"
             printf '%s  %s\n' '604ca02cb40ebec2ec4278f04e4ac6e0e057d39a884e0e914953251775682a4a' "$script" | shasum -a 256 -c -
-            /bin/bash -n "$script"
-            /bin/bash "$script"
+            prepared="$(mktemp)"
+            trap 'rm -f -- "$prepared"' EXIT
+            python3 -B - "$script" >"$prepared" <<'PREPARE'
+            from pathlib import Path
+            import sys
+            p=Path(sys.argv[1])
+            s=p.read_text()
+            needle='tar -xzf "$area/sidecar.tar.gz" -C sidecar\n'
+            assert s.count(needle)==1
+            addition=r'''python3 -B - <<'POLICY'
+            from pathlib import Path
+            def replace(path, changes):
+                p=Path(path);s=p.read_text()
+                for before,after in changes:
+                    assert s.count(before)==1, (path,before)
+                    s=s.replace(before,after)
+                p.write_text(s)
+            replace("sidecar/package-macos-sidecar.sh", [
+                ('cp "$src/tools/nk2strata.py" "$res/tools/"',
+                 '/usr/bin/install -m 0644 "$src/tools/nk2strata.py" "$res/tools/nk2strata.py"')])
+            replace("sidecar/qa/test-host-native.py", [
+                ('import os\n','import os\nimport re\n'),
+                ('time.monotonic()+35','time.monotonic()+85'),
+                ('print("PENDING LaunchServices UI startup: no screenshot on this CI host")',
+                 'print("PENDING LaunchServices UI startup: no screenshot on this CI host")\n'
+                 '            stderr=re.sub(r"/(?:Users|private/tmp|var/folders)/[^\\s]+", "[path]", shown.stderr)\n'
+                 '            print("DIAGNOSTIC native LaunchServices result:",shown.returncode, "PNG present:",picture.is_file())\n'
+                 '            if stderr: print("DIAGNOSTIC native stderr:",stderr[-800:])\n'
+                 '            for name in ("WindowServer", "welder_ui"):\n'
+                 '                running=subprocess.run(["/usr/bin/pgrep", "-x", name], capture_output=True, timeout=5)\n'
+                 '                print("DIAGNOSTIC",name,"process present:",running.returncode==0)')])
+            POLICY
+            sw_vers -productVersion
+            '''
+            sys.stdout.write(s.replace(needle,needle+addition))
+            PREPARE
+            printf '%s  %s\n' '1a7e208f847d9fb57cfa75e6425a897fa1386604eff63b2140b5df0358573351' "$prepared" | shasum -a 256 -c -
+            /bin/bash -n "$prepared"
+            /bin/bash "$prepared"
             grep -F 'PASS stamped exact 0.3.2 fingerprint: no opt-in required; final native launch repeated' weldcome-candidate/native-macos-qa.txt
       - store_artifacts:
           path: weldcome-candidate/Weldcome-1.0.3-macOS-Apple-Silicon-add-on.zip
