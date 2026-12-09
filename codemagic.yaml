@@ -15,7 +15,7 @@ workflows:
           test "${CM_BRANCH:-}" = "qa/weldcome-macos-1.0.2"
           path="weldcome-macos-stock-first.sh"
           test -f "$path" && test ! -L "$path"
-          printf '%s  %s\n' '48e1993cba5b30207aeefa35cdf84561ff2da301e1b06c44091a9bb158a1f6d5' "$path" | shasum -a 256 -c -
+          printf '%s  %s\n' '604ca02cb40ebec2ec4278f04e4ac6e0e057d39a884e0e914953251775682a4a' "$path" | shasum -a 256 -c -
           /bin/bash -n "$path"
           exec /bin/bash "$path"
     artifacts:
