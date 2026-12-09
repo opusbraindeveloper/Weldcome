@@ -1,5 +1,18 @@
 version: 2.1
+parameters:
+  diagnose_gui:
+    type: boolean
+    default: true
 jobs:
+  macos-gui-controls:
+    macos:
+      xcode: "27.3"
+    resource_class: m4pro.medium
+    steps:
+      - checkout
+      - run:
+          name: Compare stock and candidate on the same macOS GUI session
+          command: python3 -B .circleci/mac-launch-diagnostic.py
   macos-release-qa:
     macos:
       xcode: "27.3"
@@ -66,7 +79,18 @@ jobs:
       - store_artifacts:
           path: weldcome-candidate/native-macos-qa.txt
 workflows:
+  weldcome-gui-controls:
+    when: << pipeline.parameters.diagnose_gui >>
+    jobs:
+      - macos-gui-controls:
+          filters:
+            branches:
+              only: qa/weldcome-macos-1.0.2
+            tags:
+              ignore: /.*/
   weldcome-apple-silicon:
+    when:
+      not: << pipeline.parameters.diagnose_gui >>
     jobs:
       - macos-release-qa:
           filters:
