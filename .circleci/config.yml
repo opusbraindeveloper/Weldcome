@@ -1,0 +1,39 @@
+version: 2.1
+jobs:
+  macos-release-qa:
+    macos:
+      xcode: "27.3"
+    resource_class: m4pro.medium
+    steps:
+      - checkout
+      - run:
+          name: Verify the reviewed source and run Apple Silicon QA
+          no_output_timeout: 20m
+          command: |
+            set -euo pipefail
+            test "${CIRCLE_BRANCH:-}" = "qa/weldcome-macos-1.0.2"
+            test "$(uname -m)" = "arm64"
+            export CM_BRANCH="$CIRCLE_BRANCH"
+            script=weldcome-macos-stock-first.sh
+            test -f "$script" && test ! -L "$script"
+            printf '%s  %s\n' '604ca02cb40ebec2ec4278f04e4ac6e0e057d39a884e0e914953251775682a4a' "$script" | shasum -a 256 -c -
+            /bin/bash -n "$script"
+            /bin/bash "$script"
+            grep -F 'PASS stamped exact 0.3.2 fingerprint: no opt-in required; final native launch repeated' weldcome-candidate/native-macos-qa.txt
+      - store_artifacts:
+          path: weldcome-candidate/Weldcome-1.0.3-macOS-Apple-Silicon-add-on.zip
+      - store_artifacts:
+          path: weldcome-candidate/weldcome-1.0.3-macos-arm64-corresponding-source.zip
+      - store_artifacts:
+          path: weldcome-candidate/SHA256SUMS-macos
+      - store_artifacts:
+          path: weldcome-candidate/native-macos-qa.txt
+workflows:
+  weldcome-apple-silicon:
+    jobs:
+      - macos-release-qa:
+          filters:
+            branches:
+              only: qa/weldcome-macos-1.0.2
+            tags:
+              ignore: /.*/
