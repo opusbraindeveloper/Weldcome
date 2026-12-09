@@ -1,8 +1,9 @@
-Weldcome Manager 1.0.1 · Linux x86-64
+Weldcome Manager 1.0.2 · Linux x86-64
 OPUS BRAIN DEV
 
 完整解压 ZIP 文件并运行 install.sh。选择 Welder 文件夹，检查检测到的组件，然后确认操作。
 建议使用适用于 Linux x86-64 的 Welder 0.2.9 官方版。 需要图形会话、Python 3、PyGObject 和 GTK 3。
+测试覆盖从 Welder 0.1.2 到 0.3.2 的 20 个指定官方 Linux x86-64 软件包，完整清单见兼容性指南。 https://github.com/opusbraindeveloper/Weldcome/blob/main/COMPATIBILITY.md
 
 组件
   Partial Survival Toolkit
@@ -30,13 +31,16 @@ OPUS BRAIN DEV
 
 Familiar 自带浮动面板，默认关闭。启用路径：Weldcome → Floating Panels。
 
-Familiar · 1.0.1
+Familiar · 1.0.2
 方向键调整光标处的数位，滚轮功能保留。新增的滤镜节点延伸图像边缘，不替换显式黑色。Viewer 工具栏利用更多空间；在 Read 中单击可进入文件夹。
+Viewer：通道和显示控件靠左，A/B 对比在可用空间内居中，操作按钮靠右。调整宽度时只改变三个紧凑分组之间的间距。
+模块化窗格: 在标签栏任意位置（包括空白处）单击右键。拖动标签名称可移动单个标签，拖动窗格手柄可移动整个窗格。拖到中央可合并标签，拖到边缘可拆分目标窗格。可在 Workspace 菜单中保存启动布局。 https://github.com/opusbraindeveloper/Weldcome/blob/main/WORKSPACE-PANES.md
+Familiar 运行 Weldcome 的程序。Original 启动原版 Welder，不加载 Weldcome 管理的工具。Studio 是 Weldcome 的另一套界面。
 
 受支持的滤镜在 .nk 交换时保留边缘设置，不保证完整的往返兼容性。
 
 各平台版本
-Windows x64: CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证.
-macOS: Apple Silicon · macOS 26+。已有原生测试报告。仅临时签名，未经公证。此软件包不支持 Intel、GPU 或模型。 Python 3.9+ · Apple Command Line Tools.
+Windows x64: 独立的 x64 CPU 预览版。Wine 测试结果以对应软件包为准，原生 Windows 验证单独进行。
+macOS: 适用于 Apple Silicon、macOS 26+ 的独立应用。采用临时签名，未经公证。原生测试以对应软件包的说明为准。 Python 3.9+ · Apple Command Line Tools.
 请在同一发布页选择平台。功能和验证范围因平台而异。
-https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1
+https://github.com/opusbraindeveloper/Weldcome/releases/latest

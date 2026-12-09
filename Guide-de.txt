@@ -1,8 +1,9 @@
-Weldcome Manager 1.0.1 · Linux x86-64
+Weldcome Manager 1.0.2 · Linux x86-64
 OPUS BRAIN DEV
 
 Entpacken Sie das vollständige ZIP und starten Sie install.sh. Wählen Sie den Welder-Ordner, prüfen Sie die erkannten Komponenten und bestätigen Sie.
 Empfohlen: die offizielle Version Welder 0.2.9 für Linux x86-64. Eine grafische Sitzung, Python 3, PyGObject und GTK 3 sind erforderlich.
+20 exakt geprüfte offizielle Linux-x86-64-Pakete von Welder 0.1.2 bis 0.3.2. Die vollständige Liste steht im Kompatibilitätsleitfaden. https://github.com/opusbraindeveloper/Weldcome/blob/main/COMPATIBILITY.md
 
 Komponenten
   Partial Survival Toolkit
@@ -30,13 +31,16 @@ Zur vorherigen Version wechseln · Aktive und vorherige Version tauschen.
 
 Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Aktivierung: Weldcome → Floating Panels.
 
-Familiar · 1.0.1
+Familiar · 1.0.2
 Pfeiltasten ändern die Stelle am Cursor; das Mausrad bleibt aktiv. Neue Filter setzen Bildränder fort, ohne explizites Schwarz zu ersetzen. Die Viewer-Leiste nutzt mehr Platz; Read öffnet Ordner mit einem Klick.
+Viewer: Kanäle und Anzeige links, A/B im freien Bereich mittig, Aktionen rechts. Nur die Abstände zwischen den drei kompakten Gruppen passen sich an.
+Modulare Bereiche: Ein Rechtsklick funktioniert überall auf der Tableiste, auch im leeren Bereich. Ziehe einen benannten Tab oder den ganzen Bereich am Griff. Lege ihn mittig ab, um ihn anzudocken, oder am Rand, um das Ziel zu teilen. Das Startlayout lässt sich unter Workspace speichern. https://github.com/opusbraindeveloper/Weldcome/blob/main/WORKSPACE-PANES.md
+Familiar startet die Weldcome-Binärdateien. Original startet Welder ohne von Weldcome verwaltete Werkzeuge. Studio ist eine weitere Weldcome-Oberfläche.
 
 Unterstützte Filter behalten ihre Kanteneinstellung in .nk bei. Eine vollständige Hin- und Rückkonvertierung wird nicht zugesichert.
 
 Plattformvarianten
-Windows x64: CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus.
-macOS: Apple Silicon · macOS 26+. Native Tests gemeldet. Ad-hoc-signiert, nicht notarisiert. Kein Intel-, GPU- oder Modellsupport in diesem Paket. Python 3.9+ · Apple Command Line Tools.
+Windows x64: Eigenständige x64-CPU-Vorschau. Wine-Tests stehen beim Paket; natives Windows wird separat geprüft.
+macOS: Eigenständige App für Apple Silicon ab macOS 26. Ad-hoc-signiert, nicht notarisiert. Native Tests stehen beim jeweiligen Paket. Python 3.9+ · Apple Command Line Tools.
 Wähle die Plattform aus derselben Veröffentlichung. Funktionsumfang und Tests unterscheiden sich.
-https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1
+https://github.com/opusbraindeveloper/Weldcome/releases/latest

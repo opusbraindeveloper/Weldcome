@@ -1,8 +1,9 @@
-Weldcome Manager 1.0.1 · Linux x86-64
+Weldcome Manager 1.0.2 · Linux x86-64
 OPUS BRAIN DEV
 
 ZIP 전체를 압축 해제한 뒤 install.sh를 실행하세요. Welder 폴더를 선택하고 감지된 구성 요소를 검토한 뒤 확인하세요.
 Linux x86-64용 Welder 0.2.9 공식 버전을 권장합니다. 그래픽 세션, Python 3, PyGObject 및 GTK 3이 필요합니다.
+Welder 0.1.2부터 0.3.2까지 공식 Linux x86-64 패키지 20개를 검증했습니다. 정확한 목록은 호환성 안내에 있습니다. https://github.com/opusbraindeveloper/Weldcome/blob/main/COMPATIBILITY.md
 
 구성 요소
   Partial Survival Toolkit
@@ -30,13 +31,16 @@ Linux x86-64용 Welder 0.2.9 공식 버전을 권장합니다. 그래픽 세션,
 
 Familiar에는 플로팅 패널이 포함되며 기본값은 꺼짐입니다. Weldcome → Floating Panels에서 켤 수 있습니다.
 
-Familiar · 1.0.1
+Familiar · 1.0.2
 화살표 키로 커서 위치의 자릿값을 조정하고 마우스 휠은 그대로 사용합니다. 새 필터는 지정한 검은 영역을 유지하면서 이미지 가장자리를 확장합니다. Viewer 도구 모음은 공간을 더 활용하며 Read에서 한 번 클릭해 폴더를 열 수 있습니다.
+Viewer는 채널과 표시를 왼쪽, A/B 비교를 빈 공간의 가운데, 작업 버튼을 오른쪽에 둡니다. 창 너비에 따라 세 그룹 사이의 간격만 바뀝니다.
+모듈식 패널: 탭 표시줄의 빈 곳을 포함해 어디서든 마우스 오른쪽 버튼을 클릭하세요. 탭 이름을 끌면 해당 탭만, 손잡이를 끌면 패널 전체가 이동합니다. 가운데에 놓으면 탭이 합쳐지고 가장자리에 놓으면 대상 패널이 나뉩니다. Workspace 메뉴에서 시작 레이아웃을 저장할 수 있습니다. https://github.com/opusbraindeveloper/Weldcome/blob/main/WORKSPACE-PANES.md
+Familiar는 Weldcome 실행 파일을 사용합니다. Original은 Weldcome에서 관리하는 도구 없이 기본 Welder를 엽니다. Studio는 Weldcome의 다른 인터페이스입니다.
 
 지원되는 필터는 .nk 교환 시 경계 설정을 보존합니다. 전체 왕복 호환성을 보장하지는 않습니다.
 
 플랫폼별 빌드
-Windows x64: CPU 프리뷰는 Wine 테스트 완료, 실제 Windows 환경 검증 대기 중.
-macOS: Apple Silicon · macOS 26+. 네이티브 테스트 보고됨. 임시 서명만 적용되었으며 공증되지 않았습니다. Intel, GPU, 모델은 지원하지 않습니다. Python 3.9+ · Apple Command Line Tools.
+Windows x64: 독립형 x64 CPU 프리뷰입니다. Wine 결과는 해당 패키지 설명을 확인하세요. 실제 Windows 검증은 별도로 진행합니다.
+macOS: Apple Silicon, macOS 26 이상용 독립 앱입니다. 임시 서명만 적용되었으며 공증되지 않았습니다. 네이티브 테스트 범위는 해당 패키지 설명을 확인하세요. Python 3.9+ · Apple Command Line Tools.
 같은 릴리스에서 자신의 플랫폼을 선택하세요. 지원 기능과 검증 범위는 다릅니다.
-https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1
+https://github.com/opusbraindeveloper/Weldcome/releases/latest

@@ -1,8 +1,8 @@
 # Weldcome for Windows x64 · CPU preview
 
-[Download from Weldcome 1.0.1](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1)
+[Find Windows assets in the releases](https://github.com/opusbraindeveloper/Weldcome/releases)
 
-This x64 Setup installs its own Weldcome copy. It does not patch stock Welder. Windows 10/11 x64 is the target. Installation and CPU smoke tests were exercised in Wine; native Windows validation is pending.
+This x64 Setup installs its own Weldcome copy. It does not patch stock Welder. Windows 10/11 x64 is the target. The Linux host compatibility list does not apply. Check the release notes for exact Wine results; native Windows validation is separate.
 
 ## Install
 
@@ -16,10 +16,11 @@ The preview is not Authenticode-signed. Leave Windows protections enabled. If yo
 
 | Area | Windows preview scope |
 | --- | --- |
-| Familiar workspace | Numeric fields support caret editing with Up and Down; the wheel is unchanged. Read folders open on one click. The Viewer toolbar adapts to width. Saved filter-edge settings are preserved for supported nodes. |
+| Familiar workspace | Numeric fields support caret editing with Up and Down; the wheel is unchanged. Read folders open on one click. For builds with the grouped toolbar, the Viewer keeps channel/display controls, A/B comparison and right-side actions in separate compact groups. Saved filter-edge settings are preserved for supported nodes. |
+| Modular workspace panes | See the [Familiar workspace guide](WORKSPACE-PANES.md) for builds that include the new pane controls. Native Windows docking, cross-display movement and layout restoration are not verified. |
 | Floating Panels | Included and off by default. Enable from **Weldcome → Floating Panels**. Native Windows positioning, DPI and multiple monitors remain to be tested. |
 | Optional tools | 43 Familiar node shortcuts and 82 Partial Survival Toolkit gizmos in the shared catalog. This does not claim each tool has been fully validated on Windows. |
-| Media | CPU OpenEXR, H.264 and HEVC reading, and ProRes writing and reopening were exercised in Wine. H.264/HEVC export is not validated. |
+| Media | The 1.0.1 Preview 2 exercised CPU OpenEXR, H.264/HEVC read and ProRes write and reopen in Wine. Check the exact release for retest coverage; H.264/HEVC export is not validated. |
 | Not included | Vulkan compute, external OCIO configurations, OpenVDB, Alembic, Corridor Key and its models, RIFE, embedded Python render callbacks and the Linux in-app manager. Windows component maintenance uses Setup. |
 
 ## Validation and feedback

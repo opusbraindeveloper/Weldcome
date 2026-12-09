@@ -4,12 +4,20 @@
 
 [English](#en) · [Español](#es) · [Français](#fr) · [Deutsch](#de) · [Italiano](#it) · [Português](#pt) · [Русский](#ru) · [简体中文](#zh) · [日本語](#ja) · [한국어](#ko)
 
-[**Weldcome 1.0.1 · downloads**](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) · [Interactive portal (download the HTML)](Weldcome-Portal.html) · [Verification and licenses](SOURCE-AND-VERIFICATION.md) · [Mac setup](MACOS.md) · [Windows preview](WINDOWS-PREVIEW.md)
+[**Weldcome · downloads**](https://github.com/opusbraindeveloper/Weldcome/releases/latest) · [Compatibility](COMPATIBILITY.md) · [Interactive portal (download the HTML)](Weldcome-Portal.html) · [Verification and licenses](SOURCE-AND-VERIFICATION.md) · [Mac setup](MACOS.md) · [Windows preview](WINDOWS-PREVIEW.md)
 
 The status tables report evidence and limits, not blanket feature parity. The Linux catalog is the reference; platform builds can omit capabilities.
 
 <a name="en"></a>
 ## English · Project overview
+
+**1.0.2 · [Compatibility](COMPATIBILITY.md).** 20 exact official Linux x86-64 packages, from Welder 0.1.2 through 0.3.2. The complete list is in the compatibility guide.
+
+**[Modular panes](WORKSPACE-PANES.md).** Right-click anywhere on the tab strip. Drag one named tab or the whole pane by its handle. Drop in the center to attach it, or at an edge to split the target. Save a startup layout from Workspace.
+
+Familiar runs Weldcome’s binaries. Original runs stock Welder without managed Weldcome tools. Studio is another Weldcome interface.
+
+Viewer: left channel/display controls, A/B centered in the available space, actions on the right. Only the gaps between the three compact groups change with width.
 
 **Linux 1.0.1.** Floating Panels is included with Familiar and off by default. The installer also bundles Linux dependencies, improves error reporting and provides a Corridor Key model-only retry.
 
@@ -46,9 +54,9 @@ Familiar / Studio / Original · installation, repair, rollback, return and remov
 
 | Platform | Status |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Verified |
-| macOS | Apple Silicon · macOS 26+. Native testing reported. Ad hoc signed, not notarized. No Intel, GPU or model workflow support in this package. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [CPU preview; tested in Wine, not yet on native Windows](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Compatibility: 20](COMPATIBILITY.md) |
+| macOS | Standalone for Apple Silicon, macOS 26+. Ad hoc signed, not notarized. See the exact asset for native test status. [macOS](MACOS.md). |
+| Windows x64 | Standalone x64 CPU preview. See the asset for Wine results; native Windows validation is separate. [Windows](WINDOWS-PREVIEW.md). |
 
 Local integration and model reuse verified; full fresh download and GPU inference are outside the installer acceptance tests.
 
@@ -72,6 +80,14 @@ A native identifier or a successful import is not proof of parity. This list tra
 
 <a name="es"></a>
 ## Español · El proyecto
+
+**1.0.2 · [Compatibilidad](COMPATIBILITY.md).** 20 paquetes oficiales exactos de Linux x86-64, desde Welder 0.1.2 hasta 0.3.2. La guía recoge la lista completa.
+
+**[Paneles modulares](WORKSPACE-PANES.md).** Haz clic derecho en toda la barra de pestañas, incluso en los huecos. Arrastra una pestaña por su nombre o el panel entero por su tirador. Suelta en el centro para acoplar o en un borde para dividir. Guarda el diseño de inicio desde Workspace.
+
+Familiar ejecuta los binarios de Weldcome. Original abre Welder sin las herramientas gestionadas por Weldcome. Studio es otra interfaz de Weldcome.
+
+Viewer: canales y visualización a la izquierda, A/B centrado en el hueco y acciones a la derecha. Solo cambia el espacio entre los tres grupos compactos.
 
 **Linux 1.0.1.** Familiar incluye Floating Panels, desactivado por defecto. El instalador también incluye las bibliotecas de Linux, muestra errores detallados y permite reintentar solo los modelos de Corridor Key.
 
@@ -108,9 +124,9 @@ Familiar / Studio / Original · instalación, reparación, rollback, retorno y d
 
 | Plataforma | Estado |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Verificado |
-| macOS | Apple Silicon · macOS 26+. Pruebas nativas notificadas. Firma ad hoc, sin notarización. Este paquete no admite Intel, GPU ni modelos. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [Prueba para CPU; comprobada en Wine, falta Windows nativo](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Compatibilidad: 20](COMPATIBILITY.md) |
+| macOS | Aplicación independiente para Apple Silicon, macOS 26+. Firma ad hoc, sin notarización. Consulta las pruebas nativas del paquete exacto. [macOS](MACOS.md). |
+| Windows x64 | Versión preliminar independiente para CPU x64. Consulta las pruebas en Wine de cada paquete; la validación en Windows nativo es aparte. [Windows](WINDOWS-PREVIEW.md). |
 
 Integración local y reutilización del modelo verificadas. No se validaron la descarga completa desde cero ni la inferencia GPU en la aceptación del instalador.
 
@@ -134,6 +150,14 @@ Un identificador nativo o una importación correcta no demuestran paridad. Aquí
 
 <a name="fr"></a>
 ## Français · Le projet
+
+**1.0.2 · [Compatibilité](COMPATIBILITY.md).** 20 paquets Linux x86-64 officiels testés, de Welder 0.1.2 à 0.3.2. Le guide de compatibilité contient la liste exacte.
+
+**[Volets modulaires](WORKSPACE-PANES.md).** Faites un clic droit sur la barre des onglets, même dans une zone vide. Faites glisser un onglet par son nom ou le volet entier par sa poignée. Déposez au centre pour regrouper les onglets, ou sur un bord pour scinder le volet cible. Enregistrez la disposition de démarrage depuis Workspace.
+
+Familiar exécute les binaires Weldcome. Original ouvre Welder sans les outils gérés par Weldcome. Studio est une autre interface Weldcome.
+
+Viewer : canaux et affichage à gauche, comparaison A/B centrée dans l’espace disponible, actions à droite. Seul l’espace entre les trois groupes compacts s’adapte.
 
 **Linux 1.0.1.** Familiar inclut les panneaux flottants, désactivés par défaut. L’installateur fournit aussi les bibliothèques Linux, des erreurs détaillées et une relance des seuls modèles Corridor Key.
 
@@ -170,9 +194,9 @@ Familiar / Studio / Original · installation, réparation, retour arrière, rét
 
 | Plateforme | État |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Vérifié |
-| macOS | Apple Silicon · macOS 26+. Tests natifs signalés. Signature ad hoc, sans notarisation. Intel, GPU et modèles non pris en charge dans ce paquet. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [Préversion CPU testée sous Wine ; validation Windows native en attente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Compatibilité: 20](COMPATIBILITY.md) |
+| macOS | Application autonome pour Apple Silicon, macOS 26+. Signature ad hoc, sans notarisation. Consultez les tests natifs du paquet exact. [macOS](MACOS.md). |
+| Windows x64 | Préversion CPU x64 autonome. Consultez les résultats Wine du paquet ; les tests sous Windows natif sont distincts. [Windows](WINDOWS-PREVIEW.md). |
 
 Intégration locale et réemploi du modèle vérifiés. Le téléchargement complet et l’inférence GPU ne font pas partie de la validation de l’installateur.
 
@@ -196,6 +220,14 @@ Un identifiant natif ou un import réussi ne garantit pas la parité. La liste p
 
 <a name="de"></a>
 ## Deutsch · Projektübersicht
+
+**1.0.2 · [Kompatibilität](COMPATIBILITY.md).** 20 exakt geprüfte offizielle Linux-x86-64-Pakete von Welder 0.1.2 bis 0.3.2. Die vollständige Liste steht im Kompatibilitätsleitfaden.
+
+**[Modulare Bereiche](WORKSPACE-PANES.md).** Ein Rechtsklick funktioniert überall auf der Tableiste, auch im leeren Bereich. Ziehe einen benannten Tab oder den ganzen Bereich am Griff. Lege ihn mittig ab, um ihn anzudocken, oder am Rand, um das Ziel zu teilen. Das Startlayout lässt sich unter Workspace speichern.
+
+Familiar startet die Weldcome-Binärdateien. Original startet Welder ohne von Weldcome verwaltete Werkzeuge. Studio ist eine weitere Weldcome-Oberfläche.
+
+Viewer: Kanäle und Anzeige links, A/B im freien Bereich mittig, Aktionen rechts. Nur die Abstände zwischen den drei kompakten Gruppen passen sich an.
 
 **Linux 1.0.1.** Familiar enthält schwebende Bedienfelder, standardmäßig deaktiviert. Der Installer bringt Linux-Bibliotheken, detaillierte Fehler und einen separaten Modell-Download für Corridor Key.
 
@@ -232,9 +264,9 @@ Familiar / Studio / Original · Installation, Reparatur, Rollback, Rückkehr und
 
 | Plattform | Status |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Geprüft |
-| macOS | Apple Silicon · macOS 26+. Native Tests gemeldet. Ad-hoc-signiert, nicht notarisiert. Kein Intel-, GPU- oder Modellsupport in diesem Paket. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [CPU-Vorschau unter Wine getestet; native Windows-Tests stehen aus](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Kompatibilität: 20](COMPATIBILITY.md) |
+| macOS | Eigenständige App für Apple Silicon ab macOS 26. Ad-hoc-signiert, nicht notarisiert. Native Tests stehen beim jeweiligen Paket. [macOS](MACOS.md). |
+| Windows x64 | Eigenständige x64-CPU-Vorschau. Wine-Tests stehen beim Paket; natives Windows wird separat geprüft. [Windows](WINDOWS-PREVIEW.md). |
 
 Lokale Integration und Wiederverwendung des Modells geprüft. Vollständiger Download und GPU-Inferenz waren nicht Teil der Installer-Abnahme.
 
@@ -253,12 +285,20 @@ Ein nativer Name oder erfolgreicher Import beweist keine Funktionsgleichheit. Er
 
 ### Mitwirken
 
-Das Repository ist während der Tests privat. Codebeiträge sind unter den geltenden Lizenzen willkommen.
+Das Repository ist öffentlich. Codebeiträge sind unter den geltenden Lizenzen willkommen.
 
 [Problem melden](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="it"></a>
 ## Italiano · Il progetto
+
+**1.0.2 · [Compatibilità](COMPATIBILITY.md).** 20 pacchetti ufficiali Linux x86-64 verificati, da Welder 0.1.2 a 0.3.2. La guida di compatibilità contiene l’elenco esatto.
+
+**[Pannelli modulari](WORKSPACE-PANES.md).** Fai clic destro in qualsiasi punto della barra delle schede, anche in uno spazio vuoto. Trascina una scheda per nome o l’intero pannello dalla maniglia. Rilascia al centro per raggruppare le schede, o sul bordo per dividere il pannello di destinazione. Salva il layout di avvio in Workspace.
+
+Familiar esegue i binari di Weldcome. Original apre Welder senza gli strumenti gestiti da Weldcome. Studio è un’altra interfaccia di Weldcome.
+
+Viewer: canali e visualizzazione a sinistra, confronto A/B al centro dello spazio disponibile e azioni a destra. Cambiano solo gli spazi fra i tre gruppi compatti.
 
 **Linux 1.0.1.** Familiar include pannelli flottanti, disattivati per impostazione predefinita. L’installatore include anche le librerie Linux, errori dettagliati e il nuovo tentativo per i soli modelli Corridor Key.
 
@@ -295,9 +335,9 @@ Familiar / Studio / Original · installazione, riparazione, rollback, ripristino
 
 | Piattaforma | Stato |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Verificato |
-| macOS | Apple Silicon · macOS 26+. Test nativi segnalati. Firma ad hoc, senza notarizzazione. Il pacchetto non supporta Intel, GPU o modelli. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [Anteprima CPU testata con Wine; verifica su Windows nativo in sospeso](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Compatibilità: 20](COMPATIBILITY.md) |
+| macOS | Applicazione autonoma per Apple Silicon, macOS 26+. Firma ad hoc, senza notarizzazione. Consulta i test nativi del pacchetto esatto. [macOS](MACOS.md). |
+| Windows x64 | Anteprima CPU x64 autonoma. Consulta i risultati Wine del pacchetto; i test su Windows nativo sono distinti. [Windows](WINDOWS-PREVIEW.md). |
 
 Integrazione locale e riutilizzo del modello verificati. Il download completo e l’inferenza GPU non rientrano nei test dell’installer.
 
@@ -316,12 +356,20 @@ Un nome nativo o un’importazione riuscita non dimostra parità. L’elenco rig
 
 ### Contribuisci
 
-Il repository è privato durante i test. I contributi al codice sono benvenuti secondo le licenze applicabili.
+Il repository è pubblico. I contributi al codice sono benvenuti secondo le licenze applicabili.
 
 [Segnala un problema](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="pt"></a>
 ## Português · O projeto
+
+**1.0.2 · [Compatibilidade](COMPATIBILITY.md).** 20 pacotes oficiais exatos para Linux x86-64, de Welder 0.1.2 a 0.3.2. O guia de compatibilidade contém a lista completa.
+
+**[Painéis modulares](WORKSPACE-PANES.md).** Clica com o botão direito na barra de separadores, mesmo num espaço vazio. Arrasta um separador pelo nome ou o painel inteiro pela pega. Larga no centro para agrupar ou numa margem para dividir o painel de destino. Guarda a disposição de arranque em Workspace.
+
+Familiar executa os binários do Weldcome. Original abre o Welder sem as ferramentas geridas pelo Weldcome. Studio é outra interface do Weldcome.
+
+Viewer: canais e visualização à esquerda, A/B centrado no espaço disponível e ações à direita. Só variam os espaços entre os três grupos compactos.
 
 **Linux 1.0.1.** O Familiar inclui painéis flutuantes, desativados por padrão. O instalador inclui bibliotecas Linux, erros detalhados e a opção de repetir apenas a instalação dos modelos Corridor Key.
 
@@ -358,9 +406,9 @@ Familiar / Studio / Original · instalação, reparação, reversão, retorno e 
 
 | Plataforma | Estado |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Verificado |
-| macOS | Apple Silicon · macOS 26+. Testes nativos reportados. Assinatura ad hoc, sem notarização. Este pacote não oferece suporte a Intel, GPU ou modelos. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [Prévia para CPU testada no Wine; validação no Windows nativo pendente](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Compatibilidade: 20](COMPATIBILITY.md) |
+| macOS | Aplicação autónoma para Apple Silicon, macOS 26+. Assinatura ad hoc, sem notarização. Consulte os testes nativos do pacote exato. [macOS](MACOS.md). |
+| Windows x64 | Prévia para CPU x64 autónoma. Consulte os resultados em Wine do pacote; os testes em Windows nativo são separados. [Windows](WINDOWS-PREVIEW.md). |
 
 Integração local e reutilização do modelo verificadas. A transferência integral e a inferência GPU não foram validadas na aceitação do instalador.
 
@@ -384,6 +432,14 @@ Um nome nativo ou uma importação bem-sucedida não prova paridade. A lista abr
 
 <a name="ru"></a>
 ## Русский · О проекте
+
+**1.0.2 · [Совместимость](COMPATIBILITY.md).** Проверены 20 официальных пакетов Linux x86-64 от Welder 0.1.2 до 0.3.2. Точный список есть в руководстве по совместимости.
+
+**[Модульные панели](WORKSPACE-PANES.md).** Щёлкните правой кнопкой в любом месте полосы вкладок, включая пустую область. Перетащите вкладку за её название или всю панель за ручку. Отпустите в центре, чтобы объединить вкладки, или у края, чтобы разделить целевую панель. Начальную раскладку можно сохранить в меню Workspace.
+
+Familiar запускает программы Weldcome. Original открывает Welder без инструментов, управляемых Weldcome. Studio — другой интерфейс Weldcome.
+
+Viewer: каналы и отображение слева, сравнение A/B по центру свободного места, действия справа. Меняются только промежутки между тремя компактными группами.
 
 **Linux 1.0.1.** Плавающие панели Familiar по умолчанию выключены. В установщик включены библиотеки Linux, подробные сообщения об ошибках и отдельный повтор загрузки моделей Corridor Key.
 
@@ -420,9 +476,9 @@ Familiar / Studio / Original · установка, исправление, от
 
 | Платформа | Статус |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | Проверено |
-| macOS | Apple Silicon · macOS 26+. Сообщено о тестах в macOS. Подпись ad hoc, без нотариального удостоверения. Intel, GPU и модели в пакете не поддерживаются. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [Предварительная версия для CPU проверена в Wine; тесты в Windows предстоят](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [Совместимость: 20](COMPATIBILITY.md) |
+| macOS | Автономное приложение для Apple Silicon, macOS 26+. Подпись ad hoc, без нотариального удостоверения. Результаты нативных тестов указаны для каждого пакета. [macOS](MACOS.md). |
+| Windows x64 | Автономная предварительная версия для CPU x64. Результаты Wine указаны для пакета; проверка в Windows проводится отдельно. [Windows](WINDOWS-PREVIEW.md). |
 
 Локальная интеграция и повторное использование модели проверены. Полная загрузка и GPU-инференс не входили в приёмку установщика.
 
@@ -446,6 +502,14 @@ Familiar / Studio / Original · установка, исправление, от
 
 <a name="zh"></a>
 ## 简体中文 · 项目概览
+
+**1.0.2 · [兼容性](COMPATIBILITY.md).** 测试覆盖从 Welder 0.1.2 到 0.3.2 的 20 个指定官方 Linux x86-64 软件包，完整清单见兼容性指南。
+
+**[模块化窗格](WORKSPACE-PANES.md).** 在标签栏任意位置（包括空白处）单击右键。拖动标签名称可移动单个标签，拖动窗格手柄可移动整个窗格。拖到中央可合并标签，拖到边缘可拆分目标窗格。可在 Workspace 菜单中保存启动布局。
+
+Familiar 运行 Weldcome 的程序。Original 启动原版 Welder，不加载 Weldcome 管理的工具。Studio 是 Weldcome 的另一套界面。
+
+Viewer：通道和显示控件靠左，A/B 对比在可用空间内居中，操作按钮靠右。调整宽度时只改变三个紧凑分组之间的间距。
 
 **Linux 1.0.1.** Familiar 自带浮动面板，默认关闭。安装器还包含 Linux 库、详细错误提示和仅重试 Corridor Key 模型的选项。
 
@@ -482,9 +546,9 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 | 平台 | 状态 |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | 已验证 |
-| macOS | Apple Silicon · macOS 26+。已有原生测试报告。仅临时签名，未经公证。此软件包不支持 Intel、GPU 或模型。 Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [CPU 预览版已通过 Wine 测试，尚待原生 Windows 验证](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [兼容性: 20](COMPATIBILITY.md) |
+| macOS | 适用于 Apple Silicon、macOS 26+ 的独立应用。采用临时签名，未经公证。原生测试以对应软件包的说明为准。 [macOS](MACOS.md). |
+| Windows x64 | 独立的 x64 CPU 预览版。Wine 测试结果以对应软件包为准，原生 Windows 验证单独进行。 [Windows](WINDOWS-PREVIEW.md). |
 
 已验证本地集成与模型复用。安装器验收未包含首次完整下载及 GPU 推理。
 
@@ -503,12 +567,20 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 
 ### 参与贡献
 
-测试期间仓库保持私有。欢迎按适用许可贡献代码。
+仓库已公开。欢迎按适用许可贡献代码。
 
 [报告问题](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
 <a name="ja"></a>
 ## 日本語 · プロジェクト概要
+
+**1.0.2 · [互換性](COMPATIBILITY.md).** Welder 0.1.2 から 0.3.2 までの公式 Linux x86-64 パッケージ20件を検証しました。正確な一覧は互換性ガイドをご覧ください。
+
+**[モジュール式ペイン](WORKSPACE-PANES.md).** タブバーは空白部分も含めて右クリックできます。タブ名をドラッグするとタブだけ、ハンドルをドラッグするとペイン全体が移動します。中央にドロップするとタブがまとまり、端にドロップすると移動先が分割されます。起動時のレイアウトは Workspace メニューから保存できます。
+
+Familiar は Weldcome の実行ファイルを使用します。Original は Weldcome 管理のツールなしで公式 Welder を起動します。Studio は Weldcome の別の画面構成です。
+
+Viewer はチャンネル・表示を左、A/B 比較を空き領域の中央、操作を右に配置します。幅を変えても変化するのは三つのグループ間の間隔だけです。
 
 **Linux 1.0.1.** Familiar のフローティングパネルは既定で無効です。Linux 1.0.1 は Linux ライブラリと詳細なエラー表示を備え、Corridor Key のモデルだけを再試行できます。
 
@@ -545,9 +617,9 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 | プラットフォーム | 状態 |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | 検証済み |
-| macOS | Apple Silicon・macOS 26+。ネイティブ環境のテスト報告あり。アドホック署名のみで公証なし。Intel、GPU、モデルには非対応。 Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [CPU プレビュー版は Wine でテスト済み。実機 Windows の検証は未実施](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [互換性: 20](COMPATIBILITY.md) |
+| macOS | Apple Silicon、macOS 26 以降向けの独立アプリです。アドホック署名のみで公証なし。実機テストの状況は各パッケージの説明をご確認ください。 [macOS](MACOS.md). |
+| Windows x64 | 独立した x64 CPU プレビュー版です。Wine のテスト結果は各パッケージの説明をご確認ください。実機 Windows の検証は別途行います。 [Windows](WINDOWS-PREVIEW.md). |
 
 ローカル統合とモデルの再利用を検証済みです。完全な新規ダウンロードと GPU 推論はインストーラーの検証対象外です。
 
@@ -571,6 +643,14 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 
 <a name="ko"></a>
 ## 한국어 · 프로젝트 개요
+
+**1.0.2 · [호환성](COMPATIBILITY.md).** Welder 0.1.2부터 0.3.2까지 공식 Linux x86-64 패키지 20개를 검증했습니다. 정확한 목록은 호환성 안내에 있습니다.
+
+**[모듈식 패널](WORKSPACE-PANES.md).** 탭 표시줄의 빈 곳을 포함해 어디서든 마우스 오른쪽 버튼을 클릭하세요. 탭 이름을 끌면 해당 탭만, 손잡이를 끌면 패널 전체가 이동합니다. 가운데에 놓으면 탭이 합쳐지고 가장자리에 놓으면 대상 패널이 나뉩니다. Workspace 메뉴에서 시작 레이아웃을 저장할 수 있습니다.
+
+Familiar는 Weldcome 실행 파일을 사용합니다. Original은 Weldcome에서 관리하는 도구 없이 기본 Welder를 엽니다. Studio는 Weldcome의 다른 인터페이스입니다.
+
+Viewer는 채널과 표시를 왼쪽, A/B 비교를 빈 공간의 가운데, 작업 버튼을 오른쪽에 둡니다. 창 너비에 따라 세 그룹 사이의 간격만 바뀝니다.
 
 **Linux 1.0.1.** Familiar의 플로팅 패널은 기본적으로 꺼져 있습니다. Linux 1.0.1은 Linux 라이브러리, 상세 오류 메시지, Corridor Key 모델만 다시 시도하는 기능을 제공합니다.
 
@@ -607,9 +687,9 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 | 플랫폼 | 상태 |
 | --- | --- |
-| Linux x86-64 · Welder 0.2.9 | 검증 완료 |
-| macOS | Apple Silicon · macOS 26+. 네이티브 테스트 보고됨. 임시 서명만 적용되었으며 공증되지 않았습니다. Intel, GPU, 모델은 지원하지 않습니다. Python 3.9+ · Apple Command Line Tools. |
-| Windows x64 | [CPU 프리뷰는 Wine 테스트 완료, 실제 Windows 환경 검증 대기 중](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.1) |
+| Linux x86-64 | [호환성: 20](COMPATIBILITY.md) |
+| macOS | Apple Silicon, macOS 26 이상용 독립 앱입니다. 임시 서명만 적용되었으며 공증되지 않았습니다. 네이티브 테스트 범위는 해당 패키지 설명을 확인하세요. [macOS](MACOS.md). |
+| Windows x64 | 독립형 x64 CPU 프리뷰입니다. Wine 결과는 해당 패키지 설명을 확인하세요. 실제 Windows 검증은 별도로 진행합니다. [Windows](WINDOWS-PREVIEW.md). |
 
 로컬 통합과 기존 모델 재사용을 검증했습니다. 전체 신규 다운로드와 GPU 추론은 설치 프로그램 검증 범위에 포함되지 않았습니다.
 
@@ -628,7 +708,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 
 ### 기여하기
 
-테스트 기간에는 저장소가 비공개입니다. 적용되는 라이선스에 따른 코드 기여를 환영합니다.
+저장소는 공개되어 있습니다. 적용되는 라이선스에 따른 코드 기여를 환영합니다.
 
 [문제 신고](https://github.com/opusbraindeveloper/Weldcome/issues/new) · [LICENSE](LICENSE)
 
@@ -745,6 +825,8 @@ These rows distinguish the shortcut pack from the underlying engine. The audited
 
 <a name="toolkit-index"></a>
 ## Partial Survival Toolkit · 292 entries
+
+82 ship in the Linux reference catalog: 81 included plus DeepSer with follow-up. Of the 159 entries awaiting validation, one intentionally uses its SHA-256 reference as its identifier. It is not a missing or additional row.
 
 ### Included (81)
 
