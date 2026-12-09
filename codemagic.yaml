@@ -6,6 +6,8 @@ workflows:
     max_build_duration: 110
     environment:
       xcode: "26.6"
+      vars:
+        CM_CLONE_UNSHALLOW: "true"
     scripts:
       - name: Build, seal and verify the arm64 package
         script: |
