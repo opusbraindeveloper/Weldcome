@@ -1,14 +1,16 @@
 # Getting started with Weldcome
 
-Weldcome adds the **Familiar** workspace and optional tools to Welder. [Find your installer in the official releases](https://github.com/opusbraindeveloper/Weldcome/releases), then choose **one** package for your operating system.
+Weldcome adds the **Familiar** workspace and optional tools to Welder. [Find your installer in the latest release](https://github.com/opusbraindeveloper/Weldcome/releases/latest), then choose **one** package for your operating system.
 
-These steps apply to [Weldcome 1.0.3 release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.3). Install [official Welder](https://github.com/weldereffects/welder/releases) first; use the detected folder or **Browse**, then choose your components. Weldcome is a separate app. A valid but unverified version can continue after a warning. For older packages, follow their release notes.
+Install [official Welder](https://github.com/weldereffects/welder/releases) first; use the detected folder or **Browse**, then choose your components. Weldcome is a separate app. A valid but unverified version can continue after a warning. For older packages, follow their release notes.
 
 | Platform | Start here | What to expect |
 |---|---|---|
 | Linux x86-64 | Extract the Linux ZIP and run `install.sh`. Browse to your Welder folder. Start with **Familiar skin** and **Familiar tools**. | Check the [20 exact Linux host packages](COMPATIBILITY.md). Exact installation and repair in 1.0.3 were verified on 0.2.9 and 0.3.2. |
-| macOS 26+ · Apple Silicon | Extract the whole ZIP. Open **Weldcome Manager.app**, find Welder, select components and install. Then use **Open Weldcome**. | [Mac guide](MACOS.md): Apple Silicon only; Python 3.9+ and Apple Command Line Tools. |
+| macOS 26+ · Apple Silicon | Open the DMG and double-click **Install Weldcome**. Confirm the detected Welder or choose **Browse**, select your components, then click **Open Weldcome**. | [Mac Preview guide](MACOS.md): Apple Silicon only; Apple Command Line Tools and Python 3.9+. |
 | Windows 10/11 x64 | Run the CPU preview Setup and launch via the Start menu. | [Windows preview guide](WINDOWS-PREVIEW.md): CPU Preview. Tested in Wine; native Windows desktop testing is pending. |
+
+The [1.0.4 release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4) includes the new Mac DMG and the unchanged 1.0.3 installers for Linux and Windows. If you already installed 1.0.3 on Linux or Windows, you do not need to reinstall.
 
 Open official Welder from its existing launcher. **Studio**, where offered, is a Weldcome interface, not the stock app.
 
