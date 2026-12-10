@@ -1,0 +1,25 @@
+workflows:
+  weldcome-macos-104-qa:
+    name: Weldcome macOS 1.0.4 QA
+    instance_type: mac_mini_m2
+    max_build_duration: 15
+    environment:
+      xcode: latest
+    scripts:
+      - name: Build and verify the arm64 test DMG
+        script: |
+          set -euo pipefail
+          printf '%s  %s\n' faef4a855c6fa88e1483a91c15556aced3a01f6293c83061f00a645957680cae weldcome-mac-104-qa-source.zip | shasum -a 256 -c -
+          unzip -q weldcome-mac-104-qa-source.zip
+          root=https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.3
+          mkdir -p inputs
+          curl --fail --silent --show-error --location "$root/Weldcome-1.0.3-macOS-Apple-Silicon-add-on.zip" -o inputs/mac.zip
+          curl --fail --silent --show-error --location "$root/weldcome-manager-1.0.3-linux-x86_64.zip" -o inputs/linux.zip
+          bash -n package-macos-installer.sh
+          /usr/bin/python3 -B qa/import-bundled-toolkit.py inputs/linux.zip manager/catalog.json manager/bundled-toolkit
+          /usr/bin/python3 -B qa/test-host-prototype.py
+          bash package-macos-installer.sh inputs/mac.zip inputs/linux.zip out | tee out-checksums.txt
+          mv out-checksums.txt out/SHA256SUMS
+    artifacts:
+      - out/*.dmg
+      - out/SHA256SUMS
