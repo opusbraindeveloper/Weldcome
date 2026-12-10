@@ -1,0 +1,41 @@
+name: Weldcome macOS installer QA
+on:
+  workflow_dispatch:
+  push:
+    branches: ['qa/macos-installer-104']
+    paths: ['.github/workflows/weldcome-mac-104-qa.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Fetch immutable public baseline assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' faef4a855c6fa88e1483a91c15556aced3a01f6293c83061f00a645957680cae weldcome-mac-104-qa-source.zip | shasum -a 256 -c -
+          unzip -q weldcome-mac-104-qa-source.zip
+          root=https://github.com/opusbraindeveloper/Weldcome/releases/download/v1.0.3
+          mkdir -p inputs
+          curl --fail --silent --show-error --location "$root/Weldcome-1.0.3-macOS-Apple-Silicon-add-on.zip" -o inputs/mac.zip
+          curl --fail --silent --show-error --location "$root/weldcome-manager-1.0.3-linux-x86_64.zip" -o inputs/linux.zip
+      - name: Verify install logic and assemble DMG
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash -n package-macos-installer.sh
+          /usr/bin/python3 -B qa/import-bundled-toolkit.py inputs/linux.zip manager/catalog.json manager/bundled-toolkit
+          /usr/bin/python3 -B qa/test-host-prototype.py
+          bash package-macos-installer.sh inputs/mac.zip inputs/linux.zip out | tee out-checksums.txt
+          mv out-checksums.txt out/SHA256SUMS
+      - uses: actions/upload-artifact@v7
+        with:
+          name: macos-installer-qa-not-for-release
+          path: out/
+          if-no-files-found: error
+          retention-days: 7
