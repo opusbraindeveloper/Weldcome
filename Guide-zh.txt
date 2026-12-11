@@ -41,6 +41,14 @@ Familiar 运行 Weldcome 的程序。Original 启动原版 Welder，不加载 We
 
 各平台版本
 Windows x64: 独立的 x64 CPU 预览版。Wine 测试结果以对应软件包为准，原生 Windows 验证单独进行。
-macOS: 适用于 Apple Silicon、macOS 26+ 的独立应用。采用临时签名，未经公证。原生测试以对应软件包的说明为准。 Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 预览版（Apple 芯片，macOS 26 或更高版本）
+1. 先单独安装并打开官方 Welder。需要 Apple 命令行工具和 Python 3.9 或更高版本。从 Weldcome 官方发布页下载适用于 Apple 芯片的 DMG。
+2. 在访达中打开 DMG，将 Install Weldcome.app 拖到桌面，然后推出磁盘映像。双击桌面上的副本，不要从磁盘映像内启动。
+3. 若 macOS 因无法验证开发者而阻止打开副本，并且你信任官方下载，请前往“系统设置”→“隐私与安全性”→“仍要打开”（Open Anyway），然后确认。此预览版未通过 Apple 公证。请保持 Gatekeeper 开启。
+4. 确认检测到的 Welder，或点按 Browse 选择官方应用。未经验证的版本会显示警告。选择组件后点按 Install。安装包已包含 Partial Survival Toolkit，无需另行下载。
+5. 点按 Open Weldcome，或用 Show Weldcome in Finder 定位应用。之后从用户的“应用程序”文件夹打开 Weldcome.app（访达 → Shift–Command–G → ~/Applications）。官方 Welder 不会被修改。
+若警告反复出现，请提供警告原文、macOS 版本，并注明被阻止的是 Install Weldcome 还是已安装的 Weldcome。
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 请在同一发布页选择平台。功能和验证范围因平台而异。
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
