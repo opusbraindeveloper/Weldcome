@@ -55,7 +55,7 @@ Familiar / Studio / Original · installation, repair, rollback, return and remov
 | Platform | Status |
 | --- | --- |
 | Linux x86-64 | [Compatibility: 20](COMPATIBILITY.md) |
-| macOS | Standalone for Apple Silicon, macOS 26+. Ad hoc signed, not notarized. See the exact asset for native test status. [macOS](MACOS.md). |
+| macOS | Add-on preview for Apple Silicon, macOS 26+. Install official Welder separately. [macOS](Guide-en.txt). |
 | Windows x64 | Standalone x64 CPU preview. See the asset for Wine results; native Windows validation is separate. [Windows](WINDOWS-PREVIEW.md). |
 
 Local integration and model reuse verified; full fresh download and GPU inference are outside the installer acceptance tests.
@@ -125,7 +125,7 @@ Familiar / Studio / Original · instalación, reparación, rollback, retorno y d
 | Plataforma | Estado |
 | --- | --- |
 | Linux x86-64 | [Compatibilidad: 20](COMPATIBILITY.md) |
-| macOS | Aplicación independiente para Apple Silicon, macOS 26+. Firma ad hoc, sin notarización. Consulta las pruebas nativas del paquete exacto. [macOS](MACOS.md). |
+| macOS | Complemento en vista previa para Apple Silicon, macOS 26 o posterior. Instala el Welder oficial por separado. [macOS](Guide-es.txt). |
 | Windows x64 | Versión preliminar independiente para CPU x64. Consulta las pruebas en Wine de cada paquete; la validación en Windows nativo es aparte. [Windows](WINDOWS-PREVIEW.md). |
 
 Integración local y reutilización del modelo verificadas. No se validaron la descarga completa desde cero ni la inferencia GPU en la aceptación del instalador.
@@ -195,7 +195,7 @@ Familiar / Studio / Original · installation, réparation, retour arrière, rét
 | Plateforme | État |
 | --- | --- |
 | Linux x86-64 | [Compatibilité: 20](COMPATIBILITY.md) |
-| macOS | Application autonome pour Apple Silicon, macOS 26+. Signature ad hoc, sans notarisation. Consultez les tests natifs du paquet exact. [macOS](MACOS.md). |
+| macOS | Extension en préversion pour Apple Silicon, macOS 26 ou ultérieur. Installez Welder officiel séparément. [macOS](Guide-fr.txt). |
 | Windows x64 | Préversion CPU x64 autonome. Consultez les résultats Wine du paquet ; les tests sous Windows natif sont distincts. [Windows](WINDOWS-PREVIEW.md). |
 
 Intégration locale et réemploi du modèle vérifiés. Le téléchargement complet et l’inférence GPU ne font pas partie de la validation de l’installateur.
@@ -265,7 +265,7 @@ Familiar / Studio / Original · Installation, Reparatur, Rollback, Rückkehr und
 | Plattform | Status |
 | --- | --- |
 | Linux x86-64 | [Kompatibilität: 20](COMPATIBILITY.md) |
-| macOS | Eigenständige App für Apple Silicon ab macOS 26. Ad-hoc-signiert, nicht notarisiert. Native Tests stehen beim jeweiligen Paket. [macOS](MACOS.md). |
+| macOS | Vorschau des Add-ons für Apple Silicon ab macOS 26. Installieren Sie das offizielle Welder separat. [macOS](Guide-de.txt). |
 | Windows x64 | Eigenständige x64-CPU-Vorschau. Wine-Tests stehen beim Paket; natives Windows wird separat geprüft. [Windows](WINDOWS-PREVIEW.md). |
 
 Lokale Integration und Wiederverwendung des Modells geprüft. Vollständiger Download und GPU-Inferenz waren nicht Teil der Installer-Abnahme.
@@ -336,7 +336,7 @@ Familiar / Studio / Original · installazione, riparazione, rollback, ripristino
 | Piattaforma | Stato |
 | --- | --- |
 | Linux x86-64 | [Compatibilità: 20](COMPATIBILITY.md) |
-| macOS | Applicazione autonoma per Apple Silicon, macOS 26+. Firma ad hoc, senza notarizzazione. Consulta i test nativi del pacchetto esatto. [macOS](MACOS.md). |
+| macOS | Componente aggiuntivo in anteprima per Apple Silicon, macOS 26 o successivo. Installa Welder ufficiale separatamente. [macOS](Guide-it.txt). |
 | Windows x64 | Anteprima CPU x64 autonoma. Consulta i risultati Wine del pacchetto; i test su Windows nativo sono distinti. [Windows](WINDOWS-PREVIEW.md). |
 
 Integrazione locale e riutilizzo del modello verificati. Il download completo e l’inferenza GPU non rientrano nei test dell’installer.
@@ -407,7 +407,7 @@ Familiar / Studio / Original · instalação, reparação, reversão, retorno e 
 | Plataforma | Estado |
 | --- | --- |
 | Linux x86-64 | [Compatibilidade: 20](COMPATIBILITY.md) |
-| macOS | Aplicação autónoma para Apple Silicon, macOS 26+. Assinatura ad hoc, sem notarização. Consulte os testes nativos do pacote exato. [macOS](MACOS.md). |
+| macOS | Complemento em pré-visualização para Apple Silicon, macOS 26 ou posterior. Instale o Welder oficial em separado. [macOS](Guide-pt.txt). |
 | Windows x64 | Prévia para CPU x64 autónoma. Consulte os resultados em Wine do pacote; os testes em Windows nativo são separados. [Windows](WINDOWS-PREVIEW.md). |
 
 Integração local e reutilização do modelo verificadas. A transferência integral e a inferência GPU não foram validadas na aceitação do instalador.
@@ -477,7 +477,7 @@ Familiar / Studio / Original · установка, исправление, от
 | Платформа | Статус |
 | --- | --- |
 | Linux x86-64 | [Совместимость: 20](COMPATIBILITY.md) |
-| macOS | Автономное приложение для Apple Silicon, macOS 26+. Подпись ad hoc, без нотариального удостоверения. Результаты нативных тестов указаны для каждого пакета. [macOS](MACOS.md). |
+| macOS | Предварительная версия дополнения для Apple Silicon, macOS 26 или новее. Установите официальный Welder отдельно. [macOS](Guide-ru.txt). |
 | Windows x64 | Автономная предварительная версия для CPU x64. Результаты Wine указаны для пакета; проверка в Windows проводится отдельно. [Windows](WINDOWS-PREVIEW.md). |
 
 Локальная интеграция и повторное использование модели проверены. Полная загрузка и GPU-инференс не входили в приёмку установщика.
@@ -547,7 +547,7 @@ Familiar / Studio / Original · 安装、修复、回滚、恢复与卸载。
 | 平台 | 状态 |
 | --- | --- |
 | Linux x86-64 | [兼容性: 20](COMPATIBILITY.md) |
-| macOS | 适用于 Apple Silicon、macOS 26+ 的独立应用。采用临时签名，未经公证。原生测试以对应软件包的说明为准。 [macOS](MACOS.md). |
+| macOS | 适用于 Apple 芯片和 macOS 26 或更高版本的预览版扩展。请先单独安装官方 Welder。 [macOS](Guide-zh.txt). |
 | Windows x64 | 独立的 x64 CPU 预览版。Wine 测试结果以对应软件包为准，原生 Windows 验证单独进行。 [Windows](WINDOWS-PREVIEW.md). |
 
 已验证本地集成与模型复用。安装器验收未包含首次完整下载及 GPU 推理。
@@ -618,7 +618,7 @@ EXR 比較 10 件。CTest は CPU、ソフトウェア Vulkan、ハードウェ�
 | プラットフォーム | 状態 |
 | --- | --- |
 | Linux x86-64 | [互換性: 20](COMPATIBILITY.md) |
-| macOS | Apple Silicon、macOS 26 以降向けの独立アプリです。アドホック署名のみで公証なし。実機テストの状況は各パッケージの説明をご確認ください。 [macOS](MACOS.md). |
+| macOS | Appleシリコン、macOS 26 以降向けのアドオンのプレビュー版です。公式 Welder は別途インストールしてください。 [macOS](Guide-ja.txt). |
 | Windows x64 | 独立した x64 CPU プレビュー版です。Wine のテスト結果は各パッケージの説明をご確認ください。実機 Windows の検証は別途行います。 [Windows](WINDOWS-PREVIEW.md). |
 
 ローカル統合とモデルの再利用を検証済みです。完全な新規ダウンロードと GPU 推論はインストーラーの検証対象外です。
@@ -688,7 +688,7 @@ EXR 비교 10건. CPU, 소프트웨어 Vulkan, 하드웨어 Vulkan에서 CTest �
 | 플랫폼 | 상태 |
 | --- | --- |
 | Linux x86-64 | [호환성: 20](COMPATIBILITY.md) |
-| macOS | Apple Silicon, macOS 26 이상용 독립 앱입니다. 임시 서명만 적용되었으며 공증되지 않았습니다. 네이티브 테스트 범위는 해당 패키지 설명을 확인하세요. [macOS](MACOS.md). |
+| macOS | Apple Silicon과 macOS 26 이상을 위한 추가 기능 미리 보기입니다. 공식 Welder를 별도로 설치하세요. [macOS](Guide-ko.txt). |
 | Windows x64 | 독립형 x64 CPU 프리뷰입니다. Wine 결과는 해당 패키지 설명을 확인하세요. 실제 Windows 검증은 별도로 진행합니다. [Windows](WINDOWS-PREVIEW.md). |
 
 로컬 통합과 기존 모델 재사용을 검증했습니다. 전체 신규 다운로드와 GPU 추론은 설치 프로그램 검증 범위에 포함되지 않았습니다.
