@@ -4,12 +4,14 @@
 
 This arm64 build targets Apple Silicon on macOS 26 or later. Python 3.9 or later and Apple Command Line Tools are required.
 
+[Installation in ten languages](DOCUMENTATION.md#macos-installation-in-your-language). For 1.0.4, use the copy-first steps below if the DMG’s bundled “Start here” note still says to open the installer in place.
+
 ## Install and open Weldcome
 
 1. Install and open [official Welder](https://github.com/weldereffects/welder/releases) separately. Download the **macOS Apple Silicon DMG** from the Weldcome release.
 2. Open the DMG in Finder. **Drag `Install Weldcome.app` out of the disk image to your Desktop**, then eject the disk image. Double-click the copy on your Desktop, not the one inside the DMG.
 3. If macOS blocks the copied installer because it cannot verify the developer, and you trust the download from the official release, go to **System Settings → Privacy & Security → Open Anyway** and confirm. See [Apple’s instructions](https://support.apple.com/en-us/102445). Keep Gatekeeper enabled.
-4. Confirm the detected Welder or use **Browse** to locate the official app. Select the components you want and install. A valid but unverified Welder version shows a warning and can still be selected.
+4. Confirm the detected Welder or use **Browse** to locate the official app. Select the components you want and click **Install**. A valid but unverified Welder version shows a warning and can still be selected.
 5. Click **Open Weldcome** to launch the companion, or **Show Weldcome in Finder** to locate it. On later launches, open **Weldcome.app** from your **user Applications** folder: in Finder, press **Shift–Command–G** and enter `~/Applications`. Do not reopen the installer or launch stock Welder to start Weldcome. The original Welder launcher still opens stock Welder.
 6. Keep production projects outside the install folder. Start with a synthetic scene or a non-confidential copy.
 
