@@ -7,7 +7,7 @@ Install [official Welder](https://github.com/weldereffects/welder/releases) firs
 | Platform | Start here | What to expect |
 |---|---|---|
 | Linux x86-64 | Extract the Linux ZIP and run `install.sh`. Browse to your Welder folder. Start with **Familiar skin** and **Familiar tools**. | Check the [20 exact Linux host packages](COMPATIBILITY.md). Exact installation and repair in 1.0.3 were verified on 0.2.9 and 0.3.2. |
-| macOS 26+ · Apple Silicon | Open the DMG and double-click **Install Weldcome**. Confirm the detected Welder or choose **Browse**, select your components, then click **Open Weldcome**. | [Mac Preview guide](MACOS.md): Apple Silicon only; Apple Command Line Tools and Python 3.9+. |
+| macOS 26+ · Apple Silicon | In Finder, copy **Install Weldcome.app** from the DMG to your Desktop, eject the DMG and open the copy. If blocked, follow the Mac guide. Confirm the detected Welder or choose **Browse**, select your components, then click **Open Weldcome**. | [Mac Preview guide](MACOS.md): Apple Silicon only; Apple Command Line Tools and Python 3.9+. |
 | Windows 10/11 x64 | Run the CPU preview Setup and launch via the Start menu. | [Windows preview guide](WINDOWS-PREVIEW.md): CPU Preview. Tested in Wine; native Windows desktop testing is pending. |
 
 The [1.0.4 release](https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4) includes the new Mac DMG and the unchanged 1.0.3 installers for Linux and Windows. If you already installed 1.0.3 on Linux or Windows, you do not need to reinstall.
