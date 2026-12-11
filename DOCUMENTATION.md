@@ -20,6 +20,14 @@ Pick a guide by what you want to do. The [project portal](PROJECT-PORTAL.md) is 
 
 [English](PROJECT-PORTAL.md#en) · [Español](PROJECT-PORTAL.md#es) · [Français](PROJECT-PORTAL.md#fr) · [Deutsch](PROJECT-PORTAL.md#de) · [Italiano](PROJECT-PORTAL.md#it) · [Português](PROJECT-PORTAL.md#pt) · [Русский](PROJECT-PORTAL.md#ru) · [简体中文](PROJECT-PORTAL.md#zh) · [日本語](PROJECT-PORTAL.md#ja) · [한국어](PROJECT-PORTAL.md#ko)
 
-The project portal and quick guides are localized. The detailed compatibility and workspace walkthroughs and contributor pages are maintained in English.
+The project portal is localized.
+
+### macOS installation in your language
+
+Each quick guide contains the full install, first launch and macOS warning steps for the Apple Silicon DMG.
+
+[English](Guide-en.txt) · [Español](Guide-es.txt) · [Français](Guide-fr.txt) · [Deutsch](Guide-de.txt) · [Italiano](Guide-it.txt) · [Português](Guide-pt.txt) · [Русский](Guide-ru.txt) · [简体中文](Guide-zh.txt) · [日本語](Guide-ja.txt) · [한국어](Guide-ko.txt)
+
+The detailed compatibility and workspace walkthroughs and contributor pages are maintained in English.
 
 **OPUS BRAIN DEV**
