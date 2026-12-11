@@ -45,6 +45,14 @@ Supported .nk filters preserve their stored edge policy; full format round-trip 
 
 Platform builds
 Windows x64: Standalone x64 CPU preview. See the asset for Wine results; native Windows validation is separate.
-macOS: Standalone for Apple Silicon, macOS 26+. Ad hoc signed, not notarized. See the exact asset for native test status. Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 preview (Apple Silicon, macOS 26 or later)
+1. Install and launch official Welder separately. You need Apple Command Line Tools and Python 3.9 or later. Download the Apple Silicon DMG from the official Weldcome release.
+2. Open the DMG in Finder, drag Install Weldcome.app to your Desktop, then eject the DMG. Double-click the Desktop copy, not the app inside the disk image.
+3. If macOS blocks the copied installer because it cannot verify the developer, and you trust the official download, go to System Settings → Privacy & Security → Open Anyway and confirm. This preview is not notarized. Keep Gatekeeper enabled.
+4. Confirm the detected Welder or click Browse to select the official app. An unverified version shows a warning. Choose your components and click Install. The Partial Survival Toolkit is included; no separate download is needed.
+5. Click Open Weldcome or Show Weldcome in Finder. For future launches, use Weldcome.app in your user Applications folder (Finder → Shift–Command–G → ~/Applications). The official Welder app is unchanged.
+If the warning keeps appearing, report the exact message and your macOS version, and say whether it blocks Install Weldcome or the installed Weldcome app.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 Choose a build from the same release. The availability and validation of features vary by platform.
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
