@@ -45,6 +45,14 @@ Los filtros compatibles conservan su política de bordes en .nk; no se garantiza
 
 Versiones por plataforma
 Windows x64: Versión preliminar independiente para CPU x64. Consulta las pruebas en Wine de cada paquete; la validación en Windows nativo es aparte.
-macOS: Aplicación independiente para Apple Silicon, macOS 26+. Firma ad hoc, sin notarización. Consulta las pruebas nativas del paquete exacto. Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 en vista previa (Apple Silicon, macOS 26 o posterior)
+1. Instala y abre el Welder oficial por separado. Necesitas las herramientas de línea de comandos de Apple y Python 3.9 o posterior. Descarga el DMG para Apple Silicon de la release oficial de Weldcome.
+2. Abre el DMG en Finder, arrastra Install Weldcome.app al Escritorio y expulsa el DMG. Haz doble clic en la copia del Escritorio, no en la aplicación que está dentro de la imagen de disco.
+3. Si macOS bloquea la copia porque no puede verificar al desarrollador, y confías en la descarga oficial, ve a Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente y confirma. Esta versión no está notarizada. Mantén Gatekeeper activado.
+4. Confirma la instalación de Welder detectada o pulsa Browse para seleccionar la app oficial. Si la versión no se ha verificado, verás un aviso. Elige los componentes y pulsa Install. El Partial Survival Toolkit está incluido; no hay que descargarlo aparte.
+5. Pulsa Open Weldcome o Show Weldcome in Finder. En adelante, abre Weldcome.app desde tu carpeta de Aplicaciones de usuario (Finder → Mayús–Comando–G → ~/Applications). El Welder oficial queda intacto.
+Si el aviso se repite, indica el mensaje exacto, tu versión de macOS y si el bloqueo afecta a Install Weldcome o a la app Weldcome ya instalada.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 Elige la versión para tu plataforma en la misma publicación. Las funciones disponibles y las pruebas varían.
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
