@@ -41,6 +41,14 @@ Familiar は Weldcome の実行ファイルを使用します。Original は Wel
 
 プラットフォーム別ビルド
 Windows x64: 独立した x64 CPU プレビュー版です。Wine のテスト結果は各パッケージの説明をご確認ください。実機 Windows の検証は別途行います。
-macOS: Apple Silicon、macOS 26 以降向けの独立アプリです。アドホック署名のみで公証なし。実機テストの状況は各パッケージの説明をご確認ください。 Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 プレビュー（Appleシリコン、macOS 26以降）
+1. 公式の Welder を別途インストールし、一度起動してください。Apple のコマンドラインツールと Python 3.9 以降が必要です。Weldcome の公式リリースから Appleシリコン用の DMG をダウンロードします。
+2. Finder で DMG を開き、Install Weldcome.app をデスクトップにドラッグしてから、ディスクイメージを取り出します。DMG 内のアプリではなく、デスクトップのコピーを開きます。
+3. 開発元を確認できず macOS がコピーの起動をブロックした場合は、公式のダウンロードを信頼できるときに限り、「システム設定」→「プライバシーとセキュリティ」→「このまま開く」（Open Anyway）を選んで確認します。このプレビュー版は Apple の公証を受けていません。Gatekeeper は有効のままにしてください。
+4. 検出された Welder を確認するか、Browse で公式アプリを選びます。動作未確認のバージョンの場合は警告が表示されます。コンポーネントを選んで Install をクリックします。Partial Survival Toolkit は同梱されており、別途ダウンロードする必要はありません。
+5. Open Weldcome または Show Weldcome in Finder をクリックします。次回からはユーザーの「アプリケーション」フォルダ（Finder → Shift–Command–G → ~/Applications）にある Weldcome.app を開きます。公式 Welder は変更されません。
+警告が繰り返される場合は、警告の正確な文言、macOS のバージョン、ブロックされたアプリが Install Weldcome とインストール済みの Weldcome のどちらかをお知らせください。
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 同じリリースページからプラットフォームを選択してください。機能と検証範囲は異なります。
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
