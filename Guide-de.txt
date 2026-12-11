@@ -41,6 +41,14 @@ Unterstützte Filter behalten ihre Kanteneinstellung in .nk bei. Eine vollständ
 
 Plattformvarianten
 Windows x64: Eigenständige x64-CPU-Vorschau. Wine-Tests stehen beim Paket; natives Windows wird separat geprüft.
-macOS: Eigenständige App für Apple Silicon ab macOS 26. Ad-hoc-signiert, nicht notarisiert. Native Tests stehen beim jeweiligen Paket. Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 als Vorschau (Apple Silicon, macOS 26 oder neuer)
+1. Installieren und starten Sie das offizielle Welder separat. Sie benötigen die Apple Command Line Tools und Python 3.9 oder neuer. Laden Sie das DMG für Apple Silicon aus dem offiziellen Weldcome-Release herunter.
+2. Öffnen Sie das DMG im Finder, ziehen Sie Install Weldcome.app auf den Schreibtisch und werfen Sie das DMG aus. Öffnen Sie die Kopie auf dem Schreibtisch und nicht die App im Image.
+3. Falls macOS die Kopie wegen eines nicht verifizierten Entwicklers blockiert und Sie dem offiziellen Download vertrauen, wählen Sie Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen und bestätigen Sie. Die Vorschau ist nicht notarisiert. Lassen Sie Gatekeeper aktiviert.
+4. Bestätigen Sie die erkannte Welder-Installation oder wählen Sie die offizielle App über Browse aus. Bei einer nicht überprüften Version erscheint ein Hinweis. Wählen Sie die Komponenten und klicken Sie auf Install. Das Partial Survival Toolkit ist enthalten und muss nicht separat heruntergeladen werden.
+5. Klicken Sie auf Open Weldcome oder Show Weldcome in Finder. Starten Sie Weldcome.app später aus dem Ordner „Programme“ Ihres Benutzerkontos (Finder → Umschalt–Befehl–G → ~/Applications). Das offizielle Welder bleibt unverändert.
+Wenn die Meldung erneut erscheint, geben Sie den genauen Wortlaut, die macOS-Version und die betroffene App an: Install Weldcome oder das installierte Weldcome.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 Wähle die Plattform aus derselben Veröffentlichung. Funktionsumfang und Tests unterscheiden sich.
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
