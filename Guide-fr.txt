@@ -41,6 +41,14 @@ Les filtres pris en charge conservent leur réglage de bord en .nk ; la compatib
 
 Versions par plateforme
 Windows x64: Préversion CPU x64 autonome. Consultez les résultats Wine du paquet ; les tests sous Windows natif sont distincts.
-macOS: Application autonome pour Apple Silicon, macOS 26+. Signature ad hoc, sans notarisation. Consultez les tests natifs du paquet exact. Python 3.9+ · Apple Command Line Tools.
+macOS — Weldcome 1.0.4 en préversion (Apple Silicon, macOS 26 ou ultérieur)
+1. Installez et lancez la version officielle de Welder séparément. Les outils de ligne de commande Apple et Python 3.9 ou ultérieur sont requis. Téléchargez le DMG Apple Silicon depuis la publication officielle de Weldcome.
+2. Ouvrez le DMG dans le Finder, faites glisser Install Weldcome.app sur le Bureau, puis éjectez le DMG. Ouvrez la copie sur le Bureau, pas l’application dans l’image disque.
+3. Si macOS bloque cette copie parce que le développeur ne peut pas être vérifié, et si vous faites confiance au téléchargement officiel, allez dans Réglages Système → Confidentialité et sécurité → Ouvrir quand même, puis confirmez. Cette préversion n’est pas notariée. Laissez Gatekeeper activé.
+4. Confirmez l’installation de Welder détectée ou cliquez sur Browse pour sélectionner l’app officielle. Une version non vérifiée déclenche un avertissement. Sélectionnez les composants et cliquez sur Install. Le Partial Survival Toolkit est inclus, sans téléchargement séparé.
+5. Cliquez sur Open Weldcome ou Show Weldcome in Finder. Ensuite, ouvrez Weldcome.app depuis le dossier Applications de votre compte (Finder → Maj–Commande–G → ~/Applications). L’application Welder officielle n’est pas modifiée.
+Si l’avertissement revient, indiquez le message exact, la version de macOS et si le blocage concerne Install Weldcome ou l’application Weldcome installée.
+https://github.com/opusbraindeveloper/Weldcome/releases/tag/v1.0.4
+https://support.apple.com/en-us/102445
 Choisissez votre plateforme dans la même version. Les fonctions et leur validation varient.
 https://github.com/opusbraindeveloper/Weldcome/releases/latest
